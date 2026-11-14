@@ -1,0 +1,41 @@
+---
+title: Speedcubing Guides and Articles
+description: Speedcubing guides and printable PDF cheat sheets that transition smoothly into CFOP.
+---
+
+# Cubing Guides
+
+When I started running a school Rubik's Cube club, I immediately discovered the flaws in standard beginner tutorials. Most Layer-by-Layer (LBL) methods teach you to solve the last layer in a peculiar order (solving edges first, then corners) and force you to memorize awkward algorithms like Niklas that you will have to throw away when transitioning to CFOP.
+
+These guides fix that:
+* **One core trigger:** We use the reverse trigger (`U R U' R'`) consistently for solving the first two layers, yellow cross and orienting last layer corners.
+* **Simple recognition:** Instead of tedious recognition for top-layer edges and corners, you look for simple patterns (headlights and bars) using standard 2-look PLL algorithms (Aa-perm and Ub-perm).
+* **A foundation for speedcubing**: To get faster, you simply add new algorithms into the same core sequence of stages, smoothly transitioning into full CFOP.
+
+## Printable PDFs
+
+<div class="guide-grid">
+  <a class="guide-card" href="{{ '/en/pdf/3x3-beginners.pdf' | relative_url }}">
+    <div class="guide-meta"><span class="puzzle-tag">3×3</span><span class="file-tag">PDF</span></div>
+    <h3>3×3 Beginner's Method</h3>
+    <p>2-page cheat sheet. The first two layers, yellow cross and corners are solved using the reverse trigger.</p>
+  </a>
+  <a class="guide-card" href="{{ '/en/pdf/3x3-2look-oll-pll.pdf' | relative_url }}">
+    <div class="guide-meta"><span class="puzzle-tag">3×3</span><span class="file-tag">PDF</span></div>
+    <h3>Transitioning to 2-Look OLL &amp; PLL</h3>
+    <p>Eliminates cube flips with Sune and introduces standard 2-look algorithms with fingertrick notes.</p>
+  </a>
+  <a class="guide-card" href="{{ '/en/pdf/2x2-beginners.pdf' | relative_url }}">
+    <div class="guide-meta"><span class="puzzle-tag">2×2</span><span class="file-tag">PDF</span></div>
+    <h3>2×2 Beginner's Method</h3>
+    <p>Uses the exact same reverse trigger and sledgehammer.</p>
+  </a>
+  <a class="guide-card" href="{{ '/en/pdf/pyraminx-beginners.pdf' | relative_url }}">
+    <div class="guide-meta"><span class="puzzle-tag">Pyraminx</span><span class="file-tag">PDF</span></div>
+    <h3>Pyraminx Beginner's Method</h3>
+    <p>Step-by-step beginner guide.</p>
+  </a>
+</div>
+
+## Notes & Articles
+*(Coming soon: notes on teaching kids vs. adults, why fingertricks matter from day one and transitioning to intuitive F2L.)*

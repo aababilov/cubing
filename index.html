@@ -1,0 +1,42 @@
+---
+layout: null
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cubing Guides / Инструкции по сборке</title>
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  <script>
+    (function () {
+      var langs = navigator.languages && navigator.languages.length
+        ? navigator.languages
+        : [navigator.language || "en"];
+      var target = "{{ '/en/' | relative_url }}";
+      for (var i = 0; i < langs.length; i++) {
+        var code = String(langs[i]).toLowerCase();
+        if (code.indexOf("ru") === 0) {
+          target = "{{ '/ru/' | relative_url }}";
+          break;
+        }
+        if (code.indexOf("en") === 0) {
+          break;
+        }
+      }
+      window.location.replace(target);
+    })();
+  </script>
+</head>
+<body>
+  <div class="container">
+    <main class="redirect-box">
+      <h1>Cubing Guides</h1>
+      <div class="redirect-links">
+        <a href="{{ '/en/' | relative_url }}" hreflang="en">English</a>
+        <a href="{{ '/ru/' | relative_url }}" hreflang="ru">Русский</a>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

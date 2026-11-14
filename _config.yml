@@ -1,0 +1,26 @@
+title: Cubing Guides
+description: Pre-CFOP speedcubing guides and printable PDF cheat sheets
+url: "https://aababilov.github.io"
+baseurl: "/cubing"
+
+markdown: kramdown
+permalink: pretty
+theme: null
+
+exclude:
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+
+defaults:
+  - scope:
+      path: "en"
+    values:
+      layout: "default"
+      lang: "en"
+  - scope:
+      path: "ru"
+    values:
+      layout: "default"
+      lang: "ru"

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+{% assign lang = page.lang | default: "en" %}
+{% if lang == "ru" %}
+  {% assign site_title = "Инструкции по сборке" %}
+  {% assign en_url = page.url | replace_first: "/ru/", "/en/" %}
+  {% assign ru_url = page.url %}
+  {% assign footer_license_prefix = "Лицензия" %}
+  {% assign footer_license_url = "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ru" %}
+  {% assign footer_repo = "Исходный код на GitHub" %}
+{% else %}
+  {% assign site_title = "Cubing Guides" %}
+  {% assign en_url = page.url %}
+  {% assign ru_url = page.url | replace_first: "/en/", "/ru/" %}
+  {% assign footer_license_prefix = "Licensed under" %}
+  {% assign footer_license_url = "https://creativecommons.org/licenses/by-nc-sa/4.0/" %}
+  {% assign footer_repo = "Source on GitHub" %}
+{% endif %}
+<html lang="{{ lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }}{% else %}{{ site_title }}{% endif %}</title>
+  {% if page.description %}
+  <meta name="description" content="{{ page.description }}">
+  {% endif %}
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a class="site-brand" href="{{ '/' | append: lang | append: '/' | relative_url }}">{{ site_title }}</a>
+      <nav class="lang-switch" aria-label="Language">
+        {% if lang == "en" %}
+          <span class="lang-item active" aria-current="page">EN</span>
+          <a class="lang-item" href="{{ page.alt_url | default: ru_url | relative_url }}" hreflang="ru" lang="ru">RU</a>
+        {% else %}
+          <a class="lang-item" href="{{ page.alt_url | default: en_url | relative_url }}" hreflang="en" lang="en">EN</a>
+          <span class="lang-item active" aria-current="page">RU</span>
+        {% endif %}
+      </nav>
+    </header>
+
+    <main class="site-content">
+      {{ content }}
+    </main>
+
+    <footer class="site-footer">
+      <span>{{ footer_license_prefix }} <a href="{{ footer_license_url }}" rel="license">CC BY-NC-SA 4.0</a></span>
+      <a href="https://github.com/aababilov/cubing">{{ footer_repo }}</a>
+    </footer>
+  </div>
+</body>
+</html>
