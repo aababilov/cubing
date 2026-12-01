@@ -35,6 +35,11 @@ These guides fix that:
     <h3>Pyraminx Beginner's Method</h3>
     <p>Step-by-step beginner guide.</p>
   </a>
+  <a class="guide-card" href="{{ '/en/pdf/pyraminx-l3e.pdf' | relative_url }}">
+    <div class="guide-meta"><span class="puzzle-tag">Pyraminx</span><span class="file-tag">PDF</span></div>
+    <h3>Pyraminx: Last 3 Edges (L3E)</h3>
+    <p>All 5 L3E cases in one look using reverse triggers and sledgehammer.</p>
+  </a>
 </div>
 
 ## Notes & Articles

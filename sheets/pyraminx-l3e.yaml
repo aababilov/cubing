@@ -1,0 +1,124 @@
+defaults: "pzl=pyr"
+
+title:
+  en: "Pyraminx: Last 3 Edges (L3E)"
+  ru: "Пирамидка (Pyraminx): последние 3 ребра (L3E)"
+footer:
+  en: "Arranged by Alexei Ababilov"
+  ru: "Составитель: Алексей Абабилов"
+
+sections:
+  - type: basics
+    title:
+      en: "Recognition and Algorithms:"
+      ru: "Распознавание и алгоритмы:"
+    bullets:
+      en:
+        - "Bottom layer does not matter for L3E recognition. Look for headlights and blocks on the **top layer**."
+        - "Just like on a 3×3 cube, the Pyraminx uses reverse triggers, sledgehammers, Sune, and Antisune."
+      ru:
+        - "Нижний слой не важен для распознавания L3E. Ищите «глазки» и блоки на **верхнем слое**."
+        - "Как и на кубике 3×3, в пирамидке используются обратные пиф-пафы, кувалда, «рыбка» и «антирыбка»."
+    boxes:
+      - title:
+          en: "Right reverse trigger"
+          ru: "Правый обратный пиф-паф"
+        strip: "U R U' R'"
+      - title:
+          en: "Left reverse trigger"
+          ru: "Левый обратный пиф-паф"
+        strip: "U' L' U L"
+      - title:
+          en: "Sledgehammer"
+          ru: "Кувалда"
+        strip: "R' L R L'"
+
+  - type: stage
+    title:
+      en: "1. Headlights (on every side)"
+      ru: "1. «Глазки» (на каждой стороне)"
+    hint:
+      en: "Match front center to left or right headlights"
+      ru: "Сравниваем передний центр с «глазками» слева или справа"
+    intro:
+      en: "Every side has **headlights** (two matching edge stickers flanking a different center). Look at the **center piece facing you** and check which side's headlights match its color:"
+      ru: "На каждой стороне есть **«глазки»** (две одинаковые наклейки рёбер по бокам от центра другого цвета). Посмотрите на **центр, который смотрит на вас**, и проверьте, с какой стороны «глазки» совпадают с ним по цвету:"
+    body:
+      - type: alg_rows
+        strip_side: right
+        rows:
+          - figure:
+              id: l3e-antisune
+              spec: 'stage=top case="(R U'' R'') U'' (R U'' R'')" arw=R7R3 hl=F2-y,R1-y,R6-y'
+            text:
+              en: "**{red:Antisune}: (R U' R') U' (R U' R')**\nHeadlights on the **{red:right side}** match the front center → right-handed **Antisune**."
+              ru: "**{red:Антирыбка (Antisune)}: (R U' R') U' (R U' R')**\n«Глазки» **{red:справа}** совпадают с передним центром → правая **«антирыбка»**."
+            strip: "(R U' R') U' (R U' R')"
+          - figure:
+              id: l3e-left-sune
+              spec: 'stage=top case="(L'' U L) U (L'' U L)" arw=L5L1 hl=F2-y,L3-y,L6-y'
+            text:
+              en: "**{red:Left Sune}: (L' U L) U (L' U L)**\nHeadlights on the **{red:left side}** match the front center → left-handed **Left Sune**."
+              ru: "**{red:Левая рыбка (Left Sune)}: (L' U L) U (L' U L)**\n«Глазки» **{red:слева}** совпадают с передним центром → левая **«рыбка»**."
+            strip: "(L' U L) U (L' U L)"
+
+  - type: stage
+    title:
+      en: "2. Two Adjacent Bars (2-Flip)"
+      ru: "2. Два смежных блока (2-Flip)"
+    hint:
+      en: "Hold both bars in the back"
+      ru: "Держим оба блока сзади"
+    intro:
+      en: "Two matching 2-sticker bars sit next to each other (around the solved edge). Hold them **in the back**:"
+      ru: "Два блока по 2 одинаковые наклейки стоят рядом друг с другом (вокруг собранного ребра). Держим их **сзади**:"
+    body:
+      - type: alg_rows
+        strip_side: right
+        rows:
+          - figure:
+              id: l3e-2flip
+              spec: 'stage=top case="(R'' L R L'') U (L'' U'' L)" arw=F3F7 hl=L3-y,L7-y,R1-y,R5-y'
+            text:
+              en: "**{red:2-Flip}: (R' L R L') U (L' U' L)**\nSledgehammer + **U** + left back insert.\n*Mirror (left):* **(L R' L' R) U' (R U R')** *(left sledgehammer + U' + right back insert)*."
+              ru: "**{red:2-Flip}: (R' L R L') U (L' U' L)**\nКувалда + **U** + левый возврат.\n*Зеркально (слева):* **(L R' L' R) U' (R U R')** *(левая кувалда + U' + правый возврат)*."
+            strip: "(R' L R L') U (L' U' L)"
+
+  - type: stage
+    title:
+      en: "3. Two Bars Separated by an Edge"
+      ru: "3. Два блока, разделённых ребром"
+    hint:
+      en: "Separating edge faces you"
+      ru: "Разделяющее ребро смотрит на нас"
+    intro:
+      en: "Hold the Pyraminx so the **edge separating the two bars faces you** (it will be on the left or on the right). **Move that edge down** (**L** or **R'**), do the **reverse trigger with the other hand**, then **restore the edge** (**L'** or **R**):"
+      ru: "Поверните пирамидку так, чтобы **ребро между двумя блоками смотрело на вас** (слева или справа). **Опустите это ребро вниз** (**L** или **R'**), сделайте **обратный пиф-паф другой рукой**, затем **верните ребро обратно** (**L'** или **R**):"
+    body:
+      - type: alg_rows
+        strip_side: right
+        rows:
+          - figure:
+              id: l3e-left-rt
+              spec: 'stage=top case="L (U R U'' R'') L''" arw=F1F5 hl=F2-y,F3-y,L6-y,L7-y'
+            text:
+              en: "**{red:Edge on the left}: L (U R U' R') L'**\n**L** + right trigger + **L'**."
+              ru: "**{red:Ребро слева}: L (U R U' R') L'**\n**L** + правый обратный пиф-паф + **L'**."
+            strip: "L (U R U' R') L'"
+          - figure:
+              id: l3e-right-lt
+              spec: 'stage=top case="R'' (U'' L'' U L) R" arw=F3F7 hl=F1-y,F2-y,R5-y,R6-y'
+            text:
+              en: "**{red:Edge on the right}: R' (U' L' U L) R**\n**R'** + left trigger + **R**."
+              ru: "**{red:Ребро справа}: R' (U' L' U L) R**\n**R'** + левый обратный пиф-паф + **R**."
+            strip: "R' (U' L' U L) R"
+
+  - type: tips
+    title:
+      en: "Tips:"
+      ru: "Подсказки:"
+    items:
+      en:
+        - "**How to read the diagrams:** the Pyraminx is shown from above (yellow face on the bottom; arrows show the first move)."
+      ru:
+        - "**Как читать схемы:** пирамидка показана видом сверху (жёлтая сторона снизу; стрелки показывают первый ход)."

@@ -35,6 +35,11 @@ description: Шпаргалки и PDF-инструкции по сборке к
     <h3>Пирамидка (Pyraminx): метод для начинающих</h3>
     <p>Пошаговая инструкция для новичков.</p>
   </a>
+  <a class="guide-card" href="{{ '/ru/pdf/pyraminx-l3e.pdf' | relative_url }}">
+    <div class="guide-meta"><span class="puzzle-tag">Pyraminx</span><span class="file-tag">PDF</span></div>
+    <h3>Пирамидка (Pyraminx): последние 3 ребра (L3E)</h3>
+    <p>Все 5 случаев L3E в один алгоритм, используя обратные пиф-пафы и кувалду.</p>
+  </a>
 </div>
 
 ## Заметки и статьи
