@@ -1,0 +1,344 @@
+# Batch diagram catalog for all 4 speedcubing PDF guides.
+# Each picture `spec` accepts either:
+#   1. A bare WCA/Pyraminx algorithm string (renders a move-by-move strip), e.g.
+#        "R U R' U'"
+#   2. Space-separated (or URL query) VisualCube / VisualPyraminx parameters, e.g.
+#        "size=150 pzl=2 alg=R2F2R2"
+
+output_dir: out
+formats:
+  - svg
+  - png
+
+groups:
+  # ============================================================================
+  # 1. 3x3 Rubik's Cube: The Beginner's Method
+  # ============================================================================
+  - name: 3x3-beginners
+    defaults: pzl=3 size=320
+    pictures:
+      # Cube Basics
+      - id: alg-right-trigger
+        description: Right 4-moves (right reverse trigger)
+        spec: U R U' R'
+      - id: alg-left-trigger
+        description: Left 4-moves (left reverse trigger)
+        spec: U' L' U L
+
+      # Stage 1. Daisy
+      - id: stage1-daisy-goal
+        description: 4 white edges around the yellow center
+        spec: stage=centers fc=U1:w,U3:w,U5:w,U7:w
+      - id: stage1-case-a
+        description: White edge on the equator (2nd layer)
+        spec: stage=centers fc=U1:w,U3:w,U7:w,F5:w hl=F5 arw=F5U5
+      - id: stage1-alg-a
+        spec: R
+      - id: stage1-case-b
+        description: White sticker faces sideways
+        spec: stage=centers fc=U1:w,U3:w,U5:w,F1:w hl=F1 arw=F1F5
+      - id: stage1-alg-b
+        spec: F
+      - id: stage1-case-c
+        description: White faces down (free top spot first)
+        spec: stage=centers fc=U1:w,U3:w,U5:w,F4:n,R4:n
+      - id: stage1-alg-c
+        spec: F2
+
+      # Stage 2. White Cross
+      - id: stage2-cross-goal
+        description: Solved white cross on bottom
+        spec: stage=cross
+      - id: stage2-alg-match
+        spec: d
+      - id: stage2-match-center
+        description: Edge side color matched with front center
+        spec: stage=centers fc=U1:w,U3:w,U5:w,U7:w,F1:b hl=U7,F1,F4
+      - id: stage2-alg-send-down
+        spec: F2
+      - id: stage2-sent-down
+        description: White petal sent down to white face
+        spec: stage=centers fc=U1:w,U3:w,U5:w,F7:b hl=F4,F7
+
+      # Stage 3. First Layer Corners
+      - id: stage3-fl-goal
+        description: Solved first layer
+        spec: stage=fl
+      - id: stage3-corner-right
+        description: White faces you on the right
+        spec: stage=fl case="U R U' R'" hl=U8,F2,R0
+      - id: stage3-corner-left
+        description: White faces you on the left
+        spec: stage=fl case="U' L' U L y" hl=U8,F2,R0
+      - id: stage3-corner-up
+        description: White faces up
+        spec: stage=fl case="(U R U' R')3" hl=U8,F2,R0
+      - id: stage3-alg-up
+        spec: (U R U' R') x3
+
+      # Stage 4. Second Layer Edges
+      - id: stage4-f2l-goal
+        description: Solved first two layers
+        spec: stage=f2l
+      - id: stage4-edge-right
+        description: Top edge goes right
+        spec: stage=f2l case="U R U' R' y U' L' U L y'" hl=U7,F1 arw=F1F5
+      - id: stage4-alg-edge-right
+        spec: U R U' R' y U' L' U L
+      - id: stage4-edge-left
+        description: Top edge goes left
+        spec: stage=f2l case="y U' L' U L y' U R U' R'" hl=U5,R1 arw=R1R3
+      - id: stage4-alg-edge-left
+        spec: U' L' U L y' U R U' R'
+
+      # Stage 5. Yellow Cross
+      - id: stage5-dot
+        spec: view=plan stage=oell case="f (U R U' R') S' (U R U' R') F'"
+      - id: stage5-line
+        spec: view=plan stage=oell case="F (R U R' U') F'"
+      - id: stage5-9oclock
+        spec: view=plan stage=oell case="F (U R U' R') F'" hl=U1,U3
+      - id: stage5-cross
+        spec: view=plan stage=oell
+      - id: stage5-alg-cross
+        spec: F (U R U' R') F'
+
+      # Stage 6. Yellow Face
+      - id: stage6-yellow-face
+        description: White center flipped to top for corner orientation
+        spec: stage=f2l alg=x2 fc=F6:y,F8:y hl=F8,R6
+      - id: stage6-alg-next-corner
+        spec: D
+
+      # Stage 7. Headlights
+      - id: stage7-headlights
+        description: Headlights on the top layer
+        spec: stage=cll case="U2 x (R' U R') D2 (R U' R') D2 R2 x' U2" hl=F0,F2
+      - id: stage7-alg-tilt
+        spec: x
+      - id: stage7-alg-drop
+        spec: R' U R' D2
+      - id: stage7-alg-jump
+        spec: R U' R' D2
+      - id: stage7-alg-finish
+        spec: R2 x'
+
+      # Stage 8. "Carousel" (Ub-perm)
+      - id: stage8-carousel
+        description: Solved bar in front and 3-edge cycle
+        spec: case="(R' U R' U') (R' U' R' U) (R U R2)" hl=F0,F1,F2 arw=U3U1,U1U5,U5U3
+      - id: stage8-alg-part1
+        spec: R' U R' U'
+      - id: stage8-alg-part2
+        spec: R' U' R' U
+      - id: stage8-alg-part3
+        spec: R U R2
+
+  # ============================================================================
+  # 2. 3x3 Rubik's Cube: Transitioning to 2-Look OLL and 2-Look PLL
+  # ============================================================================
+  - name: 3x3-2look-oll-pll
+    defaults: pzl=3 size=296
+    pictures:
+      # Intermediate Triggers
+      - id: alg-forward-trigger
+        spec: R U R' U'
+      - id: alg-sledgehammer
+        spec: R' F R F'
+
+      # Step 1. Sune Orientation
+      - id: step1-sune
+        spec: view=plan stage=oll case="(R U R' U) R U2' R'" hl=F2
+      - id: step1-alg-sune
+        spec: (R U R' U) R U2' R'
+      - id: step1-orient-1corner
+        description: 1 yellow corner facing up (head at front-left)
+        spec: view=plan stage=oll case="U' R U2' R' (U' R U' R') U"
+      - id: step1-orient-2corners
+        description: 2 yellow corners facing up (front-left faces forward)
+        spec: view=plan stage=oll case="(r U R' U') (r' F R F')" hl=F0
+      - id: step1-orient-0corners
+        description: 0 yellow corners facing up (front-left faces left)
+        spec: view=plan stage=oll case="R U2' (R2' U') (R2 U') R2' U2' R" hl=L2
+
+      # Step 2. 2-Look OLL: Yellow Cross
+      - id: step2-9oclock
+        spec: view=plan stage=oell case="F (U R U' R') F'" hl=U1,U3
+      - id: step2-alg-9oclock
+        spec: F (U R U' R') F'
+      - id: step2-line
+        spec: view=plan stage=oell case="F (R U R' U') F'"
+      - id: step2-alg-line
+        spec: F (R U R' U') F'
+      - id: step2-dot
+        spec: view=plan stage=oell case="f (U R U' R') S' (U R U' R') F'"
+      - id: step2-alg-dot
+        spec: |
+          f (U R U' R')
+          S' (U R U' R') F'
+
+      # Step 3. 2-Look PLL: Permuting Edges
+      - id: step3-pll-ub
+        spec: view=plan case="(R' U R' U') (R' U' R' U) (R U R2)" hl=F0,F1,F2 arw=U3U1,U1U5,U5U3
+      - id: step3-alg-ub
+        spec: |
+          (R' U R' U') (R' U' R' U)
+          (R U R2)
+      - id: step3-pll-ua
+        spec: view=plan case="(R U R' U) R' U' (R2 U' R') U R' U R" hl=F0,F1,F2 arw=U1U3,U3U5,U5U1
+      - id: step3-alg-ua
+        spec: |
+          (R U R' U) R' U'
+          (R2 U' R') U R' U R
+      - id: step3-pll-h
+        spec: view=plan case="(M2' U') (M2' U2') (M2' U') M2'" arw=U1U7,U7U1,U3U5,U5U3
+      - id: step3-alg-h
+        spec: (M2' U') (M2' U2') (M2' U') M2'
+      - id: step3-pll-z
+        spec: view=plan case="M' U' (M2' U') (M2' U') M' U2' M2' U" arw=U7U5,U5U7,U1U3,U3U1
+      - id: step3-alg-z
+        spec: M' U' (M2' U') (M2' U') M' U2' M2'
+
+      # Step 4. 2-Look OLL: Orienting Corners (7 OCLL cases)
+      - id: step4-oll-sune
+        spec: view=plan stage=oll case="(R U R' U) R U2' R'" hl=F2
+      - id: step4-alg-sune
+        spec: (R U R' U) R U2' R'
+      - id: step4-oll-antisune
+        spec: view=plan stage=oll case="R U2' R' (U' R U' R')" hl=L0
+      - id: step4-alg-antisune
+        spec: R U2' R' (U' R U' R')
+      - id: step4-oll-double-sune
+        spec: view=plan stage=oll case="(R U R' U R U2' R')2" hl=L0,L2,R0,R2
+      - id: step4-alg-double-sune
+        spec: (R U R' U R U2' R') x2
+      - id: step4-oll-tshirt
+        spec: view=plan stage=oll case="R U2' (R2' U') (R2 U') R2' U2' R" hl=L0,L2
+      - id: step4-alg-tshirt
+        spec: R U2' (R2' U') (R2 U') R2' U2' R
+      - id: step4-oll-chameleon
+        spec: view=plan stage=oll case="(r U R' U') (r' F R F')" hl=F0,B2
+      - id: step4-alg-chameleon
+        spec: (r U R' U') (r' F R F')
+      - id: step4-oll-bowtie
+        spec: view=plan stage=oll case="F' (r U R' U') r' F R" hl=F2,L0
+      - id: step4-alg-bowtie
+        spec: F' (r U R' U') r' F R
+      - id: step4-oll-headlights
+        spec: view=plan stage=oll case="(R U2' R' U' R U' R') U' (R U R' U R U2' R')" hl=R0,R2
+      - id: step4-alg-headlights
+        spec: |
+          (R U2' R' U' R U' R')
+          U' (R U R' U R U2' R')
+
+      # Step 5. 2-Look PLL: Permuting Corners
+      - id: step5-pll-aa
+        spec: view=plan case="x (R' U R') D2 (R U' R') D2 R2 x'" hl=B0,B2 arw=U0U2,U2U8,U8U0
+      - id: step5-alg-aa
+        spec: |
+          x (R' U R') D2
+          (R U' R') D2 R2 x'
+      - id: step5-pll-y
+        spec: view=plan case="F (R U' R' U') (R U R' F') (R U R' U') (R' F R F')" arw=U0U8,U8U0,U1U3,U3U1
+      - id: step5-alg-y-half1
+        spec: F (R U' R' U') (R U R' F')
+      - id: step5-alg-y-half2
+        spec: (R U R' U') (R' F R F')
+
+  # ============================================================================
+  # 3. 2x2 Rubik's Cube: The Beginner's Method
+  # ============================================================================
+  - name: 2x2-beginners
+    defaults: pzl=2 size=320
+    pictures:
+      - id: alg-right-trigger
+        spec: U R U' R'
+      - id: alg-left-trigger
+        spec: U' L' U L
+
+      # Stage 1. First (White) Layer Corners
+      - id: stage1-anchor
+        description: First white anchor corner at bottom-front-left
+        spec: r=y-25x-30 fc=all:n,L3:o,F2:b,D0:w hl=L3-y,F2-r
+      - id: stage1-fl-goal
+        description: Solved first layer on 2x2
+        spec: stage=fl
+      - id: stage1-corner-right
+        spec: stage=fl case="U R U' R'" hl=U3,F1,R0
+      - id: stage1-corner-left
+        spec: stage=fl case="U' L' U L y" hl=U3,F1,R0
+      - id: stage1-corner-up
+        spec: stage=fl case="(U R U' R')3" hl=U3,F1,R0
+      - id: stage1-alg-up
+        spec: (U R U' R') x3
+
+      # Stage 2. Yellow Face
+      - id: stage2-yellow-face
+        spec: stage=fl alg=x2 fc=F2:y,F3:y hl=F3,R2
+      - id: stage2-alg-next
+        spec: D
+
+      # Stage 3. Bar (Permuting Last Layer Corners)
+      - id: stage3-bar-left
+        description: Matching bar held on the left
+        spec: r=y-25x-30 case="(R' F R F') (R U2' R') U (R U2' R')" hl=L0-y,L1-y
+      - id: stage3-alg-sledgehammer
+        spec: R' F R F'
+      - id: stage3-alg-double-flick
+        spec: R U2' R'
+      - id: stage3-alg-push
+        spec: U
+
+  # ============================================================================
+  # 4. Pyraminx: The Beginner's Layer-by-Layer Method
+  # ============================================================================
+  - name: pyraminx-beginners
+    defaults: pzl=pyr size=442
+    pictures:
+      # Basics
+      - id: basics-top-view
+        spec: pzl=pyr view=top
+      - id: basics-alg-moves
+        spec: R R' L L' U U'
+
+      # Stage 1. Yellow Centers
+      - id: stage1-non-yellow-tip
+        spec: stage=utips hl=F0,L8,R4
+      - id: stage1-bottom-goal
+        spec: view=bottom stage=centers
+      - id: stage1-top-view
+        spec: view=top stage=centers
+
+      # Stage 2. Yellow Edges (First Layer)
+      - id: stage2-fl-goal
+        spec: stage=fl
+      - id: stage2-case1-top-left
+        spec: stage=fl case="R U' R'" arw=F1F6
+      - id: stage2-alg-case1
+        spec: R U' R'
+      - id: stage2-case2-top-right
+        spec: stage=fl case="L' U L" arw=F3F6
+      - id: stage2-alg-case2
+        spec: L' U L
+      - id: stage2-case3-stuck-bottom
+        spec: stage=fl fc=F6:y,D6:g arw=F6F1
+
+      # Stage 3. Last 3 Edges (Top Layer)
+      - id: stage3-case1-cycle
+        description: All 3 edges match bottom layer, top centers twisted (Antisune)
+        spec: stage=l3e case="(R U' R' U' R U' R') U'" hl=R6-r,F3-y
+      - id: stage3-alg-cycle
+        spec: R U' R' U' R U' R'
+      - id: stage3-case2-matching-back
+        description: Only 1 edge matches (held in the back)
+        spec: stage=l3e case="(R' L R L') (U L' U' L)" hl=L3-y,R1-r
+      - id: stage3-alg-sledgehammer
+        spec: R' L R L'
+      - id: stage3-alg-back-insert
+        spec: U L' U' L
+
+      # Stage 4. Twist the Tips
+      - id: stage4-twist-tips
+        spec: case=b'
+      - id: stage4-alg-tips
+        spec: u l r b

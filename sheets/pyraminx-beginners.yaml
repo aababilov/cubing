@@ -1,0 +1,175 @@
+defaults: "pzl=pyr"
+
+title:
+  en: "Pyraminx: The Beginner's Layer-by-Layer Method"
+  ru: "Сборка пирамидки (Pyraminx). Послойный метод для начинающих"
+footer:
+  en: "Arranged by Alexei Ababilov"
+  ru: "Составитель: Алексей Абабилов"
+
+sections:
+  - type: basics
+    title:
+      en: "Pyraminx Basics:"
+      ru: "Устройство пирамидки:"
+    bullets:
+      en:
+        - "**4 faces, 4 tips, 4 centers** (3 stickers each) and **6 edges**."
+        - "**Capital letters (R, L, U, B):** turn a side 120° clockwise; adding **'** means counterclockwise."
+        - "**Tips** rotate independently and **never affect other pieces**, so we leave them for last."
+      ru:
+        - "**4 грани, 4 уголка, 4 тройки центров и 6 рёбер.**"
+        - "**Большие буквы (R, L, U, B):** поворот стороны на 120° по часовой стрелке; знак **'** означает против часовой."
+        - "**Уголки** вращаются независимо и **{red:ничего не сбивают}**, поэтому их оставляем на конец."
+    figure:
+      id: top-view
+      spec: "stage=full"
+      caption:
+        en: "**Top view**\n(yellow on bottom)"
+        ru: "**Вид сверху**\n(жёлтый снизу)"
+    boxes:
+      - title:
+          en: "Basic moves (right, left and top sides)"
+          ru: "Базовые ходы (правая, левая и верхняя стороны)"
+        strip: "R R' L L' U U'"
+        caption:
+          en: "**R, L'** up  ·  **R', L** down  ·  **U** left  ·  **U'** right"
+          ru: "**{red:R, L'}** вверх  ·  **{red:R', L}** вниз  ·  **U** влево  ·  **U'** вправо"
+
+  - type: stage
+    title:
+      en: "Stage 1. Yellow Centers (Bottom Face)"
+      ru: "Этап 1. Жёлтые центры (на дне)"
+    hint:
+      en: "Yellow face on bottom"
+      ru: "Жёлтая грань снизу"
+    bullets:
+      en:
+        - "**Find the tip with no yellow on it** (it only has green, red and blue)."
+        - "Hold the Pyraminx with this tip pointing **straight up**, so the yellow face is on the bottom."
+        - "Turn the **left (L)**, **right (R)** and **back (B)** sides until **all 3 yellow centers** are on the bottom face (ignore the tips for now)."
+      ru:
+        - "**Найдите уголок, на котором нет жёлтого цвета** (на нём только зелёный, красный и синий)."
+        - "Возьмите пирамидку этим уголком **{red:строго вверх}**, тогда жёлтая грань окажется внизу."
+        - "Покрутите **левую (L)**, **правую (R)** и **заднюю (B)** стороны, пока все **{red:3 жёлтых центра}** не встанут на нижнюю грань (уголки пока не трогаем)."
+    side_strip:
+      - id: stage1-utips
+        spec: "stage=utips"
+        caption:
+          en: "**1. Non-yellow tip up**"
+          ru: "**1. Без жёлтого вверх**"
+      - id: stage1-goal-bottom
+        spec: "view=bottom stage=centers"
+        caption:
+          en: "**2. {red:Goal}** (bottom)"
+          ru: "**2. {red:Цель снизу}** (дно)"
+      - id: stage1-top
+        spec: "stage=centers"
+        caption:
+          en: "**3. Top view**"
+          ru: "**3. Вид сверху**"
+
+  - type: stage
+    title:
+      en: "Stage 2. Yellow Edges (First Layer)"
+      ru: "Этап 2. Жёлтые рёбра (первый слой)"
+    hint:
+      en: "Matching side color faces you"
+      ru: "Боковой цвет ребра смотрит на нас"
+    intro:
+      en: "Each yellow edge belongs on the bottom between the two matching centers. Keeping yellow on the bottom, hold that side in front of you and turn the top (U or U') **until the edge's matching side sticker faces you:**"
+      ru: "Каждое жёлтое ребро встаёт внизу между двумя центрами своего цвета. Не переворачивая пирамидку, поверните нужную грань к себе и крутите верх (U или U'), пока **{red:боковая наклейка жёлтого ребра не окажется спереди:}**"
+    goal:
+      id: stage2-goal-fl
+      spec: "stage=fl"
+      caption:
+        en: "**{red:Goal:}**\n**First layer**\n(yellow on bottom)"
+        ru: "**{red:Цель:}**\n**первый слой**\n(жёлтый снизу)"
+    body:
+      - type: case_grid
+        cases:
+          - figure: 'stage=fl case="R U'' R''" arw=F1F6'
+            strip: "R U' R'"
+            text:
+              en: "**Case 1.**\nTop-left:\n**{red:R U' R'}**"
+              ru: "**Случай 1.**\nСверху-слева:\n**{red:R U' R'}**"
+          - figure: 'stage=fl case="L'' U L" arw=F3F6'
+            strip: "L' U L"
+            text:
+              en: "**Case 2.**\nTop-right:\n**{red:L' U L}**"
+              ru: "**Случай 2.**\nСверху-справа:\n**{red:L' U L}**"
+          - figure: "stage=fl fc=F6:y,D6:g arw=F6F1"
+            strip: "R U' R'"
+            text:
+              en: "**Case 3.**\nStuck at bottom:\n{red:**pop out: R U' R'**}\nthen Case 1 or 2"
+              ru: "**Случай 3.**\nЗастряло внизу:\n{red:**выбить R U' R'**}\nи далее 1 или 2"
+
+  - type: stage
+    title:
+      en: "Stage 3. Last 3 Edges (Top Layer)"
+      ru: "Этап 3. Последние 3 ребра (верхний слой)"
+    hint:
+      en: "Match at least 1 edge to the bottom"
+      ru: "Совмещаем хотя бы 1 ребро с низом"
+    intro:
+      en: "Turn the top (U or U') until **at least one edge completely matches the bottom layer**. There are two cases:"
+      ru: "Вращайте верх (U или U'), пока **хотя бы одно ребро полностью не совпадёт с нижним слоем**. Возможны два случая:"
+    body:
+      - type: alg_rows
+        rows:
+          - figure:
+              id: stage3-cycle
+              spec: 'stage=l3e case="(R U'' R'' U'' R U'' R'') U''"'
+            intro:
+              en: "**Case 1. All 3 edges match the bottom layer (Cycle / Antisune):** if the top centers don't match, do the **Cycle** (**{red:R U' R' U' R U' R'}**) **1 or 2 times** until the top layer is solved, then align the top (U or U')."
+              ru: "**Случай 1. Все 3 ребра совпали с нижним слоем («Антирыбка»):** если верхние центры не совпадают, делайте **{red:«Антирыбку» (R U' R' U' R U' R') 1 или 2 раза}**, пока верхний слой не соберётся, затем доверните верх (U или U')."
+            strip: "R U' R' U' R U' R'"
+            note:
+              en: "The right side alternates up and down while the top always turns right."
+              ru: "Правая двигается попеременно то вверх, то вниз, а верхняя всегда вправо."
+          - figure:
+              id: stage3-sledge
+              spec: 'stage=l3e case="(R'' L R L'') (U L'' U'' L)"'
+              caption:
+                en: "**{red:Matching edge\nin the back}**"
+                ru: "**Совпавшее ребро\nдержим сзади**"
+            intro:
+              en: "**Case 2. Only 1 edge matches:** hold it **in the back** and do two 4-move sequences:"
+              ru: "**Случай 2. Совпало только 1 ребро:** поверните его **{red:строго сзади}** и выполните две четвёрки:"
+            steps:
+              - strip: "R' L R L'"
+                text:
+                  en: "**1. Right sledgehammer (R' L R L'):** down, down, up, up. **{red:The yellow edge pops up to the top-left.}**"
+                  ru: "**1. Кувалда (R' L R L'):** вниз, вниз, вверх, вверх. **{red:Жёлтое ребро выскочит сверху-слева.}**"
+              - strip: "U L' U' L"
+                text:
+                  en: "**2. Left back insert (U L' U' L):** insert the yellow edge back into the bottom."
+                  ru: "**2. Левый возврат (U L' U' L):** вставляем жёлтое ребро обратно вниз."
+            after:
+              en: "After this, the top layer is either **solved immediately** or becomes **Case 1** (1 or 2 Cycles)."
+              ru: "После этого верхний слой либо **соберётся сразу**, либо перейдёт в **{red:случай 1 (1 или 2 «Рыбки»)}**."
+
+  - type: stage
+    layout: compact
+    figure:
+      id: stage4-tips
+      spec: 'stage=full alg="u l r b"'
+    title:
+      en: "Stage 4. Twist the Tips"
+      ru: "Этап 4. Поворачиваем уголки"
+    text:
+      en: "The rest of the Pyraminx is already solved. Just twist the **4 small tips** to match the adjacent centers."
+      ru: "Вся основа пирамидки уже собрана. Осталось довернуть **{red:4 маленьких уголка (u, l, r, b)}** по цветам соседних центров."
+    strip: "u l r b"
+
+  - type: tips
+    title:
+      en: "Tips:"
+      ru: "Подсказки:"
+    items:
+      en:
+        - "**Mirror of Case 2 (right-handed finish):** left sledgehammer **(L R' L' R)**, then right back insert **U' (R U R')**."
+        - "**How to read the diagrams:** the Pyraminx is shown from above (yellow face on the bottom)."
+      ru:
+        - "**Зеркальный вариант случая 2 (правой рукой):** левая кувалда **{red:(L R' L' R)}**, затем правый возврат **{red:U' (R U R')}**."
+        - "**Как читать схемы:** пирамидка показана видом сверху (жёлтая сторона снизу)."

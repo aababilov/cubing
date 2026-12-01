@@ -1,0 +1,324 @@
+defaults: "pzl=3"
+
+title:
+  en: "3×3 Cube: The Beginner's Method"
+  ru: "Сборка кубика 3×3 (метод обратного пиф-пафа)"
+footer:
+  en: "Arranged by Alexei Ababilov"
+  ru: "Составитель: Алексей Абабилов"
+
+pages:
+  - subtitle:
+      en: "First Two Layers"
+      ru: "Первые два слоя"
+    sections:
+      - type: basics
+        title:
+          en: "Cube Basics:"
+          ru: "Ориентиры кубика:"
+        bullets:
+          en:
+            - "**Centers** never move and set each face's color."
+            - "**\"Plus yellow\" rule** for centers: white is opposite yellow, red ↔ orange, blue ↔ green."
+            - "**{red:Keep the yellow center on top almost the entire time!}**"
+          ru:
+            - "**Центры** не двигаются и задают цвет грани."
+            - "**Правило «плюс жёлтый» для центров:** белый напротив жёлтого, красный ↔ оранжевый, синий ↔ зелёный."
+            - "**{red:Жёлтый центр держим почти всегда сверху.}**"
+        boxes:
+          - title:
+              en: "Right 4-moves ({red:right reverse trigger})"
+              ru: "Правая четвёрка ({red:обратный пиф-паф})"
+            strip: "U R U' R'"
+            caption:
+              en: "Use your **{red:right}** hand for the first two moves.\nTop **{red:push}** → Right **{red:up}** → Top **{red:back}** → Right **{red:down}**"
+              ru: "Верхнюю **{red:толкнуть}** → Правая **{red:вверх}** →\nВерхнюю **{red:вернуть}** → Правая **{red:вниз}**"
+          - title:
+              en: "Left 4-moves ({red:left reverse trigger})"
+              ru: "Левая четвёрка ({red:левый обратный пиф-паф})"
+            strip: "U' L' U L"
+            caption:
+              en: "Use your **{red:left}** hand for the first two moves.\nTop **{red:push}** → Left **{red:up}** → Top **{red:back}** → Left **{red:down}**"
+              ru: "Верхнюю **{red:толкнуть}** → Левая **{red:вверх}** →\nВерхнюю **{red:вернуть}** → Левая **{red:вниз}**"
+
+      - type: stage
+        title:
+          en: "Stage 1. Daisy (4 white edges around the yellow center)"
+          ru: "Этап 1. Ромашка (4 белых ребра вокруг жёлтого центра)"
+        hint:
+          en: "Yellow center on top"
+          ru: "Жёлтый центр сверху"
+        intro:
+          en: "Find the 4 white edges (two-color pieces with a white sticker) and bring them up to the yellow center."
+          ru: "Ищем 4 белых ребра (двухцветные детали с белой наклейкой) и поднимаем их к жёлтому центру."
+        goal:
+          id: stage1-daisy-goal
+          spec: "fc=all:n,U4:y,U1:w,U3:w,U5:w,U7:w"
+        body:
+          - type: case_grid
+            strip_position: beside
+            cases:
+              - figure: "fc=all:n,U4:y,F5:w,R3:r arw=F5U5"
+                strip: "R"
+                text:
+                  en: "**A. On the equator (2nd layer):**\nbring it up in 1 move (if the top spot is taken, turn the top face first)."
+                  ru: "**А. На экваторе (2-й слой):**\nподнимаем в 1 ход (если место сверху занято – сначала крутим верхнюю грань)."
+              - figure: "fc=all:n,U4:y,F1:w,U7:b arw=F1F5"
+                strip: "F"
+                text:
+                  en: "**B. White faces sideways** (in the bottom or top layer):\nturn the front face to move it to the equator (Case A), then lift it up."
+                  ru: "**Б. Белый смотрит вбок** (в нижнем или верхнем слое):\nповоротом передней грани переводим на экватор (получили случай А), затем поднимаем."
+              - figure: "fc=all:n,U4:y,F7:r,D1:w arw=F7U7"
+                strip: "F2"
+                text:
+                  en: "**C. White faces down:**\nfree the spot above it and turn the face twice."
+                  ru: "**В. Белый смотрит вниз:**\nосвобождаем место сверху и крутим грань дважды."
+
+      - type: stage
+        title:
+          en: "Stage 2. White Cross"
+          ru: "Этап 2. Белый крест внизу"
+        hint:
+          en: "Yellow center stays on top"
+          ru: "Жёлтый центр остаётся сверху"
+        intro:
+          en: "Move all 4 white petals down to the white face."
+          ru: "Переводим все 4 белых лепестка вниз на белую грань."
+        goal:
+          id: stage2-cross-goal
+          spec: "stage=cross"
+        body:
+          - type: case_grid
+            strip_position: left
+            cases:
+              - strip: "d"
+                figure: "fc=all:n,U4:y,U7:w,F1:b,F4:b"
+                text:
+                  en: "**1. Match with the center:**\nturn the two bottom layers together until the edge's side color matches its center."
+                  ru: "**1. Совмещаем с центром:**\nкрутим два нижних слоя вместе, пока боковой цвет ребра не совпадёт с центром."
+              - strip: "F2"
+                figure: "fc=all:n,U4:y,F4:b,F7:b,D1:w"
+                text:
+                  en: "**2. Send it down:**\nturn the front face twice (like a steering wheel).\n\nRepeat for all 4 edges."
+                  ru: "**2. Опускаем вниз:**\nповорачиваем переднюю грань дважды (как руль).\n\nПовторяем для всех 4 рёбер."
+
+      - type: stage
+        title:
+          en: "Stage 3. First Layer Corners"
+          ru: "Этап 3. Уголки первого (белого) слоя"
+        hint:
+          en: "Place corner above its spot"
+          ru: "Ставим уголок над своим местом"
+        intro:
+          en: "Turn the top face to position a white corner between its matching centers. Check where the white sticker is facing (front or up)."
+          ru: "Вращаем верхнюю грань, чтобы поставить белый уголок между центрами его цветов. Смотрим на белую наклейку."
+        goal:
+          id: stage3-fl-goal
+          spec: "stage=fl"
+        body:
+          - type: case_grid
+            cases:
+              - figure: 'stage=fl case="U R U'' R''"'
+                strip: "U R U' R'"
+                text:
+                  en: "**White faces you on the right:**\n**{red:Right 4-moves}**"
+                  ru: "**Белый смотрит на нас {red:справа}:**\n**{red:правая четвёрка}**"
+              - figure: 'stage=fl r=y-38x-30 case="U'' L'' U L"'
+                strip: "U' L' U L"
+                text:
+                  en: "**White faces you on the left:**\n**{red:Left 4-moves}**"
+                  ru: "**Белый смотрит на нас {red:слева}:**\n**{red:левая четвёрка}**"
+              - figure: 'stage=fl case="(U R U'' R'')3"'
+                strip: "(U R U' R') x3"
+                text:
+                  en: "**White faces up:**\n**{red:Right 4-moves\n3 times}**"
+                  ru: "**Белый смотрит вверх:**\n**{red:правая четвёрка\n3 раза}**"
+
+      - type: stage
+        title:
+          en: "Stage 4. Second Layer Edges"
+          ru: "Этап 4. Рёбра второго слоя (средний пояс)"
+        hint:
+          en: "Find a top edge without yellow"
+          ru: "Ищем сверху ребро без жёлтого цвета"
+        intro:
+          en: "Match the edge's side color with its center. Check which way the edge goes (right or left)."
+          ru: "Совмещаем боковой цвет ребра с его центром. Смотрим, куда должно пойти ребро (вправо или влево)."
+        goal:
+          id: stage4-f2l-goal
+          spec: "stage=f2l"
+        body:
+          - type: alg_rows
+            strip_side: right
+            rows:
+              - figure: 'stage=f2l case="U R U'' R'' y U'' L'' U L"'
+                strip: "U R U' R' y U' L' U L"
+                text:
+                  en: "**{red:Edge goes right:}**\nRight 4-moves →\nrotate to white corner →\nLeft 4-moves"
+                  ru: "**{red:Ребро идёт вправо:}**\nПравая четвёрка →\nперехват к белому уголку →\nлевая четвёрка"
+              - figure: 'stage=f2l r=y-38x-30 case="U'' L'' U L y'' U R U'' R''"'
+                strip: "U' L' U L y' U R U' R'"
+                text:
+                  en: "**{red:Edge goes left:}**\nLeft 4-moves →\nrotate to white corner →\nRight 4-moves"
+                  ru: "**{red:Ребро идёт влево:}**\nЛевая четвёрка →\nперехват к белому уголку →\nправая четвёрка"
+
+      - type: tips
+        title:
+          en: "Troubleshooting Tips:"
+          ru: "Подсказки:"
+        items:
+          en:
+            - "**In stage 2, the yellow center left the top:** you turned the middle layer instead of the front face. Turn only the front face."
+            - "**In stage 3, a white corner is stuck at the bottom:** hold it at the front-right and do the Right 4-moves once, and the corner will pop up to the top."
+            - "**In stage 4, if the edge piece is stuck in the second layer:** replace it with any edge piece from the top layer using \"Edge goes right\" or \"Edge goes left\"; this will cause the edge piece to pop up to the top layer."
+          ru:
+            - "**На этапе 2 жёлтый центр уехал с крыши:** вы повернули средний ряд вместо передней грани. Крутите саму переднюю грань."
+            - "**На этапе 3 белый уголок застрял внизу криво:** держите его справа спереди и сделайте одну правую четвёрку – он выпрыгнет наверх."
+            - "**На этапе 4 нужное ребро застряло во втором слое:** поместите на его место любое ребро из верхнего слоя, используя «Ребро вправо» или «Ребро влево», и нужное ребро выскочит наверх."
+
+  - subtitle:
+      en: "Last Layer"
+      ru: "Третий слой"
+    sections:
+      - type: stage
+        title:
+          en: "Stage 5. Yellow Cross (Orienting Last Layer Edges)"
+          ru: "Этап 5. Жёлтый крест (разворот рёбер третьего слоя)"
+        intro:
+          en: "Look only at the yellow edges on top (ignore the corners for now)."
+          ru: "Смотрим только на жёлтые рёбра сверху (на уголки внимания не обращаем)."
+        body:
+          - type: step_strip
+            items:
+              - id: stage5-dot
+                spec: 'view=plan stage=oell case="f (U R U'' R'') S'' (U R U'' R'') F''"'
+                caption:
+                  en: "**Dot**"
+                  ru: "**Точка**"
+              - id: stage5-line
+                spec: 'view=plan stage=oell case="F (R U R'' U'') F''"'
+                caption:
+                  en: "**Line**"
+                  ru: "**Палка**"
+              - id: stage5-9oclock
+                spec: 'view=plan stage=oell case="F (U R U'' R'') F''"'
+                caption:
+                  en: "**{red:9 o'clock}**"
+                  ru: "**{red:«9 часов»}**"
+              - id: stage5-cross
+                spec: "view=plan stage=oell"
+                caption:
+                  en: "**Cross**"
+                  ru: "**Крест**"
+              - box:
+                  title:
+                    en: "Yellow Cross Algorithm: F ({red:right 4-moves}) F'"
+                    ru: "Алгоритм жёлтого креста: F ({red:правая четвёрка}) F'"
+                  strip: "F (U R U' R') F'"
+          - type: bullets
+            items:
+              en:
+                - "If you see **{red:9 o'clock}** on top (two yellow edges at the left and back), do the algorithm once to get the cross."
+                - "If you see a **dot** or **line**, do the algorithm from any angle to get **9 o'clock**, place it at back-left and do it once more."
+              ru:
+                - "Если сверху **{red:«9 часов»}** (два жёлтых ребра нужно поставить слева и сзади) – делаем алгоритм 1 раз и получаем крест."
+                - "Если сверху **точка** или **палка** – делаем алгоритм из любого положения, получаем **«9 часов»**, ставим их влево-назад и делаем ещё раз."
+
+      - type: stage
+        title:
+          en: "Stage 6. Yellow Face (Orienting Last Layer Corners)"
+          ru: "Этап 6. Жёлтая грань (разворот уголков)"
+        hint:
+          en: "The only time we flip white to the top"
+          ru: "Единственный раз переворачиваем белым вверх"
+        goal:
+          id: stage6-flip
+          spec: 'stage=f2l alg="x2" fc=U0:w,U1:w,U2:w,U3:w,U4:w,U5:w,U6:w,U7:w,U8:w,F0:g,F1:g,F2:g,F3:g,F4:g,F5:g,R0:r,R1:r,R2:r,R3:r,R4:r,R5:r,F8:y,R6:g,D2:r'
+        bullets:
+          en:
+            - "Flip the cube so the **{red:white center is on top and yellow is on the bottom.}**"
+            - "Hold an unsolved yellow corner at the **bottom-front-right**."
+            - "Do the **{red:Right 4-moves 2 or 4 times}** until this corner's yellow sticker faces down (the upper layers will temporarily scramble; don't worry, they will fix themselves)."
+            - "Without rotating the whole cube, **{red:turn only the bottom face}** to bring the next corner into position and repeat the Right 4-moves until its yellow sticker faces down."
+            - "Finally, flip the cube back with yellow on top."
+          ru:
+            - "Переверните кубик **{red:белым центром вверх, а жёлтым – вниз.}**"
+            - "Держите неразвёрнутый жёлтый уголок **спереди-справа внизу**."
+            - "Выполняйте **{red:правую четвёрку 2 или 4 раза}**, пока этот уголок не повернётся жёлтой наклейкой вниз (остальные два слоя временно разберутся – это не страшно, потом всё починится)."
+            - "Не поворачивая весь кубик, **{red:поверните только нижнюю грань}**, подставляя следующий уголок, и снова крутите правую четвёрку, чтобы развернуть его жёлтой наклейкой вниз."
+            - "В конце верните кубик жёлтым вверх."
+        body:
+          - type: step_strip
+            items:
+              - card:
+                  text:
+                    en: "**1. Twist corner (2× or 4×):**"
+                    ru: "**1. Разворот уголка (2 или 4 раза):**"
+                  strip: "U R U' R'"
+              - card:
+                  text:
+                    en: "**2. Next corner:**"
+                    ru: "**2. Следующий уголок:**"
+                  strip: "D"
+
+      - type: stage
+        title:
+          en: "Stage 7. Headlights (Permuting Last Layer Corners)"
+          ru: "Этап 7. «Глазки» (перестановка углов третьего слоя)"
+        hint:
+          en: "Yellow on top, headlights at the back"
+          ru: "Жёлтый сверху, «глазки» смотрят назад"
+        intro:
+          en: "Find **{red:headlights}** on any side of the top layer (two matching corner stickers) and put them **{red:at the back}** (if there are **no headlights**, do the algorithm once from any side and headlights will appear; if there are **{red:headlights on all sides}**, skip this stage)."
+          ru: "Ищем на боковой стороне верхнего слоя **{red:«глазки»}** (две одинаковые угловые наклейки) и ставим их **{red:сзади}** (если **{red:«глазок» нет}** – сделайте алгоритм 1 раз с любой стороны, и глазки появятся; если **{red:«глазки» со всех сторон}** – пропускаем этот этап)."
+        goal:
+          id: stage7-headlights
+          spec: 'stage=pll case="x (R'' U R'') D2 (R U'' R'') D2 R2 x''"'
+        body:
+          - type: alg_rows
+            rows:
+              - strip: "x"
+                text:
+                  en: "**1. Tilt away (x):** tilt the cube up away from you so the white face looks straight at you."
+                  ru: "**1. Поворот от себя (x):** поворачиваем кубик вверх от себя так, чтобы белая грань смотрела прямо на нас."
+              - strip: "R' U R' D2"
+                text:
+                  en: "**2. Drop:** right down (R'), the white pair on top runs left (U), right down (R'), bottom face twice (D2)."
+                  ru: "**2. Спуск:** правую вниз (R'), белая пара сверху убегает влево (U), правую вниз (R'), нижнюю грань дважды (D2)."
+              - strip: "R U' R' D2"
+                text:
+                  en: "**3. Jump:** right up (R), the white pair returns right (U'), right down (R'), bottom face twice (D2)."
+                  ru: "**3. Прыжок:** правую вверх (R), белая пара возвращается вправо (U'), правую вниз (R'), нижнюю грань дважды (D2)."
+              - strip: "R2 x'"
+                text:
+                  en: "**4. Finish:** right up twice (R2: white face is restored) and tilt the cube back with white on the bottom (x')."
+                  ru: "**4. Финиш:** правую дважды наверх (R2 – белая грань собралась) и возвращаем кубик на себя белым вниз (x')."
+
+      - type: stage
+        title:
+          en: "Stage 8. \"Carousel\" (Permuting Last Layer Edges)"
+          ru: "Этап 8. «Карусель» (перестановка рёбер третьего слоя)"
+        hint:
+          en: "Yellow on top, solved bar in front"
+          ru: "Жёлтый сверху, собранный блок спереди"
+        intro:
+          en: "Find a solid bar of 3 matching stickers in the top row and place it **{red:facing you}** (if there is **no bar**, do the algorithm once from any side and a bar will appear; if there are **{red:bars on all sides, adjust the upper face}**). Do the algorithm once or twice to solve the top layer."
+          ru: "Ищем в верхнем слое **{red:блок}** из 3 одинаковых наклеек и ставим его **{red:перед собой}** (если **{red:блока нет}**, сделайте алгоритм 1 раз с любой стороны, и блок появится; если **{red:блоки со всех сторон}**, доверните верхнюю грань). Выполняем алгоритм один или два раза, чтобы собрать верхний слой."
+        goal:
+          id: stage8-carousel
+          spec: 'stage=pll case="(R'' U R'' U'') (R'' U'' R'' U) (R U R2)" arw=U3U1,U1U5,U5U3'
+        body:
+          - type: alg_rows
+            rows:
+              - strip: "R' U R' U'"
+                text:
+                  en: "**1. First 4 moves:**\nright down (R'), top left (U),\nright down (R'), top right (U')."
+                  ru: "**{red:1. Первая четвёрка:}**\nправая вниз (R'), верхняя влево (U),\nправая вниз (R'), верхняя вправо (U')."
+              - strip: "R' U' R' U"
+                text:
+                  en: "**2. Second 4 moves:**\nright down (R'), top right (U'),\nright down (R'), top left (U)."
+                  ru: "**{red:2. Вторая четвёрка:}**\nправая вниз (R'), верхняя вправо (U'),\nправая вниз (R'), верхняя влево (U)."
+              - strip: "R U R2"
+                text:
+                  en: "**3. Fix the white bar:** right up (R), place the bar on the right (U) and send the white bar to the bottom layer (R2)."
+                  ru: "**{red:3. Чиним белый блок:}** поднимаем правую вверх (R), помещаем блок справа (U) и отправляем белый блок в нижний слой (R2)."

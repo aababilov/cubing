@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="135" height="178" viewBox="0 0 135.00 178.00">
+  <path d="M15.49 15.49 L119.49 15.49 L119.49 119.49 L15.49 119.49 Z" fill="#ffffff"/>
+  <path d="M15.49 15.49 L67.49 15.49 L67.49 67.49 L15.49 67.49 Z" fill="#d1d1d1"/>
+  <path d="M67.49 15.49 L119.49 15.49 L119.49 67.49 L67.49 67.49 Z" fill="#d1d1d1"/>
+  <path d="M15.49 67.49 L119.49 67.49" fill="none" stroke="#000000" stroke-width="4.20" stroke-linejoin="miter"/>
+  <path d="M67.49 15.49 L67.49 119.49" fill="none" stroke="#000000" stroke-width="2.66" stroke-linejoin="miter"/>
+  <path d="M15.49 15.49 L119.49 15.49 L119.49 119.49 L15.49 119.49 Z" fill="none" stroke="#000000" stroke-width="2.66" stroke-linejoin="miter"/>
+  <path d="M107.01 37.84 L47.33 37.84 L47.33 31.26 L27.97 41.49 L47.33 51.72 L47.33 45.14 L107.01 45.14 Z" fill="#d4143a"/>
+  <text x="67.49" y="158.21" font-family="Liberation Sans, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="30.98" text-anchor="middle" fill="#000000">U</text>
+</svg>

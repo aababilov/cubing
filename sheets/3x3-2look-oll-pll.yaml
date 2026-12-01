@@ -1,0 +1,264 @@
+defaults: "pzl=3"
+
+title:
+  en: "3×3 Cube: 2-Look OLL and 2-Look PLL"
+  ru: "Кубик 3×3: 2-Look OLL и 2-Look PLL"
+footer:
+  en: "Arranged by Alexei Ababilov"
+  ru: "Составитель: Алексей Абабилов"
+
+pages:
+  - subtitle:
+      en: "Steps 1–3 (Sune, cross and PLL edges)"
+      ru: "Шаги 1–3 (рыбка, крест и рёбра PLL)"
+    sections:
+      - type: basics
+        title:
+          en: "New moves for intermediate solvers:"
+          ru: "Новые движения для продолжающих:"
+        bullets:
+          en:
+            - "**Wide moves (r, f):** turn the face together with the middle slice (two layers at once)."
+            - "**Middle slice M' and M2'** (between R and L): flick upward away from you (M': ring finger, M2': ring + middle)."
+            - "**Middle slice S'** (between F and B): counter-clockwise, same direction as F'."
+          ru:
+            - "**Широкие ходы (r, f):** крутим грань вместе со средним слоем (два слоя сразу)."
+            - "**Средний слой M' и M2'** (между правой и левой гранями): снизу вверх от себя (M' – безымянным, M2' – безымянным + средним)."
+            - "**Средний слой S'** (между передней и задней гранями): против часовой, как и F'."
+        boxes:
+          - title:
+              en: "{red:Forward Trigger} (R U R' U')"
+              ru: "{red:Прямой пиф-паф} (R U R' U')"
+            strip: "R U R' U'"
+            caption:
+              en: "Right **{red:up}** → Top **{red:left}** →\nRight **{red:down}** → Top **{red:right}**"
+              ru: "Правая **{red:вверх}** → Верх **{red:влево}** →\nПравая **{red:вниз}** → Верх **{red:вправо}**"
+          - title:
+              en: "{red:Sledgehammer} (R' F R F')"
+              ru: "{red:«Кувалда»} (R' F R F')"
+            strip: "R' F R F'"
+            caption:
+              en: "Right **{red:slams down}** → Front **{red:slams down}** →\nRight **{red:goes back}** → Front **{red:goes back}**"
+              ru: "Правая **{red:бьёт вниз}** → Передняя **{red:бьёт вниз}** →\nПравая **{red:обратно}** → Передняя **{red:обратно}**"
+
+      - type: stage
+        title:
+          en: "Step 1. No more cube flips: Sune (Stage 6)"
+          ru: "Шаг 1. Жёлтая грань без переворотов кубика: «рыбка» (этап 6)"
+        hint:
+          en: "Yellow center stays on top"
+          ru: "Жёлтый центр всегда сверху"
+        body:
+          - type: alg_rows
+            rows:
+              - figure:
+                  id: ocll-sune
+                  spec: 'view=plan stage=oll case="(R U R'' U) R U2'' R''"'
+                strip: "(R U R' U) R U2' R'"
+                text:
+                  en: "**{red:Sune (\"fish\")}: (R U R' U) R U2' R'**\n**1. R U R' U:** lift the right face (R), push the pair left (U), drop (R'), push the pair further back (U).\n**2. R U2' R':** lift (R), return the pair with a double turn (U2') and drop (R')."
+                  ru: "**{red:Алгоритм «рыбка» (Sune)}: (R U R' U) R U2' R'**\n**1. R U R' U:** поднимаем правую грань (R), уводим пару влево (U), опускаем (R'), отгоняем пару дальше (U).\n**2. R U2' R':** поднимаем (R), двойным ходом возвращаем пару (U2') и опускаем (R')."
+          - type: text
+            text:
+              en: "**How to orient any yellow corners using only Sune** (count yellow corners on top and align the front-left corner):"
+              ru: "**Как собрать любые жёлтые углы одной «рыбкой»** (считаем жёлтые углы сверху и выравниваем передний левый угол):"
+          - type: case_grid
+            cases:
+              - figure:
+                  id: sune-1-corner
+                  spec: 'view=plan stage=oll case="(R U R'' U) R U2'' R''" hl=U6'
+                text:
+                  en: "**{red:1 yellow corner}** facing up:\nplace this corner at **{red:front-left}** (\"head of the fish\")."
+                  ru: "**{red:1 жёлтый уголок вверх:}**\nставим этот уголок **{red:спереди-слева}** («голова рыбки»)."
+              - figure:
+                  id: sune-2-corners
+                  spec: 'view=plan stage=oll case="F'' (r U R'' U'') r'' F R" hl=F0'
+                text:
+                  en: "**{red:2 yellow corners}** facing up:\nturn the top layer until a yellow sticker at **{red:front-left}** faces **{red:forward}** (at you)."
+                  ru: "**{red:2 жёлтых уголка вверх:}**\nкрутим верх (U), пока **{red:спереди-слева}** жёлтая наклейка не посмотрит **{red:вперёд}** (на нас)."
+              - figure:
+                  id: sune-0-corners
+                  spec: 'view=plan stage=oll case="(R U R'' U R U2'' R'')2" hl=L2'
+                text:
+                  en: "**{red:0 yellow corners}** facing up:\nturn the top layer until a yellow sticker at **{red:front-left}** faces **{red:left}**."
+                  ru: "**{red:0 жёлтых уголков вверх:}**\nкрутим верх (U), пока **{red:спереди-слева}** жёлтая наклейка не посмотрит **{red:влево}**."
+
+      - type: stage
+        title:
+          en: "Step 2. 2-Look OLL: yellow cross (Stage 5)"
+          ru: "Шаг 2. 2-Look OLL: жёлтый крест (этап 5)"
+        hint:
+          en: "Solve cross in 1 algorithm"
+          ru: "Любой крест за 1 алгоритм"
+        body:
+          - type: case_grid
+            cases:
+              - figure:
+                  id: oell-9oclock
+                  spec: 'view=plan stage=oell case="F (U R U'' R'') F''"'
+                text:
+                  en: "**{red:1. \"9 o'clock\"} (left and back): F (U R U' R') F'**\nFamiliar alg: F + Reverse Trigger + F'"
+                  ru: "**{red:1. «9 часов»} (слева и сзади): F (U R U' R') F'**\nЗнакомый алгоритм: F + обратный пиф-паф + F'"
+                strip: "F (U R U' R') F'"
+              - figure:
+                  id: oell-line
+                  spec: 'view=plan stage=oell case="F (R U R'' U'') F''"'
+                text:
+                  en: "**{red:2. \"Line\"} (horizontal): F (R U R' U') F'**\nSimilar alg: F + Forward Trigger + F'"
+                  ru: "**{red:2. «Палка»} (горизонтально): F (R U R' U') F'**\nПохожий алгоритм: F + прямой пиф-паф + F'"
+                strip: "F (R U R' U') F'"
+          - type: alg_rows
+            strip_side: right
+            rows:
+              - figure:
+                  id: oell-dot
+                  spec: 'view=plan stage=oell case="f (U R U'' R'') S'' (U R U'' R'') F''"'
+                text:
+                  en: "**{red:3. \"Dot\"} (any angle): f (U R U' R') S' (U R U' R') F'**\nStart with wide f (two front layers), do the first **reverse trigger**, in the middle return only the S' slice (push down with left index), do the second **reverse trigger** and finish with F'."
+                  ru: "**{red:3. «Точка»} (любой стороной): f (U R U' R') S' (U R U' R') F'**\nНачинаем широким ходом f (два передних слоя), делаем первый **обратный пиф-паф**, возвращаем только средний слой S' (толкаем вниз левым указательным), делаем второй **обратный пиф-паф** и возвращаем F'."
+                strip: "f (U R U' R'); S' (U R U' R') F'"
+
+      - type: stage
+        title:
+          en: "Step 3. 2-Look PLL: permuting edges (Stage 8)"
+          ru: "Шаг 3. 2-Look PLL: перестановка рёбер (этап 8)"
+        hint:
+          en: "Solve edges in 1 algorithm"
+          ru: "Собранный блок держим спереди"
+        intro:
+          en: "If there is a solved bar of 3 stickers, hold it in front and check the **{red:right face}** (colors of headlights and the edge between them):"
+          ru: "Если есть собранный блок из 3 наклеек – ставим его спереди и смотрим на **{red:правую грань}** (цвета глазок и ребра между ними):"
+        body:
+          - type: alg_rows
+            strip_side: right
+            rows:
+              - figure:
+                  id: pll-ub
+                  spec: 'view=plan stage=pll case="(R'' U R'' U'') (R'' U'' R'' U) (R U R2)" arw=U3U1,U1U5,U5U3'
+                text:
+                  en: "**{red:1. Ub-perm}: bar in front, {red:opposite} colors on the right**\n**(R' U R' U') (R' U' R' U) (R U R2)**\nFrom the beginner's method."
+                  ru: "**{red:1. Ub-perm} – блок спереди, а справа {red:противоположные} цвета**\n**(R' U R' U') (R' U' R' U) (R U R2)**\nИз базового метода."
+                strip: "(R' U R' U') (R' U' R' U); (R U R2)"
+              - figure:
+                  id: pll-ua
+                  spec: 'view=plan stage=pll case="(R U R'' U) R'' U'' (R2 U'' R'') U R'' U R" arw=U5U1,U1U3,U3U5'
+                text:
+                  en: "**{red:2. Ua-perm}: bar in front, {red:adjacent} colors on the right**\n**(R U R' U) R' U' (R2 U' R') U R' U R**\nFirst four moves are the same as Sune."
+                  ru: "**{red:2. Ua-perm} – блок спереди, а справа {red:смежные} цвета**\n**(R U R' U) R' U' (R2 U' R') U R' U R**\nПервые четыре движения – как у «рыбки»."
+                strip: "(R U R' U) R' U'; (R2 U' R') U R' U R"
+              - figure:
+                  id: pll-h
+                  spec: 'view=plan stage=pll case="(M2'' U'') (M2'' U2'') (M2'' U'') M2''" arw=U1U7,U7U1,U3U5,U5U3'
+                text:
+                  en: "**{red:3. H-perm (\"Cross\": opposite edges)}**\n**(M2' U') (M2' U2') (M2' U') M2'**\nNo bar; on all 4 sides headlights and edges have opposite colors. Hold from any side. Turn-count mnemonic: 2-1, 2-2, 2-1, 2."
+                  ru: "**{red:3. H-perm («Крест сторон» – противоположные рёбра)}**\n**(M2' U') (M2' U2') (M2' U') M2'**\nБлока нет, со всех 4 сторон глазки и рёбра противоположных цветов. Держим любой стороной. Мнемоника по числу поворотов: 2-1, 2-2, 2-1, 2."
+                strip: "(M2' U') (M2' U2') (M2' U') M2'"
+              - figure:
+                  id: pll-z
+                  spec: 'view=plan stage=pll case="M'' U'' (M2'' U'') (M2'' U'') M'' U2'' M2''" arw=U7U5,U5U7,U1U3,U3U1'
+                text:
+                  en: "**{red:4. Z-perm (\"Zigzag\": swapping adjacent edge pairs)}**\n**M' U' (M2' U') (M2' U') M' U2' M2'**\nHold so edges swap between front ↔ right and back ↔ left. Turn-count mnemonic: 1-1, 2-1, 2-1, 1, 2-2."
+                  ru: "**{red:4. Z-perm («Зигзаг» – обмен соседних пар рёбер)}**\n**M' U' (M2' U') (M2' U') M' U2' M2'**\nДержим так, чтобы обменять рёбра спереди ↔ справа и сзади ↔ слева. Мнемоника: 1-1, 2-1, 2-1, 1, 2-2."
+                strip: "M' U' (M2' U') (M2' U') M' U2' M2'"
+
+  - subtitle:
+      en: "Steps 4–5 (OLL corners and PLL corners)"
+      ru: "Шаги 4–5 (углы OLL и углы PLL)"
+    sections:
+      - type: stage
+        title:
+          en: "Step 4. 2-Look OLL: orienting corners (Stage 6)"
+          ru: "Шаг 4. 2-Look OLL: ориентация углов (этап 6)"
+        hint:
+          en: "Solve yellow face in 1 algorithm"
+          ru: "Жёлтая грань за 1 алгоритм"
+        intro:
+          en: "Look for \"fins\", \"eyes\" and headlights to tell similar shapes apart (Sune vs Antisune, Double Sune vs T-shirt, Chameleon vs Headlights)."
+          ru: "Различаем все 7 фигур по числу уголков, которые уже смотрят жёлтым цветом вверх (**1 уголок**, **0 уголков** или **2 уголка**):"
+        body:
+          - type: alg_rows
+            strip_side: right
+            rows:
+              - figure:
+                  id: ocll-sune
+                  spec: 'view=plan stage=oll case="(R U R'' U) R U2'' R''"'
+                text:
+                  en: "**{red:1. Sune (\"fish\")}: yellow fins on the {red:right}**\n**(R U R' U) R U2' R'**\nHow to hold: head at front-left, fin at front-right."
+                  ru: "**{red:1. Рыбка (Sune)} – жёлтые плавники {red:справа}**\n**(R U R' U) R U2' R'**\nКак держать: голова спереди-слева, плавник спереди-справа."
+                strip: "(R U R' U) R U2' R'"
+              - figure:
+                  id: ocll-antisune
+                  spec: 'view=plan stage=oll case="R U2'' R'' (U'' R U'' R'')"'
+                text:
+                  en: "**{red:2. Antisune}: yellow fins on the {red:left}**\n**R U2' R' (U' R U' R')**\nMnemonic: Sune in reverse."
+                  ru: "**{red:2. Антирыбка (Antisune)} – жёлтые плавники {red:слева}**\n**R U2' R' (U' R U' R')**\nМнемоника: «рыбка» в обратную сторону."
+                strip: "R U2' R' (U' R U' R')"
+              - figure:
+                  id: ocll-h
+                  spec: 'view=plan stage=oll case="(R U R'' U R U2'' R'')2"'
+                text:
+                  en: "**{red:3. Double Sune (H)}: clean cross, {red:headlights left and right}**\n**(R U R' U R U2' R') × 2**\nMnemonic: two Sunes in a row."
+                  ru: "**{red:3. Двойные глаза (H)} – чистый крест, {red:глазки слева и справа}**\n**(R U R' U R U2' R') × 2**\nМнемоника: две «рыбки» подряд."
+                strip: "(R U R' U R U2' R') x2"
+              - figure:
+                  id: ocll-pi
+                  spec: 'view=plan stage=oll case="R U2'' (R2'' U'') (R2 U'') R2'' U2'' R"'
+                text:
+                  en: "**{red:4. T-shirt (Pi)}: clean cross, {red:headlights left}**\n**R U2' (R2' U') (R2 U') R2' U2' R**\nMnemonic: 1-2, 2-1, 2-1, 2-2, 1. Right hand never releases the R layer and rotates it back and forth."
+                  ru: "**{red:4. Вертолёт (Pi)} – чистый крест, {red:глазки слева, уши справа}**\n**R U2' (R2' U') (R2 U') R2' U2' R**\nМнемоника 1-2, 2-1, 2-1, 2-2, 1: правая рука не отпускает грань R и вращает её туда-обратно."
+                strip: "R U2' (R2' U') (R2 U') R2' U2' R"
+              - figure:
+                  id: ocll-t
+                  spec: 'view=plan stage=oll case="(r U R'' U'') (r'' F R F'')"'
+                text:
+                  en: "**{red:5. Chameleon (T)}: 2 yellow corners right, {red:eyes left}**\n**(r U R' U') (r' F R F')**\nMnemonic: \"wide trigger + wide sledgehammer\" (each starts with a wide r move instead of a regular R)."
+                  ru: "**{red:5. Уши (T)} – 2 жёлтых уголка справа, {red:уши слева}**\n**(r U R' U') (r' F R F')**\nМнемоника: «широкий пиф-паф + широкая кувалда»."
+                strip: "(r U R' U') (r' F R F')"
+              - figure:
+                  id: ocll-l
+                  spec: 'view=plan stage=oll case="F'' (r U R'' U'') r'' F R"'
+                text:
+                  en: "**{red:6. Bowtie (L)}: 2 yellow corners on the diagonal**\n**F' (r U R' U') r' F R**\nHow to hold: fin on the right (as in Sune). Mnemonic: Chameleon with the final F' moved to the start."
+                  ru: "**{red:6. Бантик (L)} – 2 жёлтых уголка по диагонали**\n**F' (r U R' U') r' F R**\nКак держать: плавник справа (как у «рыбки»). Мнемоника: это «уши», где последний F' переставили в начало."
+                strip: "F' (r U R' U') r' F R"
+              - figure:
+                  id: ocll-u
+                  spec: 'view=plan stage=oll case="(R U2'' R'' U'' R U'' R'') U'' (R U R'' U R U2'' R'')"'
+                text:
+                  en: "**{red:7. Headlights (U)}: 2 yellow corners left, {red:headlights right}**\n**(R U2' R' U' R U' R') U' (R U R' U R U2' R')**\nMnemonic: \"Antisune + U' + Sune\"."
+                  ru: "**{red:7. Глаза (U)} – 2 жёлтых уголка слева, {red:глазки справа}**\n**(R U2' R' U' R U' R') U' (R U R' U R U2' R')**\nМнемоника: «антирыбка + U' + рыбка»."
+                strip: "(R U2' R' U' R U' R'); U' (R U R' U R U2' R')"
+
+      - type: stage
+        title:
+          en: "Step 5. 2-Look PLL: permuting corners (Stage 7)"
+          ru: "Шаг 5. 2-Look PLL: перестановка углов (этап 7)"
+        hint:
+          en: "Solve corners in 1 algorithm"
+          ru: "Любые углы за 1 алгоритм"
+        body:
+          - type: alg_rows
+            strip_side: right
+            rows:
+              - figure:
+                  id: pll-aa
+                  spec: 'view=plan stage=pll case="x (R'' U R'') D2 (R U'' R'') D2 R2 x''" arw=U6U8,U8U2,U2U6'
+                text:
+                  en: "**{red:1. Aa-perm}: headlights on one side**\n**x (R' U R') D2 (R U' R') D2 R2 x'**\nFrom the beginner's method. Put headlights **{red:at the back}**."
+                  ru: "**{red:1. Aa-perm}: «глазки» на одной из сторон**\n**x (R' U R') D2 (R U' R') D2 R2 x'**\nИз базового метода. Ставим «глазки» **{red:сзади}**."
+                strip: "x (R' U R') D2 (R U' R') D2 R2 x'"
+              - figure:
+                  id: pll-y
+                  spec: 'view=plan stage=pll case="F (R U'' R'' U'') (R U R'' F'') (R U R'' U'') (R'' F R F'')" arw=U0U8,U8U0,U1U3,U3U1'
+                intro:
+                  en: "**{red:2. Y-perm}: no headlights on any side**\n**F (R U' R' U') (R U R' F') (R U R' U') (R' F R F')**\nDo it from any angle. The algorithm looks long, but your hands memorize it quickly if you learn it without regrips."
+                  ru: "**{red:2. Y-perm}: нет «глазок» ни на одной стороне: F (R U' R' U') (R U R' F') (R U R' U') (R' F R F')**\nМеняет 2 угла по диагонали и 2 соседних ребра (стрелки образуют «копьё»; на этапе 2-Look PLL держим любой стороной). Алгоритм длинный, но руки его легко запоминают, если сразу учить без перехватов."
+                steps:
+                  - strip: "F (R U' R' U') (R U R' F')"
+                    text:
+                      en: "**1st half: F (R U' R' U') (R U R' F')**\nStart F downward with your right index finger, and push the closing F' downward with your left index finger."
+                      ru: "**1-я половина: F (R U' R' U') (R U R' F')**\nСтарт F правым указательным сверху вниз, а последний ход F' толкаем левым указательным пальцем сверху вниз."
+                  - strip: "(R U R' U') (R' F R F')"
+                    text:
+                      en: "**2nd half: (R U R' U') (R' F R F')**\nThe familiar **{red:\"trigger + sledgehammer\"}** combo from Chameleon (using regular R moves, without wide moves)."
+                      ru: "**2-я половина: (R U R' U') (R' F R F')**\nЗнакомая по «ушам» связка **{red:«пиф-паф + кувалда»}** (обычной правой гранью R, без широких ходов)."

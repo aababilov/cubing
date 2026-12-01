@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="494" height="161" viewBox="0 0 494.00 161.00">
+  <path d="M14.00 14.00 L108.00 14.00 L108.00 108.00 L14.00 108.00 Z" fill="#ffffff"/>
+  <path d="M14.00 14.00 L45.33 14.00 L45.33 45.33 L14.00 45.33 Z" fill="#d1d1d1"/>
+  <path d="M45.33 14.00 L76.67 14.00 L76.67 45.33 L45.33 45.33 Z" fill="#d1d1d1"/>
+  <path d="M76.67 14.00 L108.00 14.00 L108.00 45.33 L76.67 45.33 Z" fill="#d1d1d1"/>
+  <path d="M14.00 45.33 L108.00 45.33" fill="none" stroke="#000000" stroke-width="3.80" stroke-linejoin="miter"/>
+  <path d="M45.33 14.00 L45.33 108.00" fill="none" stroke="#000000" stroke-width="2.40" stroke-linejoin="miter"/>
+  <path d="M14.00 76.67 L108.00 76.67" fill="none" stroke="#000000" stroke-width="2.40" stroke-linejoin="miter"/>
+  <path d="M76.67 14.00 L76.67 108.00" fill="none" stroke="#000000" stroke-width="2.40" stroke-linejoin="miter"/>
+  <path d="M14.00 14.00 L108.00 14.00 L108.00 108.00 L14.00 108.00 Z" fill="none" stroke="#000000" stroke-width="2.40" stroke-linejoin="miter"/>
+  <path d="M96.72 26.37 L42.78 26.37 L42.78 20.42 L25.28 29.67 L42.78 38.92 L42.78 32.97 L96.72 32.97 Z" fill="#d4143a"/>
+  <text x="61.00" y="143.00" font-family="Liberation Sans, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="28.00" text-anchor="middle" fill="#000000">U</text>
+  <path d="M138.00 14.00 L232.00 14.00 L232.00 108.00 L138.00 108.00 Z" fill="#ffffff"/>
+  <path d="M200.67 14.00 L232.00 14.00 L232.00 45.33 L200.67 45.33 Z" fill="#d1d1d1"/>
+  <path d="M200.67 45.33 L232.00 45.33 L232.00 76.67 L200.67 76.67 Z" fill="#d1d1d1"/>
+  <path d="M200.67 76.67 L232.00 76.67 L232.00 108.00 L200.67 108.00 Z" fill="#d1d1d1"/>
+  <path d="M138.00 45.33 L232.00 45.33" fill="none" stroke="#000000" stroke-width="2.40" stroke-linejoin="miter"/>
+  <path d="M169.33 14.00 L169.33 108.00" fill="none" stroke="#000000" stroke-width="2.40" stroke-linejoin="miter"/>
+  <path d="M138.00 76.67 L232.00 76.67" fill="none" stroke="#000000" stroke-width="2.40" stroke-linejoin="miter"/>
+  <path d="M200.67 14.00 L200.67 108.00" fill="none" stroke="#000000" stroke-width="3.80" stroke-linejoin="miter"/>
+  <path d="M138.00 14.00 L232.00 14.00 L232.00 108.00 L138.00 108.00 Z" fill="none" stroke="#000000" stroke-width="2.40" stroke-linejoin="miter"/>
+  <path d="M219.63 96.72 L219.63 42.78 L225.58 42.78 L216.33 25.28 L207.08 42.78 L213.03 42.78 L213.03 96.72 Z" fill="#d4143a"/>
+  <text x="185.00" y="143.00" font-family="Liberation Sans, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="28.00" text-anchor="middle" fill="#000000">R</text>
+  <path d="M262.00 14.00 L356.00 14.00 L356.00 108.00 L262.00 108.00 Z" fill="#ffffff"/>
+  <path d="M262.00 14.00 L293.33 14.00 L293.33 45.33 L262.00 45.33 Z" fill="#d1d1d1"/>
+  <path d="M293.33 14.00 L324.67 14.00 L324.67 45.33 L293.33 45.33 Z" fill="#d1d1d1"/>
+  <path d="M324.67 14.00 L356.00 14.00 L356.00 45.33 L324.67 45.33 Z" fill="#d1d1d1"/>
+  <path d="M262.00 45.33 L356.00 45.33" fill="none" stroke="#000000" stroke-width="3.80" stroke-linejoin="miter"/>
+  <path d="M293.33 14.00 L293.33 108.00" fill="none" stroke="#000000" stroke-width="2.40" stroke-linejoin="miter"/>
+  <path d="M262.00 76.67 L356.00 76.67" fill="none" stroke="#000000" stroke-width="2.40" stroke-linejoin="miter"/>
+  <path d="M324.67 14.00 L324.67 108.00" fill="none" stroke="#000000" stroke-width="2.40" stroke-linejoin="miter"/>
+  <path d="M262.00 14.00 L356.00 14.00 L356.00 108.00 L262.00 108.00 Z" fill="none" stroke="#000000" stroke-width="2.40" stroke-linejoin="miter"/>
+  <path d="M273.28 32.97 L327.22 32.97 L327.22 38.92 L344.72 29.67 L327.22 20.42 L327.22 26.37 L273.28 26.37 Z" fill="#d4143a"/>
+  <text x="309.00" y="143.00" font-family="Liberation Sans, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="28.00" text-anchor="middle" fill="#000000">U&#39;</text>
+  <path d="M386.00 14.00 L480.00 14.00 L480.00 108.00 L386.00 108.00 Z" fill="#ffffff"/>
+  <path d="M448.67 14.00 L480.00 14.00 L480.00 45.33 L448.67 45.33 Z" fill="#d1d1d1"/>
+  <path d="M448.67 45.33 L480.00 45.33 L480.00 76.67 L448.67 76.67 Z" fill="#d1d1d1"/>
+  <path d="M448.67 76.67 L480.00 76.67 L480.00 108.00 L448.67 108.00 Z" fill="#d1d1d1"/>
+  <path d="M386.00 45.33 L480.00 45.33" fill="none" stroke="#000000" stroke-width="2.40" stroke-linejoin="miter"/>
+  <path d="M417.33 14.00 L417.33 108.00" fill="none" stroke="#000000" stroke-width="2.40" stroke-linejoin="miter"/>
+  <path d="M386.00 76.67 L480.00 76.67" fill="none" stroke="#000000" stroke-width="2.40" stroke-linejoin="miter"/>
+  <path d="M448.67 14.00 L448.67 108.00" fill="none" stroke="#000000" stroke-width="3.80" stroke-linejoin="miter"/>
+  <path d="M386.00 14.00 L480.00 14.00 L480.00 108.00 L386.00 108.00 Z" fill="none" stroke="#000000" stroke-width="2.40" stroke-linejoin="miter"/>
+  <path d="M461.03 25.28 L461.03 79.22 L455.08 79.22 L464.33 96.72 L473.58 79.22 L467.63 79.22 L467.63 25.28 Z" fill="#d4143a"/>
+  <text x="433.00" y="143.00" font-family="Liberation Sans, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="28.00" text-anchor="middle" fill="#000000">R&#39;</text>
+</svg>

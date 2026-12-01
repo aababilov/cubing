@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="370" height="161" viewBox="0 0 370.00 161.00">
+  <path d="M14.00 14.00 L108.00 14.00 L108.00 108.00 L14.00 108.00 Z" fill="#ffffff"/>
+  <path d="M76.67 14.00 L108.00 14.00 L108.00 45.33 L76.67 45.33 Z" fill="#d1d1d1"/>
+  <path d="M76.67 45.33 L108.00 45.33 L108.00 76.67 L76.67 76.67 Z" fill="#d1d1d1"/>
+  <path d="M76.67 76.67 L108.00 76.67 L108.00 108.00 L76.67 108.00 Z" fill="#d1d1d1"/>
+  <path d="M14.00 45.33 L108.00 45.33" fill="none" stroke="#000000" stroke-width="2.40" stroke-linejoin="miter"/>
+  <path d="M45.33 14.00 L45.33 108.00" fill="none" stroke="#000000" stroke-width="2.40" stroke-linejoin="miter"/>
+  <path d="M14.00 76.67 L108.00 76.67" fill="none" stroke="#000000" stroke-width="2.40" stroke-linejoin="miter"/>
+  <path d="M76.67 14.00 L76.67 108.00" fill="none" stroke="#000000" stroke-width="3.80" stroke-linejoin="miter"/>
+  <path d="M14.00 14.00 L108.00 14.00 L108.00 108.00 L14.00 108.00 Z" fill="none" stroke="#000000" stroke-width="2.40" stroke-linejoin="miter"/>
+  <path d="M95.63 96.72 L95.63 42.78 L101.58 42.78 L92.33 25.28 L83.08 42.78 L89.03 42.78 L89.03 96.72 Z" fill="#d4143a"/>
+  <text x="61.00" y="143.00" font-family="Liberation Sans, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="28.00" text-anchor="middle" fill="#000000">R</text>
+  <path d="M138.00 14.00 L232.00 14.00 L232.00 108.00 L138.00 108.00 Z" fill="#ffffff"/>
+  <path d="M138.00 14.00 L169.33 14.00 L169.33 45.33 L138.00 45.33 Z" fill="#d1d1d1"/>
+  <path d="M169.33 14.00 L200.67 14.00 L200.67 45.33 L169.33 45.33 Z" fill="#d1d1d1"/>
+  <path d="M200.67 14.00 L232.00 14.00 L232.00 45.33 L200.67 45.33 Z" fill="#d1d1d1"/>
+  <path d="M138.00 45.33 L232.00 45.33" fill="none" stroke="#000000" stroke-width="3.80" stroke-linejoin="miter"/>
+  <path d="M169.33 14.00 L169.33 108.00" fill="none" stroke="#000000" stroke-width="2.40" stroke-linejoin="miter"/>
+  <path d="M138.00 76.67 L232.00 76.67" fill="none" stroke="#000000" stroke-width="2.40" stroke-linejoin="miter"/>
+  <path d="M200.67 14.00 L200.67 108.00" fill="none" stroke="#000000" stroke-width="2.40" stroke-linejoin="miter"/>
+  <path d="M138.00 14.00 L232.00 14.00 L232.00 108.00 L138.00 108.00 Z" fill="none" stroke="#000000" stroke-width="2.40" stroke-linejoin="miter"/>
+  <path d="M220.72 26.37 L166.78 26.37 L166.78 20.42 L149.28 29.67 L166.78 38.92 L166.78 32.97 L220.72 32.97 Z" fill="#d4143a"/>
+  <text x="185.00" y="143.00" font-family="Liberation Sans, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="28.00" text-anchor="middle" fill="#000000">U</text>
+  <path d="M262.00 14.00 L356.00 14.00 L356.00 108.00 L262.00 108.00 Z" fill="#ffffff"/>
+  <path d="M324.67 14.00 L356.00 14.00 L356.00 45.33 L324.67 45.33 Z" fill="#d1d1d1"/>
+  <path d="M324.67 45.33 L356.00 45.33 L356.00 76.67 L324.67 76.67 Z" fill="#d1d1d1"/>
+  <path d="M324.67 76.67 L356.00 76.67 L356.00 108.00 L324.67 108.00 Z" fill="#d1d1d1"/>
+  <path d="M262.00 45.33 L356.00 45.33" fill="none" stroke="#000000" stroke-width="2.40" stroke-linejoin="miter"/>
+  <path d="M293.33 14.00 L293.33 108.00" fill="none" stroke="#000000" stroke-width="2.40" stroke-linejoin="miter"/>
+  <path d="M262.00 76.67 L356.00 76.67" fill="none" stroke="#000000" stroke-width="2.40" stroke-linejoin="miter"/>
+  <path d="M324.67 14.00 L324.67 108.00" fill="none" stroke="#000000" stroke-width="3.80" stroke-linejoin="miter"/>
+  <path d="M262.00 14.00 L356.00 14.00 L356.00 108.00 L262.00 108.00 Z" fill="none" stroke="#000000" stroke-width="2.40" stroke-linejoin="miter"/>
+  <path d="M343.63 96.72 L343.63 42.78 L349.58 42.78 L340.33 25.28 L331.08 42.78 L337.03 42.78 L337.03 96.72 Z" fill="#d4143a"/>
+  <path d="M331.83 53.50 Q331.83 50.50 334.83 50.50 L345.83 50.50 Q348.83 50.50 348.83 53.50 L348.83 68.50 Q348.83 71.50 345.83 71.50 L334.83 71.50 Q331.83 71.50 331.83 68.50 Z" fill="#d1d1d1"/>
+  <text x="340.33" y="68.20" font-family="Liberation Sans, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="20.50" text-anchor="middle" fill="#000000">2</text>
+  <text x="309.00" y="143.00" font-family="Liberation Sans, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="28.00" text-anchor="middle" fill="#000000">R2</text>
+</svg>

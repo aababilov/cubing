@@ -12,6 +12,9 @@ exclude:
   - LICENSE
   - Gemfile
   - Gemfile.lock
+  - Makefile
+  - tools
+  - sheets
 
 defaults:
   - scope:

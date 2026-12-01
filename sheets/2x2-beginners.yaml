@@ -1,0 +1,162 @@
+defaults: "pzl=2"
+
+title:
+  en: "2×2 Cube: The Beginner's Method"
+  ru: "Сборка кубика 2×2 (метод обратного пиф-пафа)"
+footer:
+  en: "Arranged by Alexei Ababilov"
+  ru: "Составитель: Алексей Абабилов"
+
+sections:
+  - type: basics
+    title:
+      en: "2×2 Cube Basics:"
+      ru: "Ориентиры кубика 2×2:"
+    bullets:
+      en:
+        - "**8 corners** and no centers or edges."
+        - "**\"Plus yellow\" rule:** on a solved cube, white is opposite yellow, red ↔ orange, blue ↔ green."
+      ru:
+        - "**Есть 8 уголков**, а центров и рёбер нет."
+        - "**Правило «плюс жёлтый» для собранного кубика:** белый напротив жёлтого, красный ↔ оранжевый, синий ↔ зелёный."
+    boxes:
+      - title:
+          en: "Right 4-moves ({red:right reverse trigger})"
+          ru: "Правая четвёрка ({red:обратный пиф-паф})"
+        strip: "U R U' R'"
+        caption:
+          en: "Use your **{red:right}** hand for the first two moves.\nTop **{red:push}** → Right **{red:up}** → Top **{red:back}** → Right **{red:down}**"
+          ru: "Верхнюю **{red:толкнуть}** → Правая **{red:вверх}** →\nВерхнюю **{red:вернуть}** → Правая **{red:вниз}**"
+      - title:
+          en: "Left 4-moves ({red:left reverse trigger})"
+          ru: "Левая четвёрка ({red:левый обратный пиф-паф})"
+        strip: "U' L' U L"
+        caption:
+          en: "Use your **{red:left}** hand for the first two moves.\nTop **{red:push}** → Left **{red:up}** → Top **{red:back}** → Left **{red:down}**"
+          ru: "Верхнюю **{red:толкнуть}** → Левая **{red:вверх}** →\nВерхнюю **{red:вернуть}** → Левая **{red:вниз}**"
+
+  - type: stage
+    title:
+      en: "Stage 1. First (White) Layer Corners"
+      ru: "Этап 1. Уголки первого (белого) слоя"
+    hint:
+      en: "Place corner above its spot"
+      ru: "Ставим уголок над своим местом"
+    numbered_intro:
+      en:
+        - "Pick any white corner and hold it at the **bottom-front-left** (white facing down) as your anchor."
+        - "Find the next white corner on top that shares a side color, position it above its matching spot and check where the **{red:white sticker}** is facing."
+      ru:
+        - "Выберите любой белый уголок и держите его **внизу слева** – это точка отсчёта."
+        - "Найдите сверху следующий белый уголок с общим боковым цветом, поставьте его над правильным местом и посмотрите на **{red:белую наклейку}**:"
+    goal:
+      - id: stage1-anchor
+        spec: "fc=all:n,D0:w,F2:b,L3:o r=y-25x-30"
+        caption:
+          en: "**1st corner** (start)"
+          ru: "**1-й угол** (отсчёт)"
+      - id: stage1-goal-fl
+        spec: "stage=fl"
+        caption:
+          en: "**{red:Goal:} 1st layer**"
+          ru: "**{red:Цель:} 1-й слой**"
+    body:
+      - type: case_grid
+        cases:
+          - figure: 'stage=fl case="U R U'' R''" hl=F1'
+            text:
+              en: "**White faces you on the right:**\n**{red:Right 4-moves}**"
+              ru: "**Белым на нас {red:справа}:**\n**{red:правая четвёрка}**"
+            strip: "U R U' R'"
+          - figure: 'stage=fl r=y-38x-30 case="U'' L'' U L" hl=F0'
+            text:
+              en: "**White faces you on the left:**\n**{red:Left 4-moves}**"
+              ru: "**Белым на нас {red:слева}:**\n**{red:левая четвёрка}**"
+            strip: "U' L' U L"
+          - figure: 'stage=fl case="(U R U'' R'')3" hl=U3'
+            text:
+              en: "**White faces up:**\n**{red:Right 4-moves\n3 times}**"
+              ru: "**Белым вверх:**\n**{red:правая четвёрка\n3 раза}**"
+            strip: "(U R U' R') x3"
+
+  - type: stage
+    title:
+      en: "Stage 2. Yellow Face (Orienting Last Layer Corners)"
+      ru: "Этап 2. Жёлтая грань (разворот уголков)"
+    hint:
+      en: "Flip white to the top"
+      ru: "Переворачиваем белым вверх"
+    goal:
+      id: stage2-flip
+      spec: 'fc=U0:w,U1:w,U2:w,U3:w,F0:g,F1:g,F2:n,F3:n,R0:r,R1:r,R2:y,R3:n'
+    bullets:
+      en:
+        - "Flip the cube so the **{red:white face is on top.}**"
+        - "Hold an unsolved yellow corner at the **bottom-front-right**."
+        - "Do the **{red:Right 4-moves 2 or 4 times}** until this corner's yellow sticker faces down (the upper layer will temporarily get messed up; don't worry, it will fix itself)."
+        - "Without rotating the whole cube, **{red:turn only the bottom face (D)}** to bring the next corner into position and repeat the Right 4-moves until its yellow sticker faces down."
+        - "Finally, flip the cube back so yellow is on top."
+      ru:
+        - "Переверните кубик **{red:белой гранью вверх.}**"
+        - "Держите неразвёрнутый жёлтый уголок **спереди-справа внизу**."
+        - "Выполняйте **{red:правую четвёрку 2 или 4 раза}**, пока этот уголок не повернётся жёлтой наклейкой вниз (верхний слой временно разберётся – потом он восстановится сам)."
+        - "Не поворачивая весь кубик, **{red:поверните только нижнюю грань (D)}**, подставляя следующий уголок, и снова крутите правую четвёрку, чтобы развернуть его жёлтой наклейкой вниз."
+        - "В конце верните кубик жёлтым вверх."
+    body:
+      - type: step_strip
+        items:
+          - card:
+              text:
+                en: "**1. Twist corner\n(2 or 4 times):**"
+                ru: "**1. Разворот уголка\n(2 или 4 раза):**"
+              strip: "U R U' R'"
+          - card:
+              text:
+                en: "**2. Next corner:**"
+                ru: "**2. Следующий уголок:**"
+              strip: "D"
+
+  - type: stage
+    title:
+      en: "Stage 3. Bar (Permuting Last Layer Corners)"
+      ru: "Этап 3. «Глазки» (перестановка углов верхнего слоя)"
+    hint:
+      en: "Yellow on top, bar on the left"
+      ru: "Жёлтый сверху, «глазки» смотрят влево"
+    intro:
+      en: "Find a **{red:bar}** on any side of the top layer (two matching corner stickers) and hold it **{red:on the left}** (if there is no bar, do the algorithm once from any angle and a bar will appear; if there is a bar from each side, adjust the upper face)."
+      ru: "Ищем на боковой стороне верхнего слоя **{red:«глазки»}** (две одинаковые наклейки рядом) и держим их **{red:слева}** (если глазок нет – сделайте алгоритм 1 раз с любой стороны, и глазки появятся):"
+    goal:
+      id: stage3-bar
+      spec: 'r=y-25x-30 case="(R'' F R F'') (R U2'' R'') U (R U2'' R'') U''"'
+    body:
+      - type: alg_rows
+        rows:
+          - strip: "R' F R F'"
+            text:
+              en: "**1. Sledgehammer (R' F R F'):** right **{red:slams down}** → front **{red:slams down}** → right **{red:goes back}** → front **{red:goes back}**."
+              ru: "**1. Кувалда (R' F R F'):** правая **{red:бьёт вниз}** (R') → передняя **{red:бьёт вниз}** (F) → правая **{red:обратно}** (R) → передняя **{red:обратно}** (F')."
+          - strip: "R U2' R'"
+            text:
+              en: "**2. Double-flick (R U2' R'):** right up → **{red:top twice}** → right down."
+              ru: "**2. Двойной щелчок (R U2' R'):** поднять правую → **{red:верхнюю два раза}** → опустить правую."
+          - strip: "U"
+            text:
+              en: "**3. Push (U):** push the top layer, so **{red:the white corner moves to the back.}**"
+              ru: "**3. Поворот верха (U):** верхнюю толкнуть влево, и **{red:белый уголок окажется сзади.}**"
+          - strip: "R U2' R'"
+            text:
+              en: "**4. Double-flick (R U2' R'):** same as step 2."
+              ru: "**4. Двойной щелчок (R U2' R'):** то же, что на шаге 2."
+
+  - type: tips
+    title:
+      en: "Troubleshooting Tips:"
+      ru: "Подсказки:"
+    items:
+      en:
+        - "**In stage 1, a white corner is stuck at the bottom (twisted or in the wrong spot):** hold it at the bottom-front-right and do the Right 4-moves once, and the corner will pop up to the top layer."
+        - "**In stage 2, the white layer on top gets messed up while twisting corners:** do not rotate the whole cube; just turn D to bring the next corner over, and once the last corner is twisted, the white layer will be solved again."
+      ru:
+        - "**На этапе 1 белый уголок застрял внизу (провёрнутый или на чужом месте):** держите его справа спереди внизу и сделайте одну правую четвёрку, и он выпрыгнет наверх."
+        - "**На этапе 2 белый слой сверху разобрался во время разворота углов:** не перехватывайте кубик, а подставляйте следующий уголок ходом D, и тогда после разворота последнего уголка белый слой соберётся сам."
