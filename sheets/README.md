@@ -120,7 +120,7 @@ Primary content card with a bold `title` on the left, an optional red `hint` on 
   bullets: { en: [...], ru: [...] }      # optional
   side_strip: [ ... ]                    # optional boxed figure strip to the right of bullets
   body:
-    - type: case_grid | alg_rows | step_strip | bullets | text
+    - type: case_grid | pattern_grid | alg_rows | step_strip | bullets | text
 ```
 
 **Compact variant** (`layout: compact`) — single horizontal bar `[figure | title + text | strip]`, useful for short final stages (e.g. Pyraminx "Twist the Tips"):
@@ -145,6 +145,17 @@ Red-bordered callout box for tips and troubleshooting notes.
     ru: ["..."]
 ```
 
+### 4. `legend`
+Full-width move-notation legend card, optionally anchored to the bottom of the page (`anchor: bottom`).
+
+```yaml
+- type: legend
+  anchor: bottom            # optional: pin to bottom of the page when space permits
+  title: { en: "Move Notation", ru: "Обозначения ходов" }
+  strip: "R L U D F B M E S; R' L' U' D' F' B' M' E' S'"
+  note: { en: "...", ru: "..." } # optional
+```
+
 ---
 
 ## Inner Blocks (inside `stage.body`)
@@ -159,6 +170,19 @@ Equal-height gray subcards arranged side-by-side (2 or 3 columns).
     - figure: 'stage=fl case="U R U'' R''"'
       text: { en: "...", ru: "..." }
       strip: "U R U' R'"  # optional
+```
+
+### `pattern_grid`
+Multi-row grid (`columns: 2` by default) of equal-height gray subcards showing a 3D diagram on the left and a bold title + move notation (`alg`) on the right.
+
+```yaml
+- type: pattern_grid
+  columns: 2
+  cases:
+    - figure: { id: pat-checkerboard, spec: 'alg="M2 E2 S2"' }
+      title: { en: "1. Checkerboard", ru: "1. Шахматка" }
+      alg: "M2 E2 S2"
+      note: { en: "...", ru: "..." } # optional
 ```
 
 ### `alg_rows`

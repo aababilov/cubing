@@ -25,6 +25,11 @@ These guides fix that:
     <h3>Transitioning to 2-Look OLL &amp; PLL</h3>
     <p>Eliminates cube flips with Sune and introduces standard 2-look algorithms with fingertrick notes.</p>
   </a>
+  <a class="guide-card" href="{{ '/en/pdf/3x3-patterns.pdf' | relative_url }}">
+    <div class="guide-meta"><span class="puzzle-tag">3×3</span><span class="file-tag">PDF</span></div>
+    <h3>3×3 Cube Patterns</h3>
+    <p>2-page guide to cube patterns.</p>
+  </a>
   <a class="guide-card" href="{{ '/en/pdf/2x2-beginners.pdf' | relative_url }}">
     <div class="guide-meta"><span class="puzzle-tag">2×2</span><span class="file-tag">PDF</span></div>
     <h3>2×2 Beginner's Method</h3>

@@ -87,6 +87,7 @@ class Theme:
     case_h: float = 18.0 * mm
     step_fig_h: float = 19.0 * mm
     strip_h: float = 14.0 * mm
+    legend_strip_h: float = 16.5 * mm
 
     def scaled(self, d: float) -> "Theme":
         f = 1.0 if d >= 1.0 else max(0.88, 1.0 - (1.0 - d) * 0.45)
@@ -126,6 +127,7 @@ class Theme:
             case_h=self.case_h * s,
             step_fig_h=self.step_fig_h * s,
             strip_h=self.strip_h * s,
+            legend_strip_h=self.legend_strip_h * s,
         )
 
 
@@ -339,6 +341,8 @@ class DiagramRegistry:
                     for bi, box in enumerate(sec.get("boxes", []), start=1):
                         self._collect_strip_field(box.get("strip"), f"basics-box{bi}")
                         self._collect_fig_field(box.get("figure"), f"basics-box{bi}")
+                elif kind == "legend":
+                    self._collect_strip_field(sec.get("strip"), "legend-strip")
                 elif kind == "stage":
                     stage_idx += 1
                     prefix = f"stage{stage_idx}"
@@ -367,6 +371,9 @@ class DiagramRegistry:
             for ci, case in enumerate(blk.get("cases", []), start=1):
                 self._collect_fig_field(case.get("figure"), f"{prefix}-case{ci}")
                 self._collect_strip_field(case.get("strip"), f"{prefix}-case{ci}-alg")
+        elif kind == "pattern_grid":
+            for ci, case in enumerate(blk.get("cases", []), start=1):
+                self._collect_fig_field(case.get("figure"), f"{prefix}-pat{ci}")
         elif kind == "alg_rows":
             for ri, row in enumerate(blk.get("rows", []), start=1):
                 self._collect_fig_field(row.get("figure"), f"{prefix}-row{ri}")
@@ -496,6 +503,18 @@ class SvgCache:
 
 
 # --- Core Layout Primitives (internal) ---
+
+
+class EmptyFlowable(Flowable):
+    """Zero-height placeholder used to preserve column widths in partial grid rows."""
+
+    def wrap(self, availWidth: float, availHeight: float) -> tuple[float, float]:
+        self.width = availWidth
+        self.height = 0.0
+        return (self.width, self.height)
+
+    def draw(self) -> None:
+        pass
 
 
 class StackFlowable(Flowable):
@@ -891,9 +910,10 @@ class SemanticBuilder:
             "case": self.t.case_h,
             "step_fig": self.t.step_fig_h,
             "strip": self.t.strip_h,
+            "legend": self.t.legend_strip_h,
         }
         strip_rows = 1
-        if role == "strip":
+        if role in ("strip", "legend"):
             raw_spec = spec if isinstance(spec, str) else str(spec.get("spec", ""))
             strip_rows = max(1, len([part for part in re.split(r"[;\n]", raw_spec) if part.strip()]))
         return SvgFigureFlowable(
@@ -917,6 +937,8 @@ class SemanticBuilder:
         kind = sec.get("type", "stage")
         if kind == "basics":
             return self._build_basics(sec)
+        if kind == "legend":
+            return self._build_legend(sec)
         if kind == "stage":
             return self._build_stage(sec)
         if kind == "tips":
@@ -965,6 +987,16 @@ class SemanticBuilder:
         if sec.get("items"):
             body.append(self._bullets(self._tr_list(sec["items"], "tips.items"), small=True))
         return CardFlowable(body, self.font_family, self.t, border_color=self.t.accent, border_width=0.95)
+
+    def _build_legend(self, sec: dict[str, Any]) -> Flowable:
+        title_str = self._tr(sec["title"], "legend.title") if sec.get("title") else None
+        hint_str = self._tr(sec["hint"], "legend.hint") if sec.get("hint") else None
+        body: list[Flowable] = []
+        if sec.get("strip"):
+            body.append(self._fig(sec["strip"], role="legend", align="center"))
+        if sec.get("note"):
+            body.append(self._p(self._tr(sec["note"], "legend.note"), size=self.t.small_size, align="center"))
+        return CardFlowable(body, self.font_family, self.t, title=title_str, hint=hint_str)
 
     def _build_stage(self, sec: dict[str, Any]) -> Flowable:
         title_str = self._tr(sec["title"], "stage.title") if sec.get("title") else None
@@ -1026,6 +1058,8 @@ class SemanticBuilder:
         kind = blk.get("type")
         if kind == "case_grid":
             return self._build_case_grid(blk)
+        if kind == "pattern_grid":
+            return self._build_pattern_grid(blk)
         if kind == "alg_rows":
             return self._build_alg_rows(blk)
         if kind == "step_strip":
@@ -1081,6 +1115,58 @@ class SemanticBuilder:
             cards.append(CardFlowable(c_body, self.font_family, self.t, is_subcard=True))
 
         return RowFlowable(cards, gap=self.t.col_gap * 0.85, valign="top", equal_height=True)
+
+    def _build_pattern_grid(self, blk: dict[str, Any]) -> Flowable:
+        cols = max(1, int(blk.get("columns", 2)))
+        cases = blk.get("cases", [])
+        rows_out: list[Flowable] = []
+        for start in range(0, len(cases), cols):
+            chunk = cases[start : start + cols]
+            row_cards: list[Flowable] = []
+            for offset, case in enumerate(chunk):
+                ci = start + offset
+                fig = self._fig(case["figure"], role="puzzle") if case.get("figure") else None
+                right_items: list[Flowable] = []
+                if case.get("title"):
+                    right_items.append(
+                        self._p(
+                            self._tr(case["title"], f"pattern_grid[{ci}].title"),
+                            size=self.t.body_size + 0.3,
+                            bold=True,
+                            color=self.t.accent,
+                        )
+                    )
+                if case.get("alg"):
+                    right_items.append(
+                        Paragraph(
+                            format_inline(str(case["alg"]), accent=self.t.accent, muted=self.t.muted),
+                            make_style(
+                                self.font_family,
+                                size=self.t.body_size + 0.4,
+                                color=self.t.text,
+                                bold=True,
+                                leading_ratio=1.3,
+                            ),
+                        )
+                    )
+                if case.get("note"):
+                    right_items.append(
+                        self._p(
+                            self._tr(case["note"], f"pattern_grid[{ci}].note"),
+                            size=self.t.caption_size,
+                            color=self.t.muted,
+                        )
+                    )
+                right_col = StackFlowable(right_items, gap=self.t.bullet_gap)
+                if fig is not None:
+                    content = RowFlowable([fig, right_col], widths=["24mm", 1.0], gap=self.t.col_gap * 0.8, valign="center")
+                    row_cards.append(CardFlowable([content], self.font_family, self.t, is_subcard=True))
+                else:
+                    row_cards.append(CardFlowable([right_col], self.font_family, self.t, is_subcard=True))
+            while len(row_cards) < cols:
+                row_cards.append(EmptyFlowable())
+            rows_out.append(RowFlowable(row_cards, gap=self.t.col_gap * 0.85, valign="top", equal_height=True))
+        return StackFlowable(rows_out, gap=self.t.subcard_gap)
 
     def _build_alg_rows(self, blk: dict[str, Any]) -> Flowable:
         default_side = blk.get("strip_side", "left")
@@ -1332,11 +1418,25 @@ def render_language_pdf(
             )
 
         y = y_top
-        for i, (fl, h) in enumerate(zip(fls, hs)):
-            y -= h
-            fl.drawOn(c, theme.margin_left, y)
-            if i + 1 < len(fls):
-                y -= block_gap
+        anchor_bottom = (
+            len(fls) >= 2
+            and sections[-1].get("anchor") == "bottom"
+            and fits
+        )
+        if anchor_bottom:
+            for i in range(len(fls) - 1):
+                y -= hs[i]
+                fls[i].drawOn(c, theme.margin_left, y)
+                if i + 1 < len(fls) - 1:
+                    y -= block_gap
+            y_legend = y_bottom if y >= y_bottom + hs[-1] + block_gap else y - block_gap - hs[-1]
+            fls[-1].drawOn(c, theme.margin_left, y_legend)
+        else:
+            for i, (fl, h) in enumerate(zip(fls, hs)):
+                y -= h
+                fl.drawOn(c, theme.margin_left, y)
+                if i + 1 < len(fls):
+                    y -= block_gap
 
         if footer:
             c.saveState()

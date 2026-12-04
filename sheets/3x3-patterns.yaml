@@ -1,0 +1,219 @@
+defaults: "pzl=3 sch=wrgyob"
+
+title:
+  en: "3×3 Cube: Pretty Patterns"
+  ru: "Кубик 3×3: красивые узоры"
+footer:
+  en: "Arranged by Alexei Ababilov"
+  ru: "Составитель: Алексей Абабилов"
+
+pages:
+  - subtitle:
+      en: "Simple & Medium Patterns"
+      ru: "Простые и средние узоры"
+    sections:
+      - type: stage
+        title:
+          en: "Simple Patterns"
+          ru: "Простые узоры"
+        hint:
+          en: "Start from a solved cube"
+          ru: "Начинаем с собранного кубика"
+        body:
+          - type: pattern_grid
+            columns: 2
+            cases:
+              - figure:
+                  id: pat-checkerboard
+                  spec: 'alg="M2 E2 S2"'
+                title:
+                  en: "Checkerboard"
+                  ru: "Шахматка"
+                alg: "M2 E2 S2"
+              - figure:
+                  id: pat-six-spots
+                  spec: 'alg="S'' M'' S M"'
+                title:
+                  en: "Six Spots"
+                  ru: "Точки"
+                alg: "S' M' S M"
+              - figure:
+                  id: pat-hi-all-around
+                  spec: 'alg="D2 M'' S2 M U2"'
+                title:
+                  en: "Hi All Around (Letter H)"
+                  ru: "Буквы Н"
+                alg: "D2 M' S2 M U2"
+              - figure:
+                  id: pat-plus-minus
+                  spec: 'alg="U2 R2 L2 U2 R2 L2"'
+                title:
+                  en: "Plus Minus"
+                  ru: "Плюс-минус"
+                alg: "U2 R2 L2 U2 R2 L2"
+              - figure:
+                  id: pat-checkerboard-dots
+                  spec: 'alg="M2 E2 S M'' S M"'
+                title:
+                  en: "Checkerboard with Dots"
+                  ru: "Шахматка с точками"
+                alg: "M2 E2 S M' S M"
+              - figure:
+                  id: pat-opposite-pillars
+                  spec: 'alg="R2 F2 L2 R2 F2 L2"'
+                title:
+                  en: "Opposite Pillars"
+                  ru: "Противоположные полоски"
+                alg: "R2 F2 L2 R2 F2 L2"
+
+      - type: stage
+        title:
+          en: "Medium Complexity (Part 1)"
+          ru: "Средняя сложность (часть 1)"
+        body:
+          - type: pattern_grid
+            columns: 2
+            cases:
+              - figure:
+                  id: pat-cross
+                  spec: 'alg="R'' M2 S2 U2 M2 S2 D2 R"'
+                title:
+                  en: "Cross"
+                  ru: "Кресты"
+                alg: "R' M2 S2 U2 M2 S2 D2 R"
+              - figure:
+                  id: pat-4t
+                  spec: 'alg="M2 D'' M2 D2 M2 U'' S2 E U2"'
+                title:
+                  en: "4 T (Four T's)"
+                  ru: "Буквы Т"
+                alg: "M2 D' M2 D2 M2 U' S2 E U2"
+              - figure:
+                  id: pat-tables
+                  spec: 'alg="M2 D'' M2 D2 M2 U'' S2 E"'
+                title:
+                  en: "Tables"
+                  ru: "Столы"
+                alg: "M2 D' M2 D2 M2 U' S2 E"
+              - figure:
+                  id: pat-6t
+                  spec: 'alg="B2 D2 L R'' D2 B2 L R''"'
+                title:
+                  en: "6 T (Six T's)"
+                  ru: "6 букв Т"
+                alg: "B2 D2 L R' D2 B2 L R'"
+
+      - type: legend
+        anchor: bottom
+        title:
+          en: "Move Notation"
+          ru: "Обозначения ходов"
+        strip: "R L U D F B M E S; R' L' U' D' F' B' M' E' S'"
+        note:
+          en: "**Letter** = 90° clockwise  •  **'** = counter-clockwise  •  **2** = 180° double turn  •  **(…)×3** = repeat 3 times"
+          ru: "**Буква** = 90° по часовой  •  **'** = против часовой  •  **2** = поворот на 180°  •  **(…)×3** = повторить 3 раза"
+
+  - subtitle:
+      en: "Medium & Hard Patterns"
+      ru: "Средние и сложные узоры"
+    sections:
+      - type: stage
+        title:
+          en: "Medium Complexity (Part 2)"
+          ru: "Средняя сложность (часть 2)"
+        hint:
+          en: "Start from a solved cube"
+          ru: "Начинаем с собранного кубика"
+        body:
+          - type: pattern_grid
+            columns: 2
+            cases:
+              - figure:
+                  id: pat-tetris
+                  spec: 'alg="L R F B U'' D'' L'' R''"'
+                title:
+                  en: "Tetris"
+                  ru: "Тетрис"
+                alg: "L R F B U' D' L' R'"
+              - figure:
+                  id: pat-zigzag
+                  spec: 'alg="(R L F B)×3"'
+                title:
+                  en: "Zigzag"
+                  ru: "Зигзаг"
+                alg: "(R L F B)×3"
+              - figure:
+                  id: pat-python
+                  spec: 'alg="F2 R'' B'' U R'' L F'' L F'' B D'' R B L2"'
+                title:
+                  en: "Python"
+                  ru: "Змея"
+                alg: "F2 R' B' U R' L F' L F' B D' R B L2"
+              - figure:
+                  id: pat-anaconda
+                  spec: 'alg="L U B'' U'' R L'' B R'' F B'' D R D'' F''"'
+                title:
+                  en: "Anaconda"
+                  ru: "Анаконда"
+                alg: "L U B' U' R L' B R' F B' D R D' F'"
+
+      - type: stage
+        title:
+          en: "Hard Patterns"
+          ru: "Сложные узоры"
+        body:
+          - type: pattern_grid
+            columns: 2
+            cases:
+              - figure:
+                  id: pat-exchanged-rings
+                  spec: 'alg="R'' F2 U2 R2 B'' L2 D'' B2 R'' B2 L2 B R2 U'' R2"'
+                title:
+                  en: "Exchanged Rings"
+                  ru: "Кольца"
+                alg: "R' F2 U2 R2 B' L2 D' B2 R' B2 L2 B R2 U' R2"
+              - figure:
+                  id: pat-cube-in-cube
+                  spec: 'alg="F L F U'' R U F2 L2 U'' L'' B D'' B'' L2 U"'
+                title:
+                  en: "Cube in a Cube"
+                  ru: "Кубик в кубе"
+                alg: "F L F U' R U F2 L2 U' L' B D' B' L2 U"
+              - figure:
+                  id: pat-cube-in-cube-in-cube
+                  spec: 'alg="U'' L2 F2 D'' L'' D U2 R U'' R'' U2 R2 U F'' L'' U R''"'
+                title:
+                  en: "Cube in a Cube in a Cube"
+                  ru: "Кубик в кубе в кубе"
+                alg: "U' L2 F2 D' L' D U2 R U' R' U2 R2 U F' L' U R'"
+              - figure:
+                  id: pat-twisted-peaks
+                  spec: 'alg="F B'' U F U F U L B L2 B'' U F'' L U L'' B"'
+                title:
+                  en: "Twisted Peaks"
+                  ru: "Скрученные вершины"
+                alg: "F B' U F U F U L B L2 B' U F' L U L' B"
+              - figure:
+                  id: pat-gift-box
+                  spec: 'alg="U B2 R2 B2 L2 F2 R2 D'' F2 L2 B F'' L F2 D U'' R2 F'' L'' R''"'
+                title:
+                  en: "Gift Box"
+                  ru: "Подарок"
+                alg: "U B2 R2 B2 L2 F2 R2 D' F2 L2 B F' L F2 D U' R2 F' L' R'"
+              - figure:
+                  id: pat-superflip
+                  spec: 'alg="U R2 F B R B2 R U2 L B2 R U'' D'' R2 F R'' L B2 U2 F2"'
+                title:
+                  en: "Superflip"
+                  ru: "Суперфлип"
+                alg: "U R2 F B R B2 R U2 L B2 R U' D' R2 F R' L B2 U2 F2"
+
+      - type: legend
+        anchor: bottom
+        title:
+          en: "Move Notation"
+          ru: "Обозначения ходов"
+        strip: "R L U D F B M E S; R' L' U' D' F' B' M' E' S'"
+        note:
+          en: "**Letter** = 90° clockwise  •  **'** = counter-clockwise  •  **2** = 180° double turn  •  **(…)×3** = repeat 3 times"
+          ru: "**Буква** = 90° по часовой  •  **'** = против часовой  •  **2** = поворот на 180°  •  **(…)×3** = повторить 3 раза"

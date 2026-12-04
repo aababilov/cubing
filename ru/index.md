@@ -25,6 +25,11 @@ description: Шпаргалки и PDF-инструкции по сборке к
     <h3>Кубик 3×3: переход на 2-Look OLL и PLL</h3>
     <p>Убираем перевороты кубика с помощью «рыбки» и добавляем базовые алгоритмы с заметками по фингертриксам.</p>
   </a>
+  <a class="guide-card" href="{{ '/ru/pdf/3x3-patterns.pdf' | relative_url }}">
+    <div class="guide-meta"><span class="puzzle-tag">3×3</span><span class="file-tag">PDF</span></div>
+    <h3>Кубик 3×3: узоры</h3>
+    <p>Шпаргалка по узорам на кубике.</p>
+  </a>
   <a class="guide-card" href="{{ '/ru/pdf/2x2-beginners.pdf' | relative_url }}">
     <div class="guide-meta"><span class="puzzle-tag">2×2</span><span class="file-tag">PDF</span></div>
     <h3>Кубик 2×2: метод для начинающих</h3>
