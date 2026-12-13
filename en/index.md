@@ -45,6 +45,21 @@ These guides fix that:
     <h3>Pyraminx: Last 3 Edges (L3E)</h3>
     <p>All 5 L3E cases in one look using reverse triggers and sledgehammer.</p>
   </a>
+  <a class="guide-card" href="{{ '/en/pdf/fto-beginners.pdf' | relative_url }}">
+    <div class="guide-meta"><span class="puzzle-tag">FTO</span><span class="file-tag">PDF</span></div>
+    <h3>FTO: Beginner's Bencisco Method</h3>
+    <p>4-page cheat sheet covering grips, center and triple building, triggers, and last-layer algorithms.</p>
+  </a>
+</div>
+
+## Companion Guides
+
+<div class="guide-grid">
+  <a class="guide-card" href="{{ '/en/guides/fto-beginners/' | relative_url }}">
+    <div class="guide-meta"><span class="puzzle-tag">FTO</span><span class="file-tag">Guide</span></div>
+    <h3>FTO: Beginner's Bencisco Method</h3>
+    <p>Full illustrated companion guide with step-by-step explanations, grips, and DaYan color reference.</p>
+  </a>
 </div>
 
 ## Notes & Articles

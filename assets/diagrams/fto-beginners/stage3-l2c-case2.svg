@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="368" viewBox="0 0 320.00 368.00">
+  <path d="M160.00 92.00 L160.00 15.20 L226.51 53.60 Z" fill="#009b48" stroke="#141416" stroke-width="7.04" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M160.00 92.00 L226.51 53.60 L226.51 130.40 Z" fill="#009b48" stroke="#141416" stroke-width="7.04" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M160.00 92.00 L226.51 130.40 L160.00 168.80 Z" fill="#009b48" stroke="#141416" stroke-width="7.04" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M160.00 92.00 L160.00 168.80 L93.49 130.40 Z" fill="#ff6d00" stroke="#141416" stroke-width="7.04" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M160.00 92.00 L93.49 130.40 L93.49 53.60 Z" fill="#ff6d00" stroke="#141416" stroke-width="7.04" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M160.00 92.00 L93.49 53.60 L160.00 15.20 Z" fill="#009b48" stroke="#141416" stroke-width="7.04" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M160.00 276.00 L160.00 352.80 L93.49 314.40 Z" fill="#eaaa7d" stroke="#888d95" stroke-width="4.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M160.00 276.00 L93.49 314.40 L93.49 237.60 Z" fill="#eaaa7d" stroke="#888d95" stroke-width="4.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M160.00 276.00 L93.49 237.60 L160.00 199.20 Z" fill="#eaaa7d" stroke="#888d95" stroke-width="4.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M160.00 276.00 L160.00 199.20 L226.51 237.60 Z" fill="#009b48" stroke="#141416" stroke-width="7.04" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M160.00 276.00 L226.51 237.60 L226.51 314.40 Z" fill="#009b48" stroke="#141416" stroke-width="7.04" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M160.00 276.00 L226.51 314.40 L160.00 352.80 Z" fill="#ff6d00" stroke="#141416" stroke-width="7.04" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

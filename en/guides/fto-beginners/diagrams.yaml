@@ -1,0 +1,175 @@
+# Versioned diagram manifest for en/guides/fto-beginners/index.md.
+# Regenerate all SVGs with: make fto-guide-img
+
+output_dir: en/guides/fto-beginners/img
+formats:
+  - svg
+defaults: pzl=fto size=320
+
+pictures:
+  # Puzzle Basics & DaYan Colors
+  - id: basics-traps
+    description: Center hexagon divided into small trap (top) and large trap (bottom)
+    spec: view=face face=D split=trap
+
+  - id: basics-triple
+    description: FTO triple (1 corner + 2 opposite Orbit-2 triangles)
+    spec: 'r=x-35 fc="all:n,triple:UFRL:s"'
+
+  # Stage 1. First Center (white)
+  - id: stage1-large-trap-top
+    description: Large trap built on the top face first (showing red and blue edges)
+    spec: 'top=D apex=F back=BL r=x-42 fc="all:n,D1:w,D5:w,D6:w,F6:b,BR3:r"'
+
+  - id: stage1-large-trap-left
+    description: Large trap regripped to the left face (showing red and blue edges)
+    spec: 'top=L apex=L left=D r=y-60x16 fc="all:n,D1:w,D5:w,D6:w,F6:b,BR3:r"'
+
+  - id: stage1-goal
+    description: Completed white center on the left face
+    spec: 'top=L apex=L left=D r=y-60x16 fc="all:n,D.center:s"'
+
+  # Stage 2. First 2 Bottom Triples
+  - id: stage2-pair
+    description: White-blue-orange-purple corner paired with blue triangle in middle slice Rs
+    spec: 'top=B apex=L left=D r=y45x-36 fc="all:n,B4:w,BL8:b,U8:p,L4:o,BL7:b"'
+
+  - id: stage2-park-up
+    description: Pair moved to back-right with U prime onto outer right face R
+    spec: 'top=B apex=L left=D r=y45x-36 fc="all:n,B8:w,U4:b,BR4:p,R8:o,U5:b"'
+
+  - id: stage2-flip-rp
+    description: Corner returned flipped with R prime (blue pair safe on R, purple facing middle slice Rs)
+    spec: 'top=B apex=L left=D r=y45x-36 fc="all:n,L4:w,U8:b,BL8:p,B4:o,U7:b"'
+
+  - id: stage2-goal
+    description: White on left, 2 triples parked at bottom, 3rd slot open at top
+    spec: 'top=B apex=L left=D r=y-60x16 fc="all:n,D.center:s,triple:DFBL:s,triple:DFBR:s"'
+
+  # Stage 3. Three Right Centers
+  - id: stage3-grip
+    description: Stage 3 grip (white hidden on left, solved triples at bottom, top face clearly visible)
+    spec: 'top=B apex=L left=D r=y12x-36 fc="all:n,D.center:s,triple:DFBL:s,triple:DFBR:s"'
+
+  - id: stage3-4x4-ref
+    description: 4x4 reference orientation (white left, green top, orange front)
+    spec: pzl=4 sch=gyobwr r=y-38x-30
+
+  - id: stage3-fto-ref
+    description: Solved FTO reference orientation (white left, green top, orange front)
+    spec: 'top=B apex=L left=D r=y-25x-18'
+
+  - id: stage3-l2c-case1
+    description: L2C 3-move finish Case 1
+    spec: view=l2c split=1
+
+  - id: stage3-l2c-case2
+    description: L2C 3-move finish Case 2
+    spec: view=l2c split=2
+
+  - id: strip-edge-fix
+    description: Center edge-order swap algorithm strip
+    spec: 'view=alg style=sl alg="Rs U'' R U Rw''; U R U'' R''"'
+
+  # Core 4-Move Triggers
+  - id: l3t-hedge
+    description: Hedge upper-layer effect diagram (flipped front + back-right triples outlined)
+    spec: 'view=plan case="R B'' R'' B" cycle=ccw hl=triple:UFRL,triple:URBR'
+
+  - id: strip-hedge
+    description: Hedge move strip
+    spec: 'view=alg style=top alg="R B'' R'' B"'
+
+  - id: l3t-sledge
+    description: Sledge upper-layer effect diagram (flipped front + back-right triples outlined)
+    spec: 'view=plan case="R'' L R L''" cycle=cw hl=triple:UFRL,triple:URBR'
+
+  - id: strip-sledge
+    description: Sledge move strip
+    spec: 'view=alg style=top alg="R'' L R L''"'
+
+  # Stage 4. Last Bottom Triple
+  - id: stage4-goal
+    description: Full white bottom layer solved (with bottom edge restored)
+    spec: 'top=U apex=F front=F r=y16x18 fc="all:n,D.center:s,R.center:s,L.center:s,B.center:s,triple:DFBL:s,triple:DFBR:s,triple:DBBLBR:s"'
+
+  - id: stage4-setup-right
+    description: Last bottom triple setup for front-right insertion (white faces left)
+    spec: 'top=U apex=F front=F r=x-28 case="L R L'' R''"'
+
+  - id: stage4-setup-left
+    description: Last bottom triple setup for front-left insertion (white faces right)
+    spec: 'top=U apex=F front=F r=x-28 case="R'' L'' R L"'
+
+  - id: strip-lbt-right
+    description: Insert into front-right strip
+    spec: 'view=alg style=top alg="L R L'' R''"'
+
+  - id: strip-lbt-left
+    description: Insert into front-left strip
+    spec: 'view=alg style=top alg="R'' L'' R L"'
+
+  # Stage 5. Pair Formation
+  - id: stage5-goal
+    description: Top-down plan view at end of Stage 5 (2 non-yellow pairs on right/top, 3rd on back-left)
+    spec: 'view=plan case="R B'' R'' B"'
+
+  # Stage 6. Top Layer (Yellow Face & Corners)
+  - id: stage6-case1-hedge
+    description: Stage 6 Case 1 front corner on right bar matches grey center
+    spec: 'top=U apex=F front=F r=y20x-28 case="R B'' R'' B" hl=R0'
+
+  - id: stage6-case2-sledge
+    description: Stage 6 Case 2 back corner on right bar matches grey center
+    spec: 'top=U apex=F front=F r=y20x-28 case="R'' L R L''" hl=R8'
+
+  - id: stage6-case3-none
+    description: Stage 6 Case 3 neither right-bar corner matches grey center
+    spec: 'top=U apex=F front=F r=y20x-28 case="rotU'' (R B'' R'' B) (R'' L R L'') rotU" hl=R0,R8'
+
+  # Stage 7. Last Triangles
+  - id: stage7-2swap
+    description: Stage 7 Case 1 grip (yellow on left, top triangle apex right)
+    spec: 'top=B apex=R left=U r=x-35 case="Dw B D'' B'' Ds'' B D B'' D''" hl=BR5'
+
+  - id: stage7-2swap-plan
+    description: Stage 7 Case 1 top-down pattern (back-left and back-right swapped)
+    spec: 'view=plan case="Dw B D'' B'' Ds'' B D B'' D''"'
+
+  - id: strip-2swap
+    description: Stage 7 Case 1 adjacent 2-swap strip
+    spec: 'view=alg style=sr alg="Rw U R'' U''; Rs'' U R U'' R''"'
+
+  - id: stage7-3cycle
+    description: Stage 7 Case 2 grip (yellow front-right, top triangle apex right)
+    spec: 'top=B apex=R front=U r=y-14x-20 case="B'' R B'' Rs B R'' B'' Rs'' B''" hl=BL7'
+
+  - id: stage7-3cycle-plan
+    description: Stage 7 Case 2 top-down pattern (front, back-right, back-left 3-cycle)
+    spec: 'view=plan case="B'' R B'' Rs B R'' B'' Rs'' B''"'
+
+  - id: strip-3cycle
+    description: Stage 7 Case 2 3-cycle strip
+    spec: 'view=alg style=sr alg="U'' R U'' Rs; U R'' U'' Rs'' U''"'
+
+  # DaYan Standard Center Reference
+  - id: ref-white
+    description: White center clockwise edge order
+    spec: view=face face=D
+
+  - id: ref-grey
+    description: Grey center clockwise edge order
+    spec: view=face face=R
+
+  - id: ref-orange
+    description: Orange center clockwise edge order
+    spec: view=face face=L
+
+  - id: ref-green
+    description: Green center clockwise edge order
+    spec: view=face face=B
+
+  # Visual Move Notation
+  - id: fto-legend
+    description: Visual move notation legend
+    spec: 'view=alg style=sl alg="U U'' R R'' Rs Rs'' Rw Rw''"'

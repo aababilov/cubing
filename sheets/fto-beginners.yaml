@@ -1,0 +1,363 @@
+defaults: "pzl=fto"
+
+title:
+  en: "FTO: Beginner's Bencisco Method"
+footer:
+  en: "Arranged by Alexei Ababilov"
+
+pages:
+  # ==========================================================================
+  # PAGE 1: BASICS, FIRST CENTER & FIRST 2 TRIPLES
+  # ==========================================================================
+  - subtitle:
+      en: "Basics, First Center & First 2 Triples"
+    sections:
+      - type: basics
+        title:
+          en: "Puzzle Basics & DaYan Colors"
+        bullets:
+          en:
+            - "**Pieces:** **6 corners** (4 colors), **12 edges** (2 colors — **edges never flip**), **24 triangles** (1 color)."
+            - "**Two independent face orbits** (pieces never leave their orbit):\n**Orbit 1:** {red:white, grey, orange, green} · **Orbit 2:** {red:yellow, blue, red, purple}."
+            - "**Opposites:** white↔yellow, blue↔green, red↔orange, grey↔purple. **120° turns:** only clockwise (**X**) or CCW (**X'**)."
+        boxes:
+          - title:
+              en: "Trapezoid (trap)"
+            figure:
+              id: basics-traps
+              spec: "view=face face=D split=trap"
+            caption:
+              en: "**Small trap (top):** 1 edge + 2 triangles\n**Large trap (bottom):** 2 edges + 1 triangle"
+          - title:
+              en: "Triple"
+            figure:
+              id: basics-triple
+              spec: 'r=x-35 fc="all:n,triple:UFRL:s"'
+            caption:
+              en: "1 corner (4 colors) + 2 triangles"
+
+      - type: stage
+        title:
+          en: "Stage 1. First Center (white)"
+        hint:
+          en: "Build large trap first to lock the edge order, then small trap"
+        intro:
+          en: "Build both traps intuitively. Starting the **large trap** with **red and blue** edges is easiest: just like on a 3×3 with white on top and red in front, blue sits on your right."
+        goal:
+          id: stage1-goal
+          spec: 'top=L apex=L left=D r=y-60x16 fc="all:n,D.center:s"'
+          caption:
+            en: "**{red:Goal}** (white left)"
+        body:
+          - type: case_grid
+            cases:
+              - figure:
+                  id: stage1-large-trap-top
+                  spec: 'top=D apex=F back=BL r=x-42 fc="all:n,D1:w,D5:w,D6:w,F6:b,BR3:r"'
+                text:
+                  en: "**1. Large trap on top:**\nconnect the red & blue edges with 1 white triangle on **U** — locks the clockwise edge order (**purple → blue → red**)."
+              - figure:
+                  id: stage1-large-trap-left
+                  spec: 'top=L apex=L left=D r=y-60x16 fc="all:n,D1:w,D5:w,D6:w,F6:b,BR3:r"'
+                text:
+                  en: "**2. Regrip left & finish:**\nplace the large trap safely on the **left face**, build the **small trap** (purple edge + 2 white triangles) on **U**, and join them."
+
+      - type: stage
+        title:
+          en: "Stage 2. First 2 Triples"
+        hint:
+          en: "Hold white left; build any 2 white triples and park both at bottom"
+        intro:
+          en: "Hold white in your **left hand** (top triangle corner left, flat base right). Use whichever two white corners pair easiest (example below: white–blue–orange–purple corner)."
+        goal:
+          id: stage2-goal
+          spec: 'top=B apex=L left=D r=y-60x16 fc="all:n,D.center:s,triple:DFBL:s,triple:DFBR:s"'
+          caption:
+            en: "**{red:Goal:}** 2 triples bottom, 3rd slot open top"
+        body:
+          - type: case_grid
+            cases:
+              - figure:
+                  id: stage2-pair
+                  spec: 'top=B apex=L left=D r=y45x-36 fc="all:n,B4:w,BL8:b,U8:p,L4:o,BL7:b"'
+                text:
+                  en: "**1. Pair 1st triangle (Rs):**\nbring white corner to front-right and pair via **Rs**/**Rs'**. If none in **Rs**, hide corner (**R'**), **U**/**U'** from **U** layer into **Rs**, return (**R**)."
+              - figure:
+                  id: stage2-park-up
+                  spec: 'top=B apex=L left=D r=y45x-36 fc="all:n,B8:w,U4:b,BR4:p,R8:o,U5:b"'
+                text:
+                  en: "**2. Move back (U'):**\nswing the built pair to back-right onto the outer **R** face so it stays safe during the flip."
+              - figure:
+                  id: stage2-flip-rp
+                  spec: 'top=B apex=L left=D r=y45x-36 fc="all:n,L4:w,U8:b,BL8:p,B4:o,U7:b"'
+                text:
+                  en: "**3. Flip (R') & park:**\nreturn flipped (**R'**), attach 2nd triangle (purple) via **Rs**, drop between matching white edges, then re-orient whole puzzle to park at **bottom**."
+
+  # ==========================================================================
+  # PAGE 2: STAGE 3. THREE RIGHT CENTERS
+  # ==========================================================================
+  - subtitle:
+      en: "Stage 3. Three Right Centers (grey → orange & green)"
+    sections:
+      - type: stage
+        title:
+          en: "Stage 3A. First Right Center (grey)"
+        hint:
+          en: "White left, 2 solved triples at bottom — use U/U', R/R', Rw/Rw', Rs/Rs'"
+        goal:
+          id: stage3-grip
+          spec: 'top=B apex=L left=D r=y12x-36 fc="all:n,D.center:s,triple:DFBL:s,triple:DFBR:s"'
+          caption:
+            en: "**Stage 3 Grip**"
+        body:
+          - type: bullets
+            items:
+              - "**Order habit:** building **large trap first, then small trap** helps set the edge order right away, though beginners easily swap two edges — **do not worry**, the fix below handles it cleanly."
+              - "**1. Large trap:** build a large trap on the top face, align it to the left edge with **U**/**U'** (into **Rs**), and turn **Rs** to park it in the back."
+              - "**2. Small trap:** build it on **U** while keeping the back large trap safe (use **U**/**U'** and **R**/**R'**, or restore **Rs** right away), align right with **U**/**U'**, and turn **R** to join it in the back."
+
+      - type: stage
+        title:
+          en: "Stage 3B. Last 2 Centers (orange & green)"
+        hint:
+          en: "Grey stays in back; green on top (U), orange in front — only U, R, Rw"
+        intro:
+          en: "Unlike a 4×4, FTO has no **R U2 R'** (building a small trap on top is a dead end). Reduce intuitively using **R U R'** / **R U' R'** triggers until **1 orange triangle next to a 3-piece half** remains on front and a matching orange pair sits on top:"
+        goal:
+          - id: stage3-4x4-ref
+            spec: "pzl=4 sch=gyobwr r=y-38x-30"
+            caption:
+              en: "*4×4 ref:*"
+          - id: stage3-fto-ref
+            spec: 'top=B apex=L left=D r=y-25x-18'
+            caption:
+              en: "*Solved FTO:*"
+        body:
+          - type: case_grid
+            cases:
+              - figure:
+                  id: stage3-l2c-case1
+                  spec: "view=l2c split=1"
+                text:
+                  en: "**Case 1: R U R'**\ntop-right triangle on front is orange (2 green holes below); orange pair on green sits at top-left."
+              - figure:
+                  id: stage3-l2c-case2
+                  spec: "view=l2c split=2"
+                text:
+                  en: "**Case 2: R U' R'**\nbottom-right triangle on front is orange (2 green holes above); orange pair on green sits at bottom-left."
+
+      - type: stage
+        title:
+          en: "Check & Fix Swapped Center Edges"
+        hint:
+          en: "All 3 centers right, or exactly 2 wrong"
+        body:
+          - type: bullets
+            numbered: true
+            items:
+              - "**Orient yellow edges:** bring each center (grey, orange, green) to free top with **Rw**/**Rw'** and turn **U**/**U'** so its **yellow edge points right**."
+              - "**Check against bottom triples:** align the three centers with the **2 solved bottom triples** (**Rw**/**Rw'**) and verify the non-yellow edges of the two adjacent centers match their neighboring solved triples."
+              - "**Fix if 2 are wrong:** put the **2 wrong centers on top and front** (**Rw**/**Rw'**, correct one in back) and execute **Rs U' R U Rw' U R U' R'**."
+              - "**Re-align afterward:** the alg twists yellow edges out of place — return each fixed center to top (**Rw**/**Rw'**), turn its **yellow edge back right** (**U**/**U'**), and realign with bottom triples."
+          - type: alg_rows
+            rows:
+              - strip:
+                  id: strip-edge-fix
+                  spec: 'view=alg style=sl alg="Rs U'' R U Rw''; U R U'' R''"'
+                text:
+                  en: "**Edge-order swap (top ↔ front):**\n**Rs U' R U Rw' | U R U' R'**"
+
+  # ==========================================================================
+  # PAGE 3: CORE TRIGGERS, LAST BOTTOM TRIPLE & PAIR FORMATION
+  # ==========================================================================
+  - subtitle:
+      en: "Core Triggers, Last Bottom Triple & Pair Formation"
+    sections:
+      - type: stage
+        title:
+          en: "Core 4-Move Triggers"
+        hint:
+          en: "REGRIP: white on bottom, yellow on top (top triangle corner front, flat base back)"
+        intro:
+          en: "Both triggers **cycle the 3 upper triples, flip front + back-right, and leave back-left unflipped**. Stages 4–5 below default to **Hedge**, though either works."
+        body:
+          - type: case_grid
+            cases:
+              - figure:
+                  id: l3t-hedge
+                  spec: 'view=plan case="R B'' R'' B" cycle=ccw hl=triple:UFRL,triple:URBR'
+                  caption:
+                    en: "**Hedge (R B' R' B)**"
+                strip:
+                  id: strip-hedge
+                  spec: 'view=alg style=top alg="R B'' R'' B"'
+                text:
+                  en: "Cycles **CCW**; flips **front + back-right** (outlined red); **back-left** stays unflipped."
+              - figure:
+                  id: l3t-sledge
+                  spec: 'view=plan case="R'' L R L''" cycle=cw hl=triple:UFRL,triple:URBR'
+                  caption:
+                    en: "**Sledge (R' L R L')**"
+                strip:
+                  id: strip-sledge
+                  spec: 'view=alg style=top alg="R'' L R L''"'
+                text:
+                  en: "Down-down-up-up. Cycles **CW**; flips **front + back-right** (outlined red); **back-left** unflipped."
+
+      - type: stage
+        title:
+          en: "Stage 4. Last Bottom Triple"
+        hint:
+          en: "White strictly on bottom, yellow on top"
+        intro:
+          en: "**Build intuitively** with **U** moves and **Hedge** (keep 1st pair safe in **back-left**; if a needed piece is trapped in the empty bottom slot, insert any dummy triple to kick it out). **Safe insertion (like 3×3 F2L):** rotate the puzzle to put the completed triple in **front-top**, align the empty bottom slot to front-right or front-left with **D**, insert with the mirror below (*hide → open → insert → close*), then undo **D**."
+        goal:
+          id: stage4-goal
+          spec: 'top=U apex=F front=F r=y16x18 fc="all:n,D.center:s,R.center:s,L.center:s,B.center:s,triple:DFBL:s,triple:DFBR:s,triple:DBBLBR:s"'
+          caption:
+            en: "**{red:Goal}** (bottom solved)"
+        body:
+          - type: case_grid
+            cases:
+              - figure:
+                  id: stage4-setup-right
+                  spec: 'top=U apex=F front=F r=x-28 case="L R L'' R''"'
+                strip:
+                  id: strip-lbt-right
+                  spec: 'view=alg style=top alg="L R L'' R''"'
+                text:
+                  en: "**White faces left (goes right):**\n**L R L' R'** inserts into front-right."
+              - figure:
+                  id: stage4-setup-left
+                  spec: 'top=U apex=F front=F r=x-28 case="R'' L'' R L"'
+                strip:
+                  id: strip-lbt-left
+                  spec: 'view=alg style=top alg="R'' L'' R L"'
+                text:
+                  en: "**White faces right (goes left):**\n**R' L' R L** inserts into front-left."
+
+      - type: stage
+        title:
+          en: "Stage 5. Pair Formation"
+        hint:
+          en: "Pseudopair = non-yellow side corner + any non-yellow triangle below"
+        goal:
+          id: stage5-goal
+          spec: 'view=plan case="R B'' R'' B"'
+          caption:
+            en: "**End of Stage 5**"
+        body:
+          - type: bullets
+            items:
+              - "**Build & protect:** pair any non-yellow **U** corner over any non-yellow middle triangle and flip onto **U** with **Hedge** (keep 1st pair safe in **back-left**)."
+              - "**Leave 3rd pair on side:** stop with **2 non-yellow pseudopairs on top** and **3rd non-yellow pair on the side** (when top pairs sit on your right for Stage 6, 3rd is back-left with yellow on top)."
+              - "**{red:Stuck / \"1-flip\"}** (only yellow triangles under 3rd corner): protect **1 pair in back-left**, trigger **Hedge** to separate pieces, then rebuild."
+
+  # ==========================================================================
+  # PAGE 4: STAGES 6–7, DAYAN REFERENCE & MOVE NOTATION
+  # ==========================================================================
+  - subtitle:
+      en: "Stage 6–7, DaYan Reference & Visual Notation"
+    sections:
+      - type: stage
+        title:
+          en: "Stage 6. Top Layer (Yellow Face & Corners)"
+        hint:
+          en: "Turn both top pseudopairs to your right (back-right & front)"
+        intro:
+          en: "Check which highlighted corner on the right bar (**R**) matches the side center below it — **the matching corner moves first**:"
+        body:
+          - type: case_grid
+            cases:
+              - figure:
+                  id: stage6-case1-hedge
+                  spec: 'top=U apex=F front=F r=y20x-28 case="R B'' R'' B" hl=R0'
+                strip:
+                  id: strip-hedge-s6
+                  spec: 'view=alg style=top alg="R B'' R'' B"'
+                text:
+                  en: "**1. Front corner matches:**\ndo **Hedge** (**R B' R' B**) — yellow face & corners solved."
+              - figure:
+                  id: stage6-case2-sledge
+                  spec: 'top=U apex=F front=F r=y20x-28 case="R'' L R L''" hl=R8'
+                strip:
+                  id: strip-sledge-s6
+                  spec: 'view=alg style=top alg="R'' L R L''"'
+                text:
+                  en: "**2. Back corner matches:**\ndo **Sledge** (**R' L R L'**) — yellow face & corners solved."
+              - figure:
+                  id: stage6-case3-none
+                  spec: 'top=U apex=F front=F r=y20x-28 case="rotU'' (R B'' R'' B) (R'' L R L'') rotU" hl=R0,R8'
+                text:
+                  en: "**3. Neither matches:**\nregrip the puzzle so both top pseudopairs are in the **back** and do **Hedge + Sledge**."
+
+      - type: stage
+        title:
+          en: "Stage 7. Last Triangles (2 Algorithms)"
+        hint:
+          en: "Only the last 3 non-yellow middle triangles remain (0 solved = skip)"
+        goal:
+          - id: stage7-2swap-plan
+            spec: 'view=plan case="Dw B D'' B'' Ds'' B D B'' D''"'
+            caption:
+              en: "**2-swap pattern**"
+          - id: stage7-3cycle-plan
+            spec: 'view=plan case="B'' R B'' Rs B R'' B'' Rs'' B''"'
+            caption:
+              en: "**3-cycle pattern**"
+        body:
+          - type: alg_rows
+            rows:
+              - figure:
+                  id: stage7-2swap
+                  spec: 'top=B apex=R left=U r=x-35 case="Dw B D'' B'' Ds'' B D B'' D''" hl=BR5'
+                  caption:
+                    en: "**Grip: yellow left**"
+                strip:
+                  id: strip-2swap
+                  spec: 'view=alg style=sr alg="Rw U R'' U''; Rs'' U R U'' R''"'
+                text:
+                  en: "**{red:Case 1. Adjacent 2-Swap}** (**Rw U R' U' Rs' U R U' R'** — *exact same algorithm as 3×3 OLL 28 Arrow*):\nhold **yellow in left hand**, top triangle base left / corner right; 2 swapped triangles sit directly below top layer (3rd solved on bottom)."
+              - figure:
+                  id: stage7-3cycle
+                  spec: 'top=B apex=R front=U r=y-14x-20 case="B'' R B'' Rs B R'' B'' Rs'' B''" hl=BL7'
+                  caption:
+                    en: "**Grip: yellow front-right**"
+                strip:
+                  id: strip-3cycle
+                  spec: 'view=alg style=sr alg="U'' R U'' Rs; U R'' U'' Rs'' U''"'
+                text:
+                  en: "**{red:Case 2. 3-Cycle around Yellow}** (**U' R U' Rs U R' U' Rs' U'**):\ntop triangle base left / corner right, **yellow front-right** & **white back-left** (3 parallel slices). Solves a clockwise 3-cycle; run twice for counterclockwise."
+
+      - type: stage
+        title:
+          en: "DaYan Standard Center Reference (Clockwise Edge Order)"
+        body:
+          - type: step_strip
+            items:
+              - id: ref-white
+                spec: "view=face face=D"
+                caption:
+                  en: "**White**\npurple → blue → red"
+              - id: ref-grey
+                spec: "view=face face=R"
+                caption:
+                  en: "**Grey**\nblue → yellow → red"
+              - id: ref-orange
+                spec: "view=face face=L"
+                caption:
+                  en: "**Orange**\nyellow → blue → purple"
+              - id: ref-green
+                spec: "view=face face=B"
+                caption:
+                  en: "**Green**\nyellow → purple → red"
+
+      - type: legend
+        anchor: bottom
+        title:
+          en: "Visual Move Notation"
+        strip:
+          id: fto-legend
+          spec: 'view=alg style=sl alg="U U'' R R'' Rs Rs'' Rw Rw''"'
+        note:
+          en: "**Left slant \\** (Stage 3) = top corner left (white left); **right slant /** (Stage 7) = top corner right (yellow left or front-right). **R/R'** = outer right, **Rs/Rs'** = middle slice, **Rw/Rw'** = wide 2-layer right. **Square tiles:** **white arrows** = first 2 moves, **yellow** = return."

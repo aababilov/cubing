@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="666" height="234" viewBox="0 0 666.00 234.00">
+  <path d="M12.00 20.00 Q12.00 10.00 22.00 10.00 L152.00 10.00 Q162.00 10.00 162.00 20.00 L162.00 150.00 Q162.00 160.00 152.00 160.00 L22.00 160.00 Q12.00 160.00 12.00 150.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="3.20" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M87.00 85.00 L62.00 60.00 L112.00 60.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M62.00 60.00 L37.00 35.00 L87.00 35.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M62.00 60.00 L112.00 60.00 L87.00 35.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M112.00 60.00 L87.00 35.00 L137.00 35.00 Z" fill="#61656d" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M37.00 35.00 L12.00 10.00 L62.00 10.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M37.00 35.00 L87.00 35.00 L62.00 10.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M87.00 35.00 L62.00 10.00 L112.00 10.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M87.00 35.00 L137.00 35.00 L112.00 10.00 Z" fill="#61656d" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M137.00 35.00 L112.00 10.00 L162.00 10.00 Z" fill="#61656d" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M87.00 85.00 L112.00 60.00 L112.00 110.00 Z" fill="#61656d" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M112.00 60.00 L137.00 35.00 L137.00 85.00 Z" fill="#61656d" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M112.00 60.00 L112.00 110.00 L137.00 85.00 Z" fill="#61656d" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M112.00 110.00 L137.00 85.00 L137.00 135.00 Z" fill="#61656d" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M137.00 35.00 L162.00 10.00 L162.00 60.00 Z" fill="#61656d" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M137.00 35.00 L137.00 85.00 L162.00 60.00 Z" fill="#61656d" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M137.00 85.00 L162.00 60.00 L162.00 110.00 Z" fill="#61656d" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M137.00 85.00 L137.00 135.00 L162.00 110.00 Z" fill="#61656d" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M137.00 135.00 L162.00 110.00 L162.00 160.00 Z" fill="#61656d" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M87.00 85.00 L112.00 110.00 L62.00 110.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M112.00 110.00 L137.00 135.00 L87.00 135.00 Z" fill="#61656d" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M112.00 110.00 L62.00 110.00 L87.00 135.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M62.00 110.00 L87.00 135.00 L37.00 135.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M137.00 135.00 L162.00 160.00 L112.00 160.00 Z" fill="#61656d" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M137.00 135.00 L87.00 135.00 L112.00 160.00 Z" fill="#61656d" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M87.00 135.00 L112.00 160.00 L62.00 160.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M87.00 135.00 L37.00 135.00 L62.00 160.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M37.00 135.00 L62.00 160.00 L12.00 160.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M87.00 85.00 L62.00 110.00 L62.00 60.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M62.00 110.00 L37.00 135.00 L37.00 85.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M62.00 110.00 L62.00 60.00 L37.00 85.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M62.00 60.00 L37.00 85.00 L37.00 35.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M37.00 135.00 L12.00 160.00 L12.00 110.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M37.00 135.00 L37.00 85.00 L12.00 110.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M37.00 85.00 L12.00 110.00 L12.00 60.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M37.00 85.00 L37.00 35.00 L12.00 60.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M37.00 35.00 L12.00 60.00 L12.00 10.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M12.00 20.00 Q12.00 10.00 22.00 10.00 L152.00 10.00 Q162.00 10.00 162.00 20.00 L162.00 150.00 Q162.00 160.00 152.00 160.00 L22.00 160.00 Q12.00 160.00 12.00 150.00 Z" fill="none" stroke="#232529" stroke-width="3.40" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M112.14 139.06 C102.19 132.09 94.35 122.51 89.49 111.36 C84.64 100.22 82.95 87.95 84.63 75.91 C86.30 63.87 91.27 52.53 98.98 43.13" fill="none" stroke="#232529" stroke-width="12.80" stroke-linejoin="miter"/>
+  <path d="M112.14 30.94 L107.11 59.14 L85.46 41.38 Z" fill="#232529"/>
+  <path d="M112.14 139.06 C101.92 131.90 93.93 121.99 89.12 110.48 C84.30 98.96 82.84 86.32 84.92 74.01 C87.00 61.71 92.52 50.24 100.86 40.95" fill="none" stroke="#ffffff" stroke-width="9.00" stroke-linejoin="miter"/>
+  <path d="M112.14 30.94 L106.69 54.25 L89.56 38.90 Z" fill="#ffffff"/>
+  <text x="87.00" y="212.00" font-family="Liberation Sans, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="44.00" text-anchor="middle" fill="#000000">R</text>
+  <path d="M176.00 20.00 Q176.00 10.00 186.00 10.00 L316.00 10.00 Q326.00 10.00 326.00 20.00 L326.00 150.00 Q326.00 160.00 316.00 160.00 L186.00 160.00 Q176.00 160.00 176.00 150.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="3.20" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M251.00 85.00 L226.00 60.00 L276.00 60.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M226.00 60.00 L201.00 35.00 L251.00 35.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M226.00 60.00 L276.00 60.00 L251.00 35.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M276.00 60.00 L251.00 35.00 L301.00 35.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M201.00 35.00 L176.00 10.00 L226.00 10.00 Z" fill="#61656d" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M201.00 35.00 L251.00 35.00 L226.00 10.00 Z" fill="#61656d" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M251.00 35.00 L226.00 10.00 L276.00 10.00 Z" fill="#61656d" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M251.00 35.00 L301.00 35.00 L276.00 10.00 Z" fill="#61656d" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M301.00 35.00 L276.00 10.00 L326.00 10.00 Z" fill="#61656d" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M251.00 85.00 L276.00 60.00 L276.00 110.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M276.00 60.00 L301.00 35.00 L301.00 85.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M276.00 60.00 L276.00 110.00 L301.00 85.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M276.00 110.00 L301.00 85.00 L301.00 135.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M301.00 35.00 L326.00 10.00 L326.00 60.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M301.00 35.00 L301.00 85.00 L326.00 60.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M301.00 85.00 L326.00 60.00 L326.00 110.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M301.00 85.00 L301.00 135.00 L326.00 110.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M301.00 135.00 L326.00 110.00 L326.00 160.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M251.00 85.00 L276.00 110.00 L226.00 110.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M276.00 110.00 L301.00 135.00 L251.00 135.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M276.00 110.00 L226.00 110.00 L251.00 135.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M226.00 110.00 L251.00 135.00 L201.00 135.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M301.00 135.00 L326.00 160.00 L276.00 160.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M301.00 135.00 L251.00 135.00 L276.00 160.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M251.00 135.00 L276.00 160.00 L226.00 160.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M251.00 135.00 L201.00 135.00 L226.00 160.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M201.00 135.00 L226.00 160.00 L176.00 160.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M251.00 85.00 L226.00 110.00 L226.00 60.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M226.00 110.00 L201.00 135.00 L201.00 85.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M226.00 110.00 L226.00 60.00 L201.00 85.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M226.00 60.00 L201.00 85.00 L201.00 35.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M201.00 135.00 L176.00 160.00 L176.00 110.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M201.00 135.00 L201.00 85.00 L176.00 110.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M201.00 85.00 L176.00 110.00 L176.00 60.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M201.00 85.00 L201.00 35.00 L176.00 60.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M201.00 35.00 L176.00 60.00 L176.00 10.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M176.00 20.00 Q176.00 10.00 186.00 10.00 L316.00 10.00 Q326.00 10.00 326.00 20.00 L326.00 150.00 Q326.00 160.00 316.00 160.00 L186.00 160.00 Q176.00 160.00 176.00 150.00 Z" fill="none" stroke="#232529" stroke-width="3.40" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M197.49 44.32 C209.06 31.47 224.87 23.22 242.02 21.06 C259.18 18.91 276.54 23.00 290.92 32.58" fill="none" stroke="#232529" stroke-width="12.80" stroke-linejoin="miter"/>
+  <path d="M304.51 44.32 L275.94 42.11 L291.46 18.81 Z" fill="#232529"/>
+  <path d="M197.49 44.32 C209.39 31.11 225.77 22.76 243.45 20.90 C261.14 19.03 278.89 23.78 293.29 34.23" fill="none" stroke="#ffffff" stroke-width="9.00" stroke-linejoin="miter"/>
+  <path d="M304.51 44.32 L280.76 41.30 L294.26 22.68 Z" fill="#ffffff"/>
+  <text x="251.00" y="212.00" font-family="Liberation Sans, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="44.00" text-anchor="middle" fill="#000000">B&#39;</text>
+  <path d="M340.00 20.00 Q340.00 10.00 350.00 10.00 L480.00 10.00 Q490.00 10.00 490.00 20.00 L490.00 150.00 Q490.00 160.00 480.00 160.00 L350.00 160.00 Q340.00 160.00 340.00 150.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="3.20" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M415.00 85.00 L390.00 60.00 L440.00 60.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M390.00 60.00 L365.00 35.00 L415.00 35.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M390.00 60.00 L440.00 60.00 L415.00 35.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M440.00 60.00 L415.00 35.00 L465.00 35.00 Z" fill="#61656d" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M365.00 35.00 L340.00 10.00 L390.00 10.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M365.00 35.00 L415.00 35.00 L390.00 10.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M415.00 35.00 L390.00 10.00 L440.00 10.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M415.00 35.00 L465.00 35.00 L440.00 10.00 Z" fill="#61656d" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M465.00 35.00 L440.00 10.00 L490.00 10.00 Z" fill="#61656d" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M415.00 85.00 L440.00 60.00 L440.00 110.00 Z" fill="#61656d" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M440.00 60.00 L465.00 35.00 L465.00 85.00 Z" fill="#61656d" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M440.00 60.00 L440.00 110.00 L465.00 85.00 Z" fill="#61656d" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M440.00 110.00 L465.00 85.00 L465.00 135.00 Z" fill="#61656d" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M465.00 35.00 L490.00 10.00 L490.00 60.00 Z" fill="#61656d" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M465.00 35.00 L465.00 85.00 L490.00 60.00 Z" fill="#61656d" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M465.00 85.00 L490.00 60.00 L490.00 110.00 Z" fill="#61656d" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M465.00 85.00 L465.00 135.00 L490.00 110.00 Z" fill="#61656d" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M465.00 135.00 L490.00 110.00 L490.00 160.00 Z" fill="#61656d" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M415.00 85.00 L440.00 110.00 L390.00 110.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M440.00 110.00 L465.00 135.00 L415.00 135.00 Z" fill="#61656d" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M440.00 110.00 L390.00 110.00 L415.00 135.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M390.00 110.00 L415.00 135.00 L365.00 135.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M465.00 135.00 L490.00 160.00 L440.00 160.00 Z" fill="#61656d" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M465.00 135.00 L415.00 135.00 L440.00 160.00 Z" fill="#61656d" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M415.00 135.00 L440.00 160.00 L390.00 160.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M415.00 135.00 L365.00 135.00 L390.00 160.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M365.00 135.00 L390.00 160.00 L340.00 160.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M415.00 85.00 L390.00 110.00 L390.00 60.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M390.00 110.00 L365.00 135.00 L365.00 85.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M390.00 110.00 L390.00 60.00 L365.00 85.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M390.00 60.00 L365.00 85.00 L365.00 35.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M365.00 135.00 L340.00 160.00 L340.00 110.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M365.00 135.00 L365.00 85.00 L340.00 110.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M365.00 85.00 L340.00 110.00 L340.00 60.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M365.00 85.00 L365.00 35.00 L340.00 60.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M365.00 35.00 L340.00 60.00 L340.00 10.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M340.00 20.00 Q340.00 10.00 350.00 10.00 L480.00 10.00 Q490.00 10.00 490.00 20.00 L490.00 150.00 Q490.00 160.00 480.00 160.00 L350.00 160.00 Q340.00 160.00 340.00 150.00 Z" fill="none" stroke="#232529" stroke-width="3.40" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M440.14 30.94 C430.19 37.91 422.35 47.49 417.49 58.64 C412.64 69.78 410.95 82.05 412.63 94.09 C414.30 106.13 419.27 117.47 426.98 126.87" fill="none" stroke="#232529" stroke-width="12.80" stroke-linejoin="miter"/>
+  <path d="M440.14 139.06 L413.46 128.62 L435.11 110.86 Z" fill="#232529"/>
+  <path d="M440.14 30.94 C429.92 38.10 421.93 48.01 417.12 59.52 C412.30 71.04 410.84 83.68 412.92 95.99 C415.00 108.29 420.52 119.76 428.86 129.05" fill="none" stroke="#ffd500" stroke-width="9.00" stroke-linejoin="miter"/>
+  <path d="M440.14 139.06 L417.56 131.10 L434.69 115.75 Z" fill="#ffd500"/>
+  <text x="415.00" y="212.00" font-family="Liberation Sans, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="44.00" text-anchor="middle" fill="#000000">R&#39;</text>
+  <path d="M504.00 20.00 Q504.00 10.00 514.00 10.00 L644.00 10.00 Q654.00 10.00 654.00 20.00 L654.00 150.00 Q654.00 160.00 644.00 160.00 L514.00 160.00 Q504.00 160.00 504.00 150.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="3.20" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M579.00 85.00 L554.00 60.00 L604.00 60.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M554.00 60.00 L529.00 35.00 L579.00 35.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M554.00 60.00 L604.00 60.00 L579.00 35.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M604.00 60.00 L579.00 35.00 L629.00 35.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M529.00 35.00 L504.00 10.00 L554.00 10.00 Z" fill="#61656d" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M529.00 35.00 L579.00 35.00 L554.00 10.00 Z" fill="#61656d" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M579.00 35.00 L554.00 10.00 L604.00 10.00 Z" fill="#61656d" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M579.00 35.00 L629.00 35.00 L604.00 10.00 Z" fill="#61656d" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M629.00 35.00 L604.00 10.00 L654.00 10.00 Z" fill="#61656d" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M579.00 85.00 L604.00 60.00 L604.00 110.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M604.00 60.00 L629.00 35.00 L629.00 85.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M604.00 60.00 L604.00 110.00 L629.00 85.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M604.00 110.00 L629.00 85.00 L629.00 135.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M629.00 35.00 L654.00 10.00 L654.00 60.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M629.00 35.00 L629.00 85.00 L654.00 60.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M629.00 85.00 L654.00 60.00 L654.00 110.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M629.00 85.00 L629.00 135.00 L654.00 110.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M629.00 135.00 L654.00 110.00 L654.00 160.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M579.00 85.00 L604.00 110.00 L554.00 110.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M604.00 110.00 L629.00 135.00 L579.00 135.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M604.00 110.00 L554.00 110.00 L579.00 135.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M554.00 110.00 L579.00 135.00 L529.00 135.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M629.00 135.00 L654.00 160.00 L604.00 160.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M629.00 135.00 L579.00 135.00 L604.00 160.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M579.00 135.00 L604.00 160.00 L554.00 160.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M579.00 135.00 L529.00 135.00 L554.00 160.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M529.00 135.00 L554.00 160.00 L504.00 160.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M579.00 85.00 L554.00 110.00 L554.00 60.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M554.00 110.00 L529.00 135.00 L529.00 85.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M554.00 110.00 L554.00 60.00 L529.00 85.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M554.00 60.00 L529.00 85.00 L529.00 35.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M529.00 135.00 L504.00 160.00 L504.00 110.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M529.00 135.00 L529.00 85.00 L504.00 110.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M529.00 85.00 L504.00 110.00 L504.00 60.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M529.00 85.00 L529.00 35.00 L504.00 60.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M529.00 35.00 L504.00 60.00 L504.00 10.00 Z" fill="#c4c8d0" stroke="#232529" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M504.00 20.00 Q504.00 10.00 514.00 10.00 L644.00 10.00 Q654.00 10.00 654.00 20.00 L654.00 150.00 Q654.00 160.00 644.00 160.00 L514.00 160.00 Q504.00 160.00 504.00 150.00 Z" fill="none" stroke="#232529" stroke-width="3.40" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M632.51 44.32 C620.94 31.47 605.13 23.22 587.98 21.06 C570.82 18.91 553.46 23.00 539.08 32.58" fill="none" stroke="#232529" stroke-width="12.80" stroke-linejoin="miter"/>
+  <path d="M525.49 44.32 L538.54 18.81 L554.06 42.11 Z" fill="#232529"/>
+  <path d="M632.51 44.32 C620.61 31.11 604.23 22.76 586.55 20.90 C568.86 19.03 551.11 23.78 536.71 34.23" fill="none" stroke="#ffd500" stroke-width="9.00" stroke-linejoin="miter"/>
+  <path d="M525.49 44.32 L535.74 22.68 L549.24 41.30 Z" fill="#ffd500"/>
+  <text x="579.00" y="212.00" font-family="Liberation Sans, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="44.00" text-anchor="middle" fill="#000000">B</text>
+</svg>
