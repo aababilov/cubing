@@ -15,6 +15,7 @@ exclude:
   - Makefile
   - tools
   - sheets
+  - assets/icons/icons.yaml
 
 defaults:
   - scope:

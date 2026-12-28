@@ -1,0 +1,100 @@
+levels:
+  beginner:
+    en: "Beginner"
+    ru: "Базовый"
+  intermediate:
+    en: "Intermediate"
+    ru: "Средний"
+  advanced:
+    en: "Advanced"
+    ru: "Продвинутый"
+  extras:
+    en: "Extras"
+    ru: "Дополнительно"
+
+puzzles:
+  - id: 3x3
+    icon: /assets/icons/puzzle-3x3.svg
+    title:
+      en: "3×3 Cube"
+      ru: "Кубик 3×3"
+    guides:
+      - title:
+          en: "Beginner's Method"
+          ru: "Метод для начинающих"
+        level: beginner
+        pdf:
+          en: /en/pdf/3x3-beginners.pdf
+          ru: /ru/pdf/3x3-beginners.pdf
+      - title:
+          en: "2-Look OLL & PLL"
+          ru: "2-Look OLL и PLL"
+        level: intermediate
+        pdf:
+          en: /en/pdf/3x3-2look-oll-pll.pdf
+          ru: /ru/pdf/3x3-2look-oll-pll.pdf
+      - title:
+          en: "Cube Patterns"
+          ru: "Узоры"
+        level: extras
+        pdf:
+          en: /en/pdf/3x3-patterns.pdf
+          ru: /ru/pdf/3x3-patterns.pdf
+
+  - id: 2x2
+    icon: /assets/icons/puzzle-2x2.svg
+    title:
+      en: "2×2 Cube"
+      ru: "Кубик 2×2"
+    guides:
+      - title:
+          en: "Beginner's Method"
+          ru: "Метод для начинающих"
+        level: beginner
+        pdf:
+          en: /en/pdf/2x2-beginners.pdf
+          ru: /ru/pdf/2x2-beginners.pdf
+
+  - id: pyraminx
+    icon: /assets/icons/puzzle-pyr.svg
+    title:
+      en: "Pyraminx"
+      ru: "Пирамидка (Pyraminx)"
+    guides:
+      - title:
+          en: "Beginner's Method"
+          ru: "Метод для начинающих"
+        level: beginner
+        pdf:
+          en: /en/pdf/pyraminx-beginners.pdf
+          ru: /ru/pdf/pyraminx-beginners.pdf
+      - title:
+          en: "Last 3 Edges (L3E)"
+          ru: "Последние 3 ребра (L3E)"
+        level: intermediate
+        pdf:
+          en: /en/pdf/pyraminx-l3e.pdf
+          ru: /ru/pdf/pyraminx-l3e.pdf
+
+  - id: fto
+    icon: /assets/icons/puzzle-fto.svg
+    title:
+      en: "Face-Turning Octahedron (FTO)"
+      ru: "Октаэдр FTO"
+    guides:
+      - title:
+          en: "Beginner's Bencisco Method"
+          ru: "Метод Bencisco для начинающих"
+        level: beginner
+        pdf:
+          en: /en/pdf/fto-beginners.pdf
+        guide:
+          en: /en/guides/fto-beginners/
+
+articles:
+  - title:
+      en: "Why This 3×3 Beginner's Method Avoids Standard LBL"
+      ru: "Почему этот базовый метод 3×3 отличается от стандартного LBL"
+    url:
+      en: /en/articles/philosophy/
+      ru: /ru/articles/philosophy/

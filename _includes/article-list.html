@@ -1,0 +1,15 @@
+{% assign lang = page.lang | default: "en" %}
+
+<ul class="article-list">
+  {% for article in site.data.catalog.articles %}
+    {% assign art_url = article.url[lang] %}
+    {% assign art_en_only = false %}
+    {% if art_url == nil and article.url.en %}
+      {% assign art_url = article.url.en %}
+      {% assign art_en_only = true %}
+    {% endif %}
+  <li class="article-item">
+    <a href="{{ art_url | relative_url }}">{{ article.title[lang] }}</a>{% if art_en_only %} <span class="level-tag">EN</span>{% endif %}
+  </li>
+  {% endfor %}
+</ul>

@@ -1,0 +1,49 @@
+{% assign lang = page.lang | default: "en" %}
+{% assign catalog = site.data.catalog %}
+{% if lang == "ru" %}
+  {% assign guide_label = "Инструкция" %}
+{% else %}
+  {% assign guide_label = "Guide" %}
+{% endif %}
+
+<div class="puzzle-catalog">
+  {% for puzzle in catalog.puzzles %}
+  <section class="puzzle-group" id="{{ puzzle.id }}">
+    <h2 class="puzzle-heading">
+      <img class="puzzle-icon" src="{{ puzzle.icon | relative_url }}" alt="" width="28" height="28" aria-hidden="true">
+      <span>{{ puzzle.title[lang] }}</span>
+    </h2>
+    <ul class="guide-list">
+      {% for guide in puzzle.guides %}
+        {% assign pdf_url = guide.pdf[lang] %}
+        {% assign pdf_en_only = false %}
+        {% if pdf_url == nil and guide.pdf.en %}
+          {% assign pdf_url = guide.pdf.en %}
+          {% assign pdf_en_only = true %}
+        {% endif %}
+        {% assign web_url = guide.guide[lang] %}
+        {% assign web_en_only = false %}
+        {% if web_url == nil and guide.guide.en %}
+          {% assign web_url = guide.guide.en %}
+          {% assign web_en_only = true %}
+        {% endif %}
+        {% assign primary_url = pdf_url | default: web_url %}
+      <li class="guide-row">
+        <a class="guide-title" href="{{ primary_url | relative_url }}">{{ guide.title[lang] }}</a>
+        <span class="guide-actions">
+          {% if guide.level %}
+          <span class="level-tag">{{ catalog.levels[guide.level][lang] }}</span>
+          {% endif %}
+          {% if pdf_url %}
+          <a class="format-link" href="{{ pdf_url | relative_url }}">PDF{% if pdf_en_only %} (EN){% endif %}</a>
+          {% endif %}
+          {% if web_url %}
+          <a class="format-link" href="{{ web_url | relative_url }}">{{ guide_label }}{% if web_en_only %} (EN){% endif %}</a>
+          {% endif %}
+        </span>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endfor %}
+</div>

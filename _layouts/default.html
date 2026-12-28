@@ -2,6 +2,9 @@
 {% assign lang = page.lang | default: "en" %}
 {% if lang == "ru" %}
   {% assign site_title = "Инструкции по сборке" %}
+  {% assign nav_guides = "Инструкции" %}
+  {% assign nav_articles = "Статьи" %}
+  {% assign nav_aria = "Разделы" %}
   {% assign en_url = page.url | replace_first: "/ru/", "/en/" %}
   {% assign ru_url = page.url %}
   {% assign footer_license_prefix = "Лицензия" %}
@@ -9,6 +12,9 @@
   {% assign footer_repo = "Исходный код на GitHub" %}
 {% else %}
   {% assign site_title = "Cubing Guides" %}
+  {% assign nav_guides = "Guides" %}
+  {% assign nav_articles = "Articles" %}
+  {% assign nav_aria = "Sections" %}
   {% assign en_url = page.url %}
   {% assign ru_url = page.url | replace_first: "/en/", "/ru/" %}
   {% assign footer_license_prefix = "Licensed under" %}
@@ -29,15 +35,21 @@
   <div class="container">
     <header class="site-header">
       <a class="site-brand" href="{{ '/' | append: lang | append: '/' | relative_url }}">{{ site_title }}</a>
-      <nav class="lang-switch" aria-label="Language">
-        {% if lang == "en" %}
-          <span class="lang-item active" aria-current="page">EN</span>
-          <a class="lang-item" href="{{ page.alt_url | default: ru_url | relative_url }}" hreflang="ru" lang="ru">RU</a>
-        {% else %}
-          <a class="lang-item" href="{{ page.alt_url | default: en_url | relative_url }}" hreflang="en" lang="en">EN</a>
-          <span class="lang-item active" aria-current="page">RU</span>
-        {% endif %}
-      </nav>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="{{ nav_aria }}">
+          <a class="nav-link{% unless page.url contains '/articles/' %} active{% endunless %}" href="{{ '/' | append: lang | append: '/' | relative_url }}">{{ nav_guides }}</a>
+          <a class="nav-link{% if page.url contains '/articles/' %} active{% endif %}" href="{{ '/' | append: lang | append: '/articles/' | relative_url }}">{{ nav_articles }}</a>
+        </nav>
+        <nav class="lang-switch" aria-label="Language">
+          {% if lang == "en" %}
+            <span class="lang-item active" aria-current="page">EN</span>
+            <a class="lang-item" href="{{ page.alt_url | default: ru_url | relative_url }}" hreflang="ru" lang="ru">RU</a>
+          {% else %}
+            <a class="lang-item" href="{{ page.alt_url | default: en_url | relative_url }}" hreflang="en" lang="en">EN</a>
+            <span class="lang-item active" aria-current="page">RU</span>
+          {% endif %}
+        </nav>
+      </div>
     </header>
 
     <main class="site-content">

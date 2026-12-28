@@ -1,0 +1,11 @@
+output_dir: assets/icons
+formats: [svg]
+pictures:
+  - id: puzzle-3x3
+    spec: "pzl=3 size=96 r=y38x-30"
+  - id: puzzle-2x2
+    spec: "pzl=2 size=96 r=y38x-30"
+  - id: puzzle-pyr
+    spec: "pzl=pyr size=96 view=top"
+  - id: puzzle-fto
+    spec: "pzl=fto size=96 top=U apex=F front=F r=x-28"
