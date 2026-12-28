@@ -3,7 +3,7 @@ RENDER      := tools/render_sheet.py
 CUBEGEN     ?= cubegen
 OUT_PATTERN ?= {lang}/pdf/{slug}.pdf
 
-GUIDES      := pyraminx-beginners pyraminx-l3e 2x2-beginners 3x3-beginners 3x3-2look-oll-pll 3x3-patterns fto-beginners
+GUIDES      := pyraminx-beginners pyraminx-l3e 2x2-beginners 2x2-ortega 3x3-beginners 3x3-2look-oll-pll 3x3-patterns fto-beginners
 
 .PHONY: all $(GUIDES) fto-guide-img site-icons
 

@@ -54,6 +54,13 @@ puzzles:
         pdf:
           en: /en/pdf/2x2-beginners.pdf
           ru: /ru/pdf/2x2-beginners.pdf
+      - title:
+          en: "Ortega Method"
+          ru: "Метод Ортеги"
+        level: intermediate
+        pdf:
+          en: /en/pdf/2x2-ortega.pdf
+          ru: /ru/pdf/2x2-ortega.pdf
 
   - id: pyraminx
     icon: /assets/icons/puzzle-pyr.svg

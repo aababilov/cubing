@@ -1,0 +1,177 @@
+defaults: "pzl=2"
+
+title:
+  en: "2×2 Cube: The Ortega Method"
+  ru: "Кубик 2×2: метод Ортеги (Ortega)"
+footer:
+  en: "Arranged by Alexei Ababilov"
+  ru: "Составитель: Алексей Абабилов"
+
+pages:
+  - subtitle:
+      en: "Step 1 (First Face) & Step 2 (OLL)"
+      ru: "Шаг 1 (первая грань) и Шаг 2 (OLL)"
+    sections:
+      - type: stage
+        title:
+          en: "Step 1. Solve First Face"
+          ru: "Шаг 1. Первая грань"
+        hint:
+          en: "Intuitive · side colors need not match"
+          ru: "Интуитивно · боковые цвета не важны"
+        goal:
+          id: step1-first-face
+          spec: 'r=y38x25 stage=fl alg="R2 F2 R2''"'
+          caption:
+            en: "**{red:Goal:} 1st face**\n(side colors can mismatch)"
+            ru: "**{red:Цель:} 1-я грань**\n(боковые цвета любые)"
+        body:
+          - type: bullets
+            items:
+              en:
+                - "Build the bottom face **intuitively**. It does not need to be a solved layer."
+                - "**Beginners:** build the **white** face."
+                - "**Getting faster:** practice **color neutrality** (pick whichever face already has a bar or the shortest solution) and plan the entire first face during inspection."
+              ru:
+                - "Соберите нижнюю грань **интуитивно** — полностью собирать первый слой не нужно."
+                - "**Новичкам:** соберите **белую** грань."
+                - "**Чтобы ускориться:** начинайте с грани любого цвета (не обязательно белого), где уже есть блок или самое удобное решение, и полностью просчитывайте первую грань на инспекции."
+
+      - type: stage
+        title:
+          en: "Step 2. OLL (Orient Last Layer)"
+          ru: "Шаг 2. OLL — ориентация верхнего слоя"
+        hint:
+          en: "Solve the top face in 1 algorithm"
+          ru: "Верхняя грань за 1 алгоритм"
+        intro:
+          en: "By convention, the diagrams assume **yellow** on top (white on bottom). If you started on another color, simply orient its opposite."
+          ru: "По соглашению на схемах сверху **жёлтая** грань (белая снизу). Если вы начинали с другого цвета, собирайте противоположный ему."
+        body:
+          - type: alg_rows
+            strip_side: right
+            rows:
+              - figure:
+                  id: oll-sune
+                  spec: 'view=plan stage=oll case="(R U R'' U) R U2'' R''"'
+                text:
+                  en: "**{red:1. Sune}**\n**(R U R' U) R U2' R'**"
+                  ru: "**{red:1. Рыбка (Sune)}**\n**(R U R' U) R U2' R'**"
+                strip: "(R U R' U) R U2' R'"
+              - figure:
+                  id: oll-antisune
+                  spec: 'view=plan stage=oll case="R U2'' R'' (U'' R U'' R'')"'
+                text:
+                  en: "**{red:2. Antisune}**\n**R U2' R' (U' R U' R')**"
+                  ru: "**{red:2. Антирыбка (Antisune)}**\n**R U2' R' (U' R U' R')**"
+                strip: "R U2' R' (U' R U' R')"
+              - figure:
+                  id: oll-h
+                  spec: 'view=plan stage=oll case="R2 U2'' R'' U2'' R2''"'
+                text:
+                  en: "**{red:3. H (Double Headlights)}**\n**R2 U2' R' U2' R2'**\n{muted:Only 5 moves (much shorter than 3×3 double Sune).}"
+                  ru: "**{red:3. H (Двойные глазки)}**\n**R2 U2' R' U2' R2'**\n{muted:Всего 5 ходов (намного короче двойной «рыбки» с 3×3).}"
+                strip: "R2 U2' R' U2' R2'"
+              - figure:
+                  id: oll-pi
+                  spec: 'view=plan stage=oll case="R U'' R2'' U R2 U R2'' U'' R"'
+                text:
+                  en: "**{red:4. Pi}**\n**R U' R2' U R2 U R2' U' R**\n{muted:3×3 alt: R U2' (R2' U') (R2 U') R2' U2' R}"
+                  ru: "**{red:4. Pi (Вертолёт)}**\n**R U' R2' U R2 U R2' U' R**\n{muted:Вариант с 3×3: R U2' (R2' U') (R2 U') R2' U2' R}"
+                strip: "R U' R2' U R2 U R2' U' R"
+              - figure:
+                  id: oll-t
+                  spec: 'view=plan stage=oll case="(R U R'' U'') (R'' F R F'')"'
+                text:
+                  en: "**{red:5. T (Chameleon)}**\n**(R U R' U') (R' F R F')**\n{muted:Forward trigger + sledgehammer.}"
+                  ru: "**{red:5. T (Уши)}**\n**(R U R' U') (R' F R F')**\n{muted:Прямой пиф-паф + кувалда.}"
+                strip: "(R U R' U') (R' F R F')"
+              - figure:
+                  id: oll-l
+                  spec: 'view=plan stage=oll case="(F R'' F'' R) (U R U'' R'')"'
+                text:
+                  en: "**{red:6. L (Bowtie)}**\n**(F R' F' R) (U R U' R')**\n{muted:Hedgeslammer + reverse trigger.}\n{muted:3×3 alt: (U) F' (R U R' U') R' F R}"
+                  ru: "**{red:6. L (Бантик)}**\n**(F R' F' R) (U R U' R')**\n{muted:Обратная кувалда + обратный пиф-паф.}\n{muted:Вариант с 3×3: (U) F' (R U R' U') R' F R}"
+                strip: "(F R' F' R) (U R U' R')"
+              - figure:
+                  id: oll-u
+                  spec: 'view=plan stage=oll case="F (R U R'' U'') F''"'
+                text:
+                  en: "**{red:7. U (Headlights)}**\n**F (R U R' U') F'**\n{muted:F + forward trigger + F'.}"
+                  ru: "**{red:7. U (Глазки)}**\n**F (R U R' U') F'**\n{muted:F + прямой пиф-паф + F'.}"
+                strip: "F (R U R' U') F'"
+
+  - subtitle:
+      en: "Step 3: PBL (Permute Both Layers)"
+      ru: "Шаг 3 (PBL — перестановка обоих слоёв)"
+    sections:
+      - type: stage
+        title:
+          en: "Step 3. PBL (Permute Both Layers)"
+          ru: "Шаг 3. PBL — перестановка обоих слоёв"
+        hint:
+          en: "Solve both layers in 1 algorithm"
+          ru: "Оба слоя за 1 алгоритм"
+        intro:
+          en: "Check each layer's side stickers: **Solved** (bars on all 4 sides), **Adj** (1 bar, adjacent swap needed), or **Diag** (no bars, diagonal swap needed). Cases are named **Top–Bottom**. If the bottom layer has the sole bar or the only swap, flip the cube upside down first.\n**Beginner shortcut:** learn just the **first 3 algorithms** if you already know **J/T-perm** (for *Adj-Solved*) and **Y-perm** (for *Diag-Solved*)."
+          ru: "Проверьте боковые наклейки каждого слоя: **Solved** (блоки со всех 4 сторон), **Adj** (1 блок — обмен соседних углов) или **Diag** (блоков нет — обмен углов по диагонали). Названия даны в порядке **Верх–Низ**. Если единственный блок или обмен оказался снизу, переверните кубик.\n**Упрощение для новичков:** достаточно выучить **первые 3 алгоритма**, если вы уже знаете **J/T-perm** (для *Adj-Solved*) и **Y-perm** (для *Diag-Solved*)."
+        body:
+          - type: alg_rows
+            strip_side: right
+            rows:
+              - figure:
+                  id: pbl-adj-adj
+                  spec: 'case="R2 U'' B2 U2'' R2'' U'' R2" hl=F0-y,F1-y,F2-y,F3-y'
+                text:
+                  en: "**{red:1. Adj-Adj}:** hold **both bars in front**.\n**R2 U' B2 U2' R2' U' R2**"
+                  ru: "**{red:1. Adj-Adj}** — держите **оба блока спереди**.\n**R2 U' B2 U2' R2' U' R2**"
+                strip: "R2 U' B2 U2' R2' U' R2"
+              - figure:
+                  id: pbl-adj-diag
+                  spec: 'case="R U'' R F2'' R'' U R''" hl=F0-y,F1-y'
+                text:
+                  en: "**{red:2. Adj-Diag}:** hold **top bar in front**.\n**R U' R F2' R' U R'**"
+                  ru: "**{red:2. Adj-Diag}** — держите **верхний блок спереди**.\n**R U' R F2' R' U R'**"
+                strip: "R U' R F2' R' U R'"
+              - figure:
+                  id: pbl-diag-diag
+                  spec: 'case="R2 F2'' R2''"'
+                text:
+                  en: "**{red:3. Diag-Diag}:** **any angle**.\n**R2 F2' R2'**"
+                  ru: "**{red:3. Diag-Diag}** — **с любой стороны**.\n**R2 F2' R2'**"
+                strip: "R2 F2' R2'"
+          - type: text
+            text:
+              en: "**Solved Bottom Layer** *(optional if you already know 3×3 J/T- and Y-perm):*"
+              ru: "**Нижний слой собран** *(необязательно учить, если знаете J/T- и Y-perm с 3×3):*"
+          - type: alg_rows
+            strip_side: right
+            rows:
+              - figure:
+                  id: pbl-adj-solved
+                  spec: 'case="(R'' F R F'') (R U2'' R'') U (R U2'' R'')" arw=U1U3-d'
+                text:
+                  en: "**{red:4. Adj-Solved}:** hold **top bar on the left**.\n**(R' F R F') (R U2' R') U (R U2' R')**\n{muted:3×3 J-perm or T-perm also works.}"
+                  ru: "**{red:4. Adj-Solved}** — держите **верхний блок слева**.\n**(R' F R F') (R U2' R') U (R U2' R')**\n{muted:Также подходят J-perm или T-perm с 3×3.}"
+                strip: "(R' F R F') (R U2' R') U (R U2' R')"
+              - figure:
+                  id: pbl-diag-solved
+                  spec: 'case="F (R U'' R'' U'') (R U R'' F'') (R U R'' U'') (R'' F R F'')" arw=U0U3-d'
+                text:
+                  en: "**{red:5. Diag-Solved (Y-perm)}:** **any angle**.\n**F (R U' R' U') (R U R' F') (R U R' U') (R' F R F')**"
+                  ru: "**{red:5. Diag-Solved (Y-perm)}** — **с любой стороны**.\n**F (R U' R' U') (R U R' F') (R U R' U') (R' F R F')**"
+                strip: "F (R U' R' U') (R U R' F'); (R U R' U') (R' F R F')"
+
+      - type: tips
+        title:
+          en: "Tips:"
+          ru: "Подсказки:"
+        items:
+          en:
+            - "**AUF (Align Upper Face):** after PBL, finish with a single U, U', or U2 turn if needed."
+            - "**Predict the bottom layer during inspection:** OLL never changes the bottom layer's permutation, so note during Step 1 whether the bottom layer is **Solved**, has a **bar** (and where it sits), or has **no bar (Diag)**. You'll know half of PBL immediately after OLL."
+            - "**Predict the OLL case during inspection:** this is much easier when you are color neutral and pick the shortest first face."
+          ru:
+            - "**AUF (доворот верха):** после PBL при необходимости завершите сборку одним ходом U, U' или U2."
+            - "**Предсказывайте нижний слой на инспекции:** OLL не меняет перестановку нижнего слоя, поэтому на шаге 1 отметьте, **собран** ли низ, есть ли **блок** (и где он) или **нет блоков (Diag)** — половина PBL будет известна сразу после OLL."
+            - "**Предсказывайте случай OLL на инспекции:** это проще, если не привязываться к белому и выбирать грань с самым коротким решением."

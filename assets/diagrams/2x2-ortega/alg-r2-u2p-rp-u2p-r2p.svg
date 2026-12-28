@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="684" height="178" viewBox="0 0 684.00 178.00">
+  <path d="M15.49 15.49 L119.49 15.49 L119.49 119.49 L15.49 119.49 Z" fill="#ffffff"/>
+  <path d="M67.49 15.49 L119.49 15.49 L119.49 67.49 L67.49 67.49 Z" fill="#d1d1d1"/>
+  <path d="M67.49 67.49 L119.49 67.49 L119.49 119.49 L67.49 119.49 Z" fill="#d1d1d1"/>
+  <path d="M15.49 67.49 L119.49 67.49" fill="none" stroke="#000000" stroke-width="2.66" stroke-linejoin="miter"/>
+  <path d="M67.49 15.49 L67.49 119.49" fill="none" stroke="#000000" stroke-width="4.20" stroke-linejoin="miter"/>
+  <path d="M15.49 15.49 L119.49 15.49 L119.49 119.49 L15.49 119.49 Z" fill="none" stroke="#000000" stroke-width="2.66" stroke-linejoin="miter"/>
+  <path d="M97.14 107.01 L97.14 47.33 L103.72 47.33 L93.49 27.97 L83.26 47.33 L89.84 47.33 L89.84 107.01 Z" fill="#d4143a"/>
+  <path d="M84.09 59.19 Q84.09 55.87 87.40 55.87 L99.57 55.87 Q102.89 55.87 102.89 59.19 L102.89 75.79 Q102.89 79.11 99.57 79.11 L87.40 79.11 Q84.09 79.11 84.09 75.79 Z" fill="#ffffff"/>
+  <text x="93.49" y="75.46" font-family="Liberation Sans, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="22.68" text-anchor="middle" fill="#000000">2</text>
+  <text x="67.49" y="158.21" font-family="Liberation Sans, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="30.98" text-anchor="middle" fill="#000000">R2</text>
+  <path d="M152.68 15.49 L256.68 15.49 L256.68 119.49 L152.68 119.49 Z" fill="#ffffff"/>
+  <path d="M152.68 15.49 L204.68 15.49 L204.68 67.49 L152.68 67.49 Z" fill="#d1d1d1"/>
+  <path d="M204.68 15.49 L256.68 15.49 L256.68 67.49 L204.68 67.49 Z" fill="#d1d1d1"/>
+  <path d="M152.68 67.49 L256.68 67.49" fill="none" stroke="#000000" stroke-width="4.20" stroke-linejoin="miter"/>
+  <path d="M204.68 15.49 L204.68 119.49" fill="none" stroke="#000000" stroke-width="2.66" stroke-linejoin="miter"/>
+  <path d="M152.68 15.49 L256.68 15.49 L256.68 119.49 L152.68 119.49 Z" fill="none" stroke="#000000" stroke-width="2.66" stroke-linejoin="miter"/>
+  <path d="M165.16 45.14 L224.84 45.14 L224.84 51.72 L244.20 41.49 L224.84 31.26 L224.84 37.84 L165.16 37.84 Z" fill="#d4143a"/>
+  <path d="M195.28 33.19 Q195.28 29.87 198.60 29.87 L210.77 29.87 Q214.09 29.87 214.09 33.19 L214.09 49.79 Q214.09 53.11 210.77 53.11 L198.60 53.11 Q195.28 53.11 195.28 49.79 Z" fill="#ffffff"/>
+  <text x="204.68" y="49.46" font-family="Liberation Sans, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="22.68" text-anchor="middle" fill="#000000">2</text>
+  <text x="204.68" y="158.21" font-family="Liberation Sans, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="30.98" text-anchor="middle" fill="#000000">U2&#39;</text>
+  <path d="M289.87 15.49 L393.87 15.49 L393.87 119.49 L289.87 119.49 Z" fill="#ffffff"/>
+  <path d="M341.87 15.49 L393.87 15.49 L393.87 67.49 L341.87 67.49 Z" fill="#d1d1d1"/>
+  <path d="M341.87 67.49 L393.87 67.49 L393.87 119.49 L341.87 119.49 Z" fill="#d1d1d1"/>
+  <path d="M289.87 67.49 L393.87 67.49" fill="none" stroke="#000000" stroke-width="2.66" stroke-linejoin="miter"/>
+  <path d="M341.87 15.49 L341.87 119.49" fill="none" stroke="#000000" stroke-width="4.20" stroke-linejoin="miter"/>
+  <path d="M289.87 15.49 L393.87 15.49 L393.87 119.49 L289.87 119.49 Z" fill="none" stroke="#000000" stroke-width="2.66" stroke-linejoin="miter"/>
+  <path d="M364.22 27.97 L364.22 87.65 L357.64 87.65 L367.87 107.01 L378.11 87.65 L371.52 87.65 L371.52 27.97 Z" fill="#d4143a"/>
+  <text x="341.87" y="158.21" font-family="Liberation Sans, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="30.98" text-anchor="middle" fill="#000000">R&#39;</text>
+  <path d="M427.06 15.49 L531.06 15.49 L531.06 119.49 L427.06 119.49 Z" fill="#ffffff"/>
+  <path d="M427.06 15.49 L479.06 15.49 L479.06 67.49 L427.06 67.49 Z" fill="#d1d1d1"/>
+  <path d="M479.06 15.49 L531.06 15.49 L531.06 67.49 L479.06 67.49 Z" fill="#d1d1d1"/>
+  <path d="M427.06 67.49 L531.06 67.49" fill="none" stroke="#000000" stroke-width="4.20" stroke-linejoin="miter"/>
+  <path d="M479.06 15.49 L479.06 119.49" fill="none" stroke="#000000" stroke-width="2.66" stroke-linejoin="miter"/>
+  <path d="M427.06 15.49 L531.06 15.49 L531.06 119.49 L427.06 119.49 Z" fill="none" stroke="#000000" stroke-width="2.66" stroke-linejoin="miter"/>
+  <path d="M439.54 45.14 L499.22 45.14 L499.22 51.72 L518.58 41.49 L499.22 31.26 L499.22 37.84 L439.54 37.84 Z" fill="#d4143a"/>
+  <path d="M469.66 33.19 Q469.66 29.87 472.98 29.87 L485.15 29.87 Q488.47 29.87 488.47 33.19 L488.47 49.79 Q488.47 53.11 485.15 53.11 L472.98 53.11 Q469.66 53.11 469.66 49.79 Z" fill="#ffffff"/>
+  <text x="479.06" y="49.46" font-family="Liberation Sans, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="22.68" text-anchor="middle" fill="#000000">2</text>
+  <text x="479.06" y="158.21" font-family="Liberation Sans, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="30.98" text-anchor="middle" fill="#000000">U2&#39;</text>
+  <path d="M564.26 15.49 L668.26 15.49 L668.26 119.49 L564.26 119.49 Z" fill="#ffffff"/>
+  <path d="M616.26 15.49 L668.26 15.49 L668.26 67.49 L616.26 67.49 Z" fill="#d1d1d1"/>
+  <path d="M616.26 67.49 L668.26 67.49 L668.26 119.49 L616.26 119.49 Z" fill="#d1d1d1"/>
+  <path d="M564.26 67.49 L668.26 67.49" fill="none" stroke="#000000" stroke-width="2.66" stroke-linejoin="miter"/>
+  <path d="M616.26 15.49 L616.26 119.49" fill="none" stroke="#000000" stroke-width="4.20" stroke-linejoin="miter"/>
+  <path d="M564.26 15.49 L668.26 15.49 L668.26 119.49 L564.26 119.49 Z" fill="none" stroke="#000000" stroke-width="2.66" stroke-linejoin="miter"/>
+  <path d="M638.60 27.97 L638.60 87.65 L632.02 87.65 L642.26 107.01 L652.49 87.65 L645.91 87.65 L645.91 27.97 Z" fill="#d4143a"/>
+  <path d="M632.85 59.19 Q632.85 55.87 636.17 55.87 L648.34 55.87 Q651.66 55.87 651.66 59.19 L651.66 75.79 Q651.66 79.11 648.34 79.11 L636.17 79.11 Q632.85 79.11 632.85 75.79 Z" fill="#ffffff"/>
+  <text x="642.26" y="75.46" font-family="Liberation Sans, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="22.68" text-anchor="middle" fill="#000000">2</text>
+  <text x="616.26" y="158.21" font-family="Liberation Sans, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="30.98" text-anchor="middle" fill="#000000">R2&#39;</text>
+</svg>
