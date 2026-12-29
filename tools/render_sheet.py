@@ -422,9 +422,25 @@ class DiagramRegistry:
             return slugify_id(val["id"])
         return self.spec_to_id[val["spec"].strip()]
 
-    def generate_svgs(self, diagrams_dir: Path, cubegen_bin: str) -> None:
+    def prune_unused_svgs(self, diagrams_dir: Path) -> list[Path]:
+        """Remove *.svg files in diagrams_dir not produced by the current sheet."""
+        if not diagrams_dir.is_dir():
+            return []
+        expected = {f"{slug}.svg" for slug in self.id_to_spec}
+        removed: list[Path] = []
+        for svg_path in sorted(diagrams_dir.glob("*.svg")):
+            if svg_path.name not in expected:
+                svg_path.unlink()
+                removed.append(svg_path)
+        if removed:
+            print(f"Pruned {len(removed)} unused SVG(s) in {diagrams_dir}: {', '.join(p.name for p in removed)}")
+        return removed
+
+    def generate_svgs(self, diagrams_dir: Path, cubegen_bin: str, *, prune: bool = True) -> None:
         """Invoke cubegen ONCE to generate all registered SVGs into diagrams_dir."""
         if not self.id_to_spec:
+            if prune:
+                self.prune_unused_svgs(diagrams_dir)
             return
         diagrams_dir.mkdir(parents=True, exist_ok=True)
         batch_cfg = {
@@ -443,6 +459,8 @@ class DiagramRegistry:
                 raise RuntimeError(f"cubegen failed ({proc.returncode}):\n{proc.stderr or proc.stdout}")
             if proc.stdout.strip():
                 print(proc.stdout.strip())
+            if prune:
+                self.prune_unused_svgs(diagrams_dir)
         finally:
             tmp_path.unlink(missing_ok=True)
 
@@ -1467,6 +1485,7 @@ def main() -> int:
     parser.add_argument("--diagrams-dir", type=Path, default=None, help="Directory for persistent generated SVGs")
     parser.add_argument("--cubegen", default=None, help="Path to cubegen binary (defaults to $CUBEGEN or PATH)")
     parser.add_argument("--skip-diagrams", action="store_true", help="Skip calling cubegen (reuse existing SVGs)")
+    parser.add_argument("--no-prune", action="store_true", help="Do not delete unused *.svg files in diagrams_dir")
     parser.add_argument("--strict", action="store_true", help="Exit non-zero if any page overflows")
     args = parser.parse_args()
 
@@ -1490,7 +1509,7 @@ def main() -> int:
         registry.collect_from_sheet(data)
         if not args.skip_diagrams:
             cubegen_bin = find_cubegen(args.cubegen)
-            registry.generate_svgs(diagrams_dir, cubegen_bin)
+            registry.generate_svgs(diagrams_dir, cubegen_bin, prune=not args.no_prune)
 
         # 2. Render requested language(s) sharing the parsed SVG cache.
         font_family = register_fonts()

@@ -3,7 +3,7 @@
 Each file in `sheets/<slug>.yaml` is the **single source of truth** for a printable cheat sheet in all languages (`en`, `ru`, ...), including its diagram specifications.
 
 Rendering a sheet with `tools/render_sheet.py`:
-1. Extracts every inline diagram and move-strip specification, deduplicates identical specs, and invokes `cubegen` **once** to write persistent vector SVGs into `assets/diagrams/<slug>/`.
+1. Extracts every inline diagram and move-strip specification, deduplicates identical specs, invokes `cubegen` **once** to write persistent vector SVGs into `assets/diagrams/<slug>/`, and prunes unused `*.svg` files in that directory (disable with `--no-prune`).
 2. Renders one PDF per language with automatic per-page density fitting.
 
 ```bash
