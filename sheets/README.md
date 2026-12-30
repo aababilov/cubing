@@ -180,9 +180,11 @@ Multi-row grid (`columns: 2` by default) of equal-height gray subcards showing a
   columns: 2
   cases:
     - figure: { id: pat-checkerboard, spec: 'alg="M2 E2 S2"' }
+      icon: assets/icons/f2l/depot.svg    # optional static SVG icon aligned right of title
       title: { en: "1. Checkerboard", ru: "1. Шахматка" }
       alg: "M2 E2 S2"
-      note: { en: "...", ru: "..." } # optional
+      text: { en: "...", ru: "..." }      # optional dark description line
+      note: { en: "...", ru: "..." }      # optional muted secondary note
 ```
 
 ### `alg_rows`
@@ -192,10 +194,14 @@ Stacked gray subcards — one per algorithm/case, or one per step in a multi-ste
 - type: alg_rows
   strip_side: right       # optional: left (default) or right
   rows:
-    # Single-algorithm row:
+    # Single-algorithm row (or strip-free notation row with title + alg + text + note):
     - figure: { id: pll-h, spec: "..." } # optional
+      icon: assets/icons/f2l/depot.svg    # optional static SVG icon between figure and text
+      title: { en: "...", ru: "..." }     # optional (strip-free notation mode)
+      alg: "(M2' U') (M2' U2') (M2' U') M2'" # optional large bold alg (strip-free mode)
       text: { en: "...", ru: "..." }
-      strip: "(M2' U') (M2' U2') (M2' U') M2'"
+      note: { en: "...", ru: "..." }      # optional muted note (strip-free mode)
+      strip: "(M2' U') (M2' U2') (M2' U') M2'" # optional (omit for notation-only row)
 
     # Multi-step row (e.g. Y-perm halves or Pyraminx Stage 3 Case 2):
     - figure: { id: pll-y, spec: "..." }

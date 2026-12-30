@@ -86,6 +86,7 @@ class Theme:
     puzzle_h: float = 20.0 * mm
     case_h: float = 18.0 * mm
     step_fig_h: float = 19.0 * mm
+    icon_h: float = 15.0 * mm
     strip_h: float = 14.0 * mm
     legend_strip_h: float = 16.5 * mm
 
@@ -126,6 +127,7 @@ class Theme:
             puzzle_h=self.puzzle_h * s,
             case_h=self.case_h * s,
             step_fig_h=self.step_fig_h * s,
+            icon_h=self.icon_h * s,
             strip_h=self.strip_h * s,
             legend_strip_h=self.legend_strip_h * s,
         )
@@ -498,6 +500,14 @@ class SvgCache:
         candidate = self.diagrams_dir / f"{slug}.svg"
         if not candidate.exists():
             raise FileNotFoundError(f"SVG diagram not found: {candidate}")
+        return candidate
+
+    def resolve_asset(self, rel_or_abs: str) -> Path:
+        candidate = Path(rel_or_abs)
+        if not candidate.is_absolute():
+            candidate = (Path.cwd() / candidate).resolve()
+        if not candidate.exists():
+            raise FileNotFoundError(f"SVG asset not found: {candidate}")
         return candidate
 
     def dims(self, path: Path) -> tuple[float, float]:
@@ -946,6 +956,16 @@ class SemanticBuilder:
             strip_rows=strip_rows,
         )
 
+    def _icon(self, path_str: str, align: str = "center", height: float | None = None) -> SvgFigureFlowable:
+        return SvgFigureFlowable(
+            svg_cache=self.svg_cache,
+            svg_path=self.svg_cache.resolve_asset(path_str),
+            font_family=self.font_family,
+            theme=self.t,
+            target_height=height if height is not None else self.t.icon_h,
+            align=align,
+        )
+
     def _build_goal(self, goal_spec: Any) -> Flowable:
         if isinstance(goal_spec, list):
             return StackFlowable([self._fig(g, role="case") for g in goal_spec], gap=self.t.subcard_gap)
@@ -1143,17 +1163,32 @@ class SemanticBuilder:
             row_cards: list[Flowable] = []
             for offset, case in enumerate(chunk):
                 ci = start + offset
-                fig = self._fig(case["figure"], role="puzzle") if case.get("figure") else None
+                has_icon = bool(case.get("icon"))
+                fig_role = "case" if has_icon else "puzzle"
+                fig_w = "20mm" if has_icon else "24mm"
+                fig = self._fig(case["figure"], role=fig_role) if case.get("figure") else None
                 right_items: list[Flowable] = []
-                if case.get("title"):
-                    right_items.append(
-                        self._p(
-                            self._tr(case["title"], f"pattern_grid[{ci}].title"),
-                            size=self.t.body_size + 0.3,
-                            bold=True,
-                            color=self.t.accent,
-                        )
+                title_p = (
+                    self._p(
+                        self._tr(case["title"], f"pattern_grid[{ci}].title"),
+                        size=self.t.body_size + 0.3,
+                        bold=True,
+                        color=self.t.accent,
                     )
+                    if case.get("title")
+                    else None
+                )
+                if has_icon:
+                    icon_h = 11.5 * mm * (self.t.icon_h / (15.0 * mm))
+                    icon_fig = self._icon(str(case["icon"]), align="right", height=icon_h)
+                    if title_p is not None:
+                        right_items.append(
+                            RowFlowable([title_p, icon_fig], widths=[1.0, "14.5mm"], gap=self.t.col_gap * 0.5, valign="center")
+                        )
+                    else:
+                        right_items.append(icon_fig)
+                elif title_p is not None:
+                    right_items.append(title_p)
                 if case.get("alg"):
                     right_items.append(
                         Paragraph(
@@ -1167,6 +1202,14 @@ class SemanticBuilder:
                             ),
                         )
                     )
+                if case.get("text"):
+                    right_items.append(
+                        self._p(
+                            self._tr(case["text"], f"pattern_grid[{ci}].text"),
+                            size=self.t.caption_size,
+                            color=self.t.text,
+                        )
+                    )
                 if case.get("note"):
                     right_items.append(
                         self._p(
@@ -1177,7 +1220,7 @@ class SemanticBuilder:
                     )
                 right_col = StackFlowable(right_items, gap=self.t.bullet_gap)
                 if fig is not None:
-                    content = RowFlowable([fig, right_col], widths=["24mm", 1.0], gap=self.t.col_gap * 0.8, valign="center")
+                    content = RowFlowable([fig, right_col], widths=[fig_w, 1.0], gap=self.t.col_gap * 0.8, valign="center")
                     row_cards.append(CardFlowable([content], self.font_family, self.t, is_subcard=True))
                 else:
                     row_cards.append(CardFlowable([right_col], self.font_family, self.t, is_subcard=True))
@@ -1210,7 +1253,8 @@ class SemanticBuilder:
                 raw_txt = row.get("text") if row.get("text") is not None else row.get("note", "")
                 text_p = self._p(self._tr(raw_txt, f"alg_rows[{ri}].text"), size=self.t.small_size)
                 if strip_side == "right":
-                    sw = min(106.0, strip_fig.natural_width_at_target() / mm + 2.0)
+                    max_sw = 78.0 if row.get("icon") else 106.0
+                    sw = min(max_sw, strip_fig.natural_width_at_target() / mm + 2.0)
                     content_items.append(
                         RowFlowable([text_p, strip_fig], widths=[1.0, f"{sw:.1f}mm"], gap=self.t.col_gap, valign="center")
                     )
@@ -1219,6 +1263,44 @@ class SemanticBuilder:
                     content_items.append(
                         RowFlowable([strip_fig, text_p], widths=[f"{sw:.1f}mm", 1.0], gap=self.t.col_gap, valign="center")
                     )
+            elif not row.get("steps") and (row.get("title") or row.get("alg")):
+                parts: list[Flowable] = []
+                if row.get("title"):
+                    parts.append(
+                        self._p(
+                            self._tr(row["title"], f"alg_rows[{ri}].title"),
+                            size=self.t.body_size + 0.3,
+                            bold=True,
+                            color=self.t.accent,
+                        )
+                    )
+                if row.get("alg"):
+                    parts.append(
+                        Paragraph(
+                            format_inline(self._tr(row["alg"], f"alg_rows[{ri}].alg"), accent=self.t.accent, muted=self.t.muted),
+                            make_style(
+                                self.font_family,
+                                size=self.t.body_size + 1.1,
+                                color=self.t.text,
+                                bold=True,
+                                leading_ratio=1.25,
+                            ),
+                        )
+                    )
+                if row.get("text") is not None:
+                    parts.append(self._p(self._tr(row["text"], f"alg_rows[{ri}].text"), size=self.t.small_size))
+                if row.get("note") is not None:
+                    parts.append(
+                        self._p(
+                            self._tr(row["note"], f"alg_rows[{ri}].note"),
+                            size=self.t.caption_size,
+                            color=self.t.muted,
+                        )
+                    )
+                content_items.append(StackFlowable(parts, gap=self.t.bullet_gap))
+            elif (row.get("text") is not None or row.get("note") is not None) and not row.get("steps"):
+                raw_txt = row.get("text") if row.get("text") is not None else row.get("note", "")
+                content_items.append(self._p(self._tr(raw_txt, f"alg_rows[{ri}].text"), size=self.t.small_size))
 
             if row.get("steps"):
                 step_strip_mm = 0.0
@@ -1238,9 +1320,20 @@ class SemanticBuilder:
 
             stack = content_items[0] if len(content_items) == 1 else StackFlowable(content_items, gap=self.t.subcard_gap)
 
-            if row.get("figure"):
+            if row.get("icon"):
+                left_cols: list[Flowable] = []
+                left_widths: list[float | str] = []
+                if row.get("figure"):
+                    left_cols.append(self._fig(row["figure"], role="case"))
+                    left_widths.append("21mm")
+                left_cols.append(self._icon(str(row["icon"])))
+                left_widths.append("17mm")
+                left_cols.append(stack)
+                left_widths.append(1.0)
+                inner: list[Flowable] = [RowFlowable(left_cols, widths=left_widths, gap=self.t.col_gap * 0.85, valign="center")]
+            elif row.get("figure"):
                 fig = self._fig(row["figure"], role="case")
-                inner: list[Flowable] = [RowFlowable([fig, stack], widths=["23mm", 1.0], gap=self.t.col_gap, valign="center")]
+                inner = [RowFlowable([fig, stack], widths=["23mm", 1.0], gap=self.t.col_gap, valign="center")]
             else:
                 inner = [stack]
 

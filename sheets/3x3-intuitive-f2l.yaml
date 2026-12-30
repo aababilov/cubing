@@ -1,0 +1,572 @@
+defaults: "pzl=3"
+
+title:
+  en: "3×3 Cube: Intuitive F2L"
+  ru: "Кубик 3×3: интуитивный F2L"
+footer:
+  en: "Arranged by Alexei Ababilov"
+  ru: "Составитель: Алексей Абабилов"
+
+pages:
+  # ==========================================================================
+  # Page 1 — Foundation, Two Targets (FR & FL), and Situation 1
+  # ==========================================================================
+  - subtitle:
+      en: "Foundation & Situation 1 (Different Top Colors)"
+      ru: "Основы и ситуация 1 (разные цвета сверху)"
+    sections:
+      - type: basics
+        title:
+          en: "Rule 0 — Edge Test (Right vs Left Hand):"
+          ru: "Правило 0 — тест ребра (правая или левая рука):"
+        bullets:
+          en:
+            - "Check the **{red:top color of the edge}** on the **U** layer:"
+            - "Matches the **Front** center → good edge for **{red:right hand (FR, R/U)}**."
+            - "Matches the **Right** center → rotate **{red:y}** (slot becomes **FL**, top matches new Front) and solve **{red:left-handed (L/U)}**."
+            - "**Mirror rule:** **R ↔ L'**, **R' ↔ L**, **U ↔ U'**, **F ↔ F'** (the logic of every step stays identical)."
+          ru:
+            - "Посмотрите на **{red:верхний цвет ребра}** на слое **U**:"
+            - "Совпадает с **передним** центром → хорошее ребро для **{red:правой руки (FR, R/U)}**."
+            - "Совпадает с **правым** центром → перехват **{red:y}** (слот станет **FL**, верх совпадёт с новым передним центром) и решаем **{red:левой рукой (L/U)}**."
+            - "**Правило зеркала:** **R ↔ L'**, **R' ↔ L**, **U ↔ U'**, **F ↔ F'** (смысл всех шагов остаётся тем же)."
+        boxes:
+          - title:
+              en: "{red:Right Reverse Trigger} (U R U' R')"
+              ru: "{red:Обратный пиф-паф} (U R U' R')"
+            strip: "U R U' R'"
+            caption:
+              en: "Top **{red:left}** → Right **{red:up}** →\nTop **{red:right}** → Right **{red:down}**"
+              ru: "Верх **{red:влево}** → Правая **{red:вверх}** →\nВерх **{red:вправо}** → Правая **{red:вниз}**"
+          - title:
+              en: "{red:Left Reverse Trigger} (U' L' U L)"
+              ru: "{red:Левый обратный пиф-паф} (U' L' U L)"
+            strip: "U' L' U L"
+            caption:
+              en: "Top **{red:right}** → Left **{red:up}** →\nTop **{red:left}** → Left **{red:down}**"
+              ru: "Верх **{red:вправо}** → Левая **{red:вверх}** →\nВерх **{red:влево}** → Левая **{red:вниз}**"
+
+      - type: stage
+        title:
+          en: "Two Targets — What Every Case Reduces To"
+          ru: "Две цели — к чему сводится любой случай"
+        hint:
+          en: "Right (FR) & left (FL) mirror"
+          ru: "Правая (FR) и левая (FL) руки"
+        intro:
+          en: "Keep the **white cross** on the bottom. Every F2L case is simply reduced to one of these two 3-move inserts:"
+          ru: "Белый крест всегда снизу. Любой случай F2L нужно превратить в одну из двух вставок за 3 хода:"
+        body:
+          - type: case_grid
+            cases:
+              - figure:
+                  id: target-pair-fr
+                  spec: 'stage=f2l case="U R U'' R''"'
+                text:
+                  en: "**{red:Joined Pair (FR)}**\n**U (R U' R')**\n{muted:Reverse trigger}"
+                  ru: "**{red:Готовая пара (FR)}**\n**U (R U' R')**\n{muted:Обратный пиф-паф}"
+                strip: "U (R U' R')"
+              - figure:
+                  id: target-pair-fl
+                  spec: 'stage=f2l r=y-38x-30 case="U'' L'' U L"'
+                text:
+                  en: "**{red:Joined Pair (FL)}**\n**U' (L' U L)**\n{muted:Left reverse trigger}"
+                  ru: "**{red:Готовая пара (FL)}**\n**U' (L' U L)**\n{muted:Левый обратный пиф-паф}"
+                strip: "U' (L' U L)"
+          - type: case_grid
+            cases:
+              - figure:
+                  id: target-3move-fr
+                  spec: 'stage=f2l case="R U R''"'
+                text:
+                  en: "**{red:3-Move Insert (FR)}**\n**R U R'**\n{muted:Split pair joins while inserting}"
+                  ru: "**{red:Трёхходовка (FR)}**\n**R U R'**\n{muted:Детали соединяются при вставке}"
+                strip: "R U R'"
+              - figure:
+                  id: target-3move-fl
+                  spec: 'stage=f2l r=y-38x-30 case="L'' U'' L"'
+                text:
+                  en: "**{red:3-Move Insert (FL)}**\n**L' U' L**\n{muted:Left mirror of R U R'}"
+                  ru: "**{red:Трёхходовка (FL)}**\n**L' U' L**\n{muted:Зеркало к R U R'}"
+                strip: "L' U' L"
+
+      - type: stage
+        title:
+          en: "Situation 1 — Different Colors on Top"
+          ru: "Ситуация 1 — разные цвета сверху"
+        hint:
+          en: "Goal → 3-move insert"
+          ru: "Цель → трёхходовка"
+        intro:
+          en: "Both pieces are on **U** with **white facing sideways** (right/front), and their top stickers have **different** colors. Always hide the **corner** down to bring the edge next to it."
+          ru: "Обе детали на **U**, **белый смотрит вбок**, а верхние наклейки **разных** цветов. Всегда прячем **угол** вниз и подводим ребро рядом с ним."
+        body:
+          - type: alg_rows
+            rows:
+              - figure:
+                  id: sit1-ub
+                  spec: 'stage=f2l case="R U R''"'
+                title:
+                  en: "Edge at back (UB) — already a 3-move insert"
+                  ru: "Ребро сзади (UB) — уже трёхходовка"
+                alg: "R U R'"
+                note:
+                  en: "Mirror (FL): L' U' L"
+                  ru: "Зеркало (FL): L' U' L"
+              - figure:
+                  id: sit1-ul
+                  spec: 'stage=f2l case="U'' (R U R'') (U R U R'')"'
+                title:
+                  en: "Edge on left (UL)"
+                  ru: "Ребро слева (UL)"
+                alg: "U' (R U R') [U R U R']"
+                text:
+                  en: "**U'** push corner back · **R** hide corner down · **U** shift edge · **R'** lift corner → **3-move insert**"
+                  ru: "**U'** отвести угол назад · **R** спрятать угол вниз · **U** подвинуть ребро · **R'** поднять угол → **трёхходовка**"
+                note:
+                  en: "Mirror (FL): U (L' U' L) [U' L' U' L]"
+                  ru: "Зеркало (FL): U (L' U' L) [U' L' U' L]"
+
+      - type: legend
+        anchor: bottom
+        title:
+          en: "Move Notation"
+          ru: "Обозначения ходов"
+        strip: "R R' L L' U U' F F' y y'"
+        note:
+          en: "**y / y'** rotates the entire cube around the **U** axis (no layer turns): **y** turns the Front face left (FR → FL); **y'** turns it right."
+          ru: "**y / y'** — перехват (поворот всего кубика вокруг оси **U**): **y** уводит переднюю грань влево (FR → FL); **y'** — вправо."
+
+  # ==========================================================================
+  # Page 2 — Situations 2 & 3 + Base Summary + Triggers Legend
+  # ==========================================================================
+  - subtitle:
+      en: "Situations 2 & 3 (Same Colors & White on Top)"
+      ru: "Ситуации 2 и 3 (одинаковые цвета и белый сверху)"
+    sections:
+      - type: stage
+        title:
+          en: "Situation 2 — Same Colors on Top"
+          ru: "Ситуация 2 — одинаковые цвета сверху"
+        hint:
+          en: "Goal → joined pair"
+          ru: "Цель → готовая пара"
+        intro:
+          en: "Both pieces are on **U**, white faces sideways, and the top stickers match. **Press on the white sticker** to push the corner back (**U'**), hide it down (**R**), bring the edge **right behind the hidden corner** (**U** from UB, or **U2'** from UL), and lift (**R'**) → **joined pair**."
+          ru: "Обе детали на **U**, белый смотрит вбок, а верхние цвета **совпадают**. **Нажмите на белый стикер**, чтобы отвести угол назад (**U'**), спрячьте его вниз (**R**), подведите ребро **ровно за спину спрятанному углу** (**U** из UB или **U2'** из UL) и поднимите (**R'**) → **готовая пара**."
+        body:
+          - type: alg_rows
+            rows:
+              - figure:
+                  id: sit2-ub
+                  spec: 'stage=f2l case="U'' (R U R'') (U2 R U'' R'')"'
+                title:
+                  en: "Edge at back (UB)"
+                  ru: "Ребро сзади (UB)"
+                alg: "U' (R U R') [U2 R U' R']"
+                text:
+                  en: "1) **U'** push corner back · 2) **R** hide down · 3) **U** move edge behind corner · 4) **R'** lift → **joined pair**"
+                  ru: "1) **U'** отвести угол назад · 2) **R** спрятать вниз · 3) **U** подвести ребро за угол · 4) **R'** поднять → **готовая пара**"
+                note:
+                  en: "Mirror (FL): U (L' U' L) [U2 L' U L]"
+                  ru: "Зеркало (FL): U (L' U' L) [U2 L' U L]"
+              - figure:
+                  id: sit2-ul
+                  spec: 'stage=f2l case="U'' (R U2'' R'') (U2 R U'' R'')"'
+                title:
+                  en: "Edge on left (UL)"
+                  ru: "Ребро слева (UL)"
+                alg: "U' (R U2' R') [U2 R U' R']"
+                text:
+                  en: "Same rule — the edge starts one turn further away, so step 3 is **U2'** instead of **U** → **joined pair**"
+                  ru: "Тот же принцип — ребро стоит на ход дальше, поэтому шаг 3: **U2'** вместо **U** → **готовая пара**"
+                note:
+                  en: "Mirror (FL): U (L' U2 L) [U2 L' U L]"
+                  ru: "Зеркало (FL): U (L' U2 L) [U2 L' U L]"
+
+      - type: stage
+        title:
+          en: "Situation 3 — White on Top"
+          ru: "Ситуация 3 — белый сверху"
+        hint:
+          en: "Goal → joined pair"
+          ru: "Цель → готовая пара"
+        intro:
+          en: "The corner has **white facing up**. Instead of hiding the corner, **match the edge's side color with its center**, hide the **edge away from its slot**, place the corner directly on top of the edge, and lift the edge back → **joined pair**."
+          ru: "У угла **белый смотрит вверх**. Теперь прячем не угол, а **ребро**: **совместите ребро с его центром**, спрячьте **ребро в сторону от его слота**, поставьте угол ровно над ребром и поднимите ребро → **готовая пара**."
+        body:
+          - type: alg_rows
+            rows:
+              - figure:
+                  id: sit3-ub
+                  spec: 'stage=f2l case="U (R U2'' R'') (U R U'' R'')"'
+                title:
+                  en: "Edge at back (UB)"
+                  ru: "Ребро сзади (UB)"
+                alg: "U (R U2' R') [U R U' R']"
+                text:
+                  en: "1) **U** match edge with center · 2) **R** hide edge away · 3) **U2'** place corner on top · 4) **R'** lift → **joined pair**"
+                  ru: "1) **U** совместить ребро с центром · 2) **R** спрятать ребро · 3) **U2'** угол над ребром · 4) **R'** поднять → **готовая пара**"
+                note:
+                  en: "Mirror (FL): U' (L' U2 L) [U' L' U L]"
+                  ru: "Зеркало (FL): U' (L' U2 L) [U' L' U L]"
+              - figure:
+                  id: sit3-ul
+                  spec: 'stage=f2l case="U2 (R U R'') (U R U'' R'')"'
+                title:
+                  en: "Edge on left (UL)"
+                  ru: "Ребро слева (UL)"
+                alg: "U2 (R U R') [U R U' R']"
+                text:
+                  en: "1) **U2** match edge with center · 2) **R** hide edge away · 3) **U** place corner on top · 4) **R'** lift → **joined pair**"
+                  ru: "1) **U2** совместить ребро с центром · 2) **R** спрятать ребро · 3) **U** угол над ребром · 4) **R'** поднять → **готовая пара**"
+                note:
+                  en: "Mirror (FL): U2 (L' U' L) [U' L' U L]"
+                  ru: "Зеркало (FL): U2 (L' U' L) [U' L' U L]"
+
+      - type: tips
+        title:
+          en: "Basic F2L Cheat Summary (3 Lines):"
+          ru: "Шпаргалка базы (3 строчки):"
+        items:
+          en:
+            - "**Different colors on top** → hide the **corner** → **3-move insert** (**R U R'**)."
+            - "**Same colors on top** → hide the **corner** → **joined pair** (**U R U' R'**)."
+            - "**White on top** → match & hide the **edge** → **joined pair** (**U R U' R'**)."
+            - "**Reading hidden back stickers (UB / UL):** the side sticker facing away from you is simply the **second color** of the pair (here, blue top → **red** hidden on the back)."
+          ru:
+            - "**Разные цвета сверху** → прячем **угол** → **трёхходовка** (**R U R'**)."
+            - "**Одинаковые цвета сверху** → прячем **угол** → **готовая пара** (**U R U' R'**)."
+            - "**Белый сверху** → совмещаем и прячем **ребро** → **готовая пара** (**U R U' R'**)."
+            - "**Как читать невидимые задние наклейки (UB / UL):** скрытый цвет сзади — это просто **второй цвет** пары (здесь синий сверху → сзади **красный**)."
+
+      - type: legend
+        anchor: bottom
+        title:
+          en: "Triggers Used on Sheet 2 (Pages 3–4)"
+          ru: "Триггеры для листа 2 (страницы 3–4)"
+        strip: "(R U R' U') (U R U' R'); (R' F R F') (F R' F' R)"
+        note:
+          en: "**Top row:** Forward trigger **(R U R' U')** · Reverse trigger **(U R U' R')**. **Bottom row:** Sledgehammer **(R' F R F')** · Hedgeslammer **(F R' F' R)**."
+          ru: "**Верх:** прямой пиф-паф **(R U R' U')** · обратный пиф-паф **(U R U' R')**. **Низ:** кувалда **(R' F R F')** · обратная кувалда **(F R' F' R)**."
+
+  # ==========================================================================
+  # Page 3 — Railway (All 14 Cases on One 2-Column Page)
+  # ==========================================================================
+  - subtitle:
+      en: "Railway — One Piece in Slot & Wrong Pairs"
+      ru: "Железная дорога — 1 деталь в слоте и неправильные пары"
+    sections:
+      - type: tips
+        title:
+          en: "Key to Railway Icons:"
+          ru: "Ключ к иконкам железной дороги:"
+        items:
+          en:
+            - "**White sticker:** **smoke** = top · **window** = side (**F** front / **R** right). · **Side colors:** **solid** = matching · **checkered** = alternating."
+            - "**Triggers:** **R' F R F'** = sledgehammer · **F R' F' R** = hedgeslammer. · **Mirror:** **R' F R F' ↔ L F' L' F** · **F R' F' R ↔ F' L F L'**."
+          ru:
+            - "**Белый стикер:** **дым** = сверху · **окошко** = сбоку (**F** спереди / **R** справа). · **Боковые цвета:** **сплошной** = совпадают · **шахматка** = чередуются."
+            - "**Триггеры:** **R' F R F'** = кувалда · **F R' F' R** = обр. кувалда. · **Зеркало:** **R' F R F' ↔ L F' L' F** · **F R' F' R ↔ F' L F L'**."
+
+      - type: stage
+        title:
+          en: "Stuck Corner (3 cases)"
+          ru: "Застрявший угол (3 случая)"
+        hint:
+          en: "Corner in FR slot, edge on U"
+          ru: "Угол в FR, ребро на U"
+        body:
+          - type: pattern_grid
+            columns: 2
+            cases:
+              - figure:
+                  id: rw-coupling
+                  spec: 'stage=f2l case="(R U'' R'') (U R U'' R'')"'
+                icon: assets/icons/f2l/coupling.svg
+                title:
+                  en: "Coupling"
+                  ru: "Сцепка"
+                alg: "(R U' R') [U R U' R']"
+                text:
+                  en: "R hide edge · U' corner on edge · R' lift → joined pair"
+                  ru: "R спрятать ребро · U' угол · R' вернуть → пара"
+              - figure:
+                  id: rw-uncoupling
+                  spec: 'stage=f2l case="(R U R'' U'') (R U R'')"'
+                icon: assets/icons/f2l/uncoupling.svg
+                title:
+                  en: "Uncoupling"
+                  ru: "Расцепка"
+                alg: "(R U R' U') [R U R']"
+                text:
+                  en: "Forward trigger → 3-move insert"
+                  ru: "Пиф-паф → трёхходовка"
+              - figure:
+                  id: rw-depot
+                  spec: 'stage=f2l case="U'' (R'' F R F'') (R U R'')"'
+                icon: assets/icons/f2l/depot.svg
+                title:
+                  en: "Train in Depot"
+                  ru: "Поезд в депо"
+                alg: "U' (R' F R F') [R U R']"
+                text:
+                  en: "U' edge back · sledgehammer → 3-move insert"
+                  ru: "U' ребро назад · кувалда → трёхходовка"
+
+      - type: stage
+        title:
+          en: "Stuck Edge (6 cases)"
+          ru: "Застрявшее ребро (6 случаев)"
+        hint:
+          en: "Edge in FR slot, corner on U"
+          ru: "Ребро в FR, угол на U"
+        body:
+          - type: pattern_grid
+            columns: 2
+            cases:
+              - figure:
+                  id: rw-chimney-check
+                  spec: 'stage=f2l case="(U R U'' R'')3"'
+                icon: assets/icons/f2l/chimney-check.svg
+                title:
+                  en: "Checkered Chimney"
+                  ru: "Шахматная труба"
+                alg: "(U R U' R') ×3"
+                text:
+                  en: "Triple reverse trigger"
+                  ru: "Тройной обратный пиф-паф"
+              - figure:
+                  id: rw-chimney-solid
+                  spec: 'stage=f2l case="U'' (R'' F R F'') (R U'' R'')"'
+                icon: assets/icons/f2l/chimney-solid.svg
+                title:
+                  en: "Solid Chimney"
+                  ru: "Сплошная труба"
+                alg: "U' (R' F R F') [R U' R']"
+                text:
+                  en: "U' corner back · sledgehammer → joined pair"
+                  ru: "U' угол назад · кувалда → пара"
+              - figure:
+                  id: rw-booth-solid-f
+                  spec: 'stage=f2l case="U'' (R U'' R'') (U2 R U'' R'')"'
+                icon: assets/icons/f2l/booth-solid-f.svg
+                title:
+                  en: "Solid Booth (F)"
+                  ru: "Сплошная будка (F)"
+                alg: "U' (R U' R') [U2 R U' R']"
+                text:
+                  en: "U' corner · R out · U' over · R' lift → joined pair"
+                  ru: "U' угол · R достать · U' над ним · R' → пара"
+              - figure:
+                  id: rw-booth-solid-r
+                  spec: 'stage=f2l case="U (R U R'') (U2'' R U R'')"'
+                icon: assets/icons/f2l/booth-solid-r.svg
+                title:
+                  en: "Solid Booth (R)"
+                  ru: "Сплошная будка (R)"
+                alg: "U (R U R') [U2' R U R']"
+                text:
+                  en: "U corner · R out · U away · R' → 3-move"
+                  ru: "U угол · R достать · U отвести · R' → трёхходовка"
+              - figure:
+                  id: rw-booth-check-f
+                  spec: 'stage=f2l case="U2 (R U R'') (F R'' F'' R)"'
+                icon: assets/icons/f2l/booth-check-f.svg
+                title:
+                  en: "Checkered Booth (F)"
+                  ru: "Шахматная будка (F)"
+                alg: "U2 (R U R') [F R' F' R]"
+                text:
+                  en: "U2 corner · R out · U forward · R' → hedge"
+                  ru: "U2 угол · R достать · U вперёд · R' → обр. кувалда"
+              - figure:
+                  id: rw-booth-check-r
+                  spec: 'stage=f2l case="U2 (F'' U'' F) (U R U'' R'')"'
+                icon: assets/icons/f2l/booth-check-r.svg
+                title:
+                  en: "Checkered Booth (R)"
+                  ru: "Шахматная будка (R)"
+                alg: "U2 (F' U' F) [U R U' R']"
+                text:
+                  en: "U2 corner · F' U' F pair → joined pair"
+                  ru: "U2 угол · F' U' F собрать → готовая пара"
+
+      - type: stage
+        title:
+          en: "Wrong Pair on Top (5 cases)"
+          ru: "Неправильная пара на U (5 случаев)"
+        hint:
+          en: "Both pieces touching on U"
+          ru: "Обе детали рядом на U"
+        body:
+          - type: pattern_grid
+            columns: 2
+            cases:
+              - figure:
+                  id: rw-wagon-check
+                  spec: 'stage=f2l case="U'' (R U'' R'') (U R U R'')"'
+                icon: assets/icons/f2l/wagon-check.svg
+                title:
+                  en: "Checkered Railcar"
+                  ru: "Шахматный вагон"
+                alg: "U' (R U' R') [U R U R']"
+                text:
+                  en: "U' pair · R hide · U' edge · R' → 3-move"
+                  ru: "U' пару · R угол · U' ребро · R' → трёхходовка"
+              - figure:
+                  id: rw-wagon-solid
+                  spec: 'stage=f2l case="(R U2'' R'') (U R U R'') (U R U'' R'')"'
+                icon: assets/icons/f2l/wagon-solid.svg
+                title:
+                  en: "Solid Railcar"
+                  ru: "Сплошной вагон"
+                alg: "(R U2' R') (U R U R') [U R U' R']"
+                text:
+                  en: "R corner · U2' pair · R' → \"white on top\" (p. 2)"
+                  ru: "R угол · U2' пару · R' → «белый сверху» (стр. 2)"
+              - figure:
+                  id: rw-loco-check
+                  spec: 'stage=f2l case="(R U2'' R'') (U'' R U R'')"'
+                icon: assets/icons/f2l/loco-check.svg
+                title:
+                  en: "Checkered Locomotive"
+                  ru: "Шахматный паровоз"
+                alg: "(R U2' R') [U' R U R']"
+                text:
+                  en: "R hide edge · U2' corner · R' → 3-move"
+                  ru: "R ребро вниз · U2' угол · R' → трёхходовка"
+              - figure:
+                  id: rw-loco-solid
+                  spec: 'stage=f2l case="U (R U'' R'') (U'' R U'' R'') (U R U'' R'')"'
+                icon: assets/icons/f2l/loco-solid.svg
+                title:
+                  en: "Solid Locomotive"
+                  ru: "Сплошной паровоз"
+                alg: "U (R U' R') (U' R U' R') [U R U' R']"
+                text:
+                  en: "Reverse trigger · U' edge → \"Coupling\" (above)"
+                  ru: "Обр. пиф-паф · U' ребро → «Сцепка» (выше)"
+              - figure:
+                  id: rw-barrier
+                  spec: 'stage=f2l case="(R U'' R'') (U R U'' R'') (U2 R U'' R'')"'
+                icon: assets/icons/f2l/barrier.svg
+                title:
+                  en: "Crossing Gate"
+                  ru: "Шлагбаум"
+                alg: "(R U' R') (U R U' R') [U2 R U' R']"
+                text:
+                  en: "R U' R' U twice → joined pair"
+                  ru: "R U' R' U дважды → готовая пара"
+
+  # ==========================================================================
+  # Page 4 — Stuck Pairs (Both Pieces in Slot — 5 cases) + Bonus + Notation
+  # ==========================================================================
+  - subtitle:
+      en: "Stuck Pairs (Both Pieces in Slot)"
+      ru: "Застрявшие пары (обе детали в слоте)"
+    sections:
+      - type: stage
+        title:
+          en: "Good Edge in Slot — Extract Without Rotation"
+          ru: "Правильное ребро в слоте — без перехвата"
+        hint:
+          en: "Edge matches centers"
+          ru: "Ребро совпадает с центрами"
+        intro:
+          en: "Avoid extracting with **R U R'** (it pulls stuck pairs out still glued together). Use **{red:R U' R'}** instead — it **splits every stuck pair cleanly** straight into a basic case from pages 1–2."
+          ru: "Не вытаскивайте пару через **R U R'** (детали выйдут склеенными). Используйте **{red:R U' R'}** — этот ход **сразу расцепляет любую застрявшую пару** в базовый случай со страниц 1–2."
+        body:
+          - type: alg_rows
+            rows:
+              - figure:
+                  id: sp-check-f
+                  spec: 'stage=f2l case="(R U'' R'') U'' (R U R'') (U2 R U'' R'')"'
+                icon: assets/icons/f2l/basement-check-f.svg
+                title:
+                  en: "Checkered Basement (F)"
+                  ru: "Шахматный подвал (F)"
+                alg: "(R U' R')  →  U' (R U R') [U2 R U' R']"
+                text:
+                  en: "Splits cleanly into **same colors on top** *(p. 2)* — no cube rotation needed."
+                  ru: "Сразу расцепляется в **одинаковые цвета сверху** *(стр. 2)* — перехват не нужен."
+              - figure:
+                  id: sp-check-r
+                  spec: 'stage=f2l case="(R U'' R'') U (R U2'' R'') (U R U'' R'')"'
+                icon: assets/icons/f2l/basement-check-r.svg
+                title:
+                  en: "Checkered Basement (R)"
+                  ru: "Шахматный подвал (R)"
+                alg: "(R U' R')  →  U (R U2' R') [U R U' R']"
+                text:
+                  en: "Splits cleanly into **white on top** *(p. 2)* — no cube rotation needed."
+                  ru: "Сразу расцепляется в **белый сверху** *(стр. 2)* — перехват не нужен."
+
+      - type: stage
+        title:
+          en: "Flipped Edge in Slot — Extract & Rotate (R U' R' + y)"
+          ru: "Перевёрнутое ребро в слоте — извлечь и перехватить (R U' R' + y)"
+        hint:
+          en: "Edge doesn't match centers"
+          ru: "Ребро не совпадает с центрами"
+        body:
+          - type: alg_rows
+            rows:
+              - figure:
+                  id: sp-solid-f
+                  spec: 'stage=f2l case="(R'' F R F'') (R U2'' R'') (U R U R'') (U R U'' R'')"'
+                icon: assets/icons/f2l/basement-solid-f.svg
+                title:
+                  en: "Solid Basement (F)"
+                  ru: "Сплошной подвал (F)"
+                alg: "(R U' R') y  →  U (L' U' L) [U' L' U' L]"
+                text:
+                  en: "Extract with **R U' R'**, rotate **y** → **different colors on top** *(p. 1, mirrored)*."
+                  ru: "Вытащить через **R U' R'**, перехват **y** → **разные цвета сверху** *(стр. 1, зеркально)*."
+              - figure:
+                  id: sp-solid-r
+                  spec: 'stage=f2l case="(R U'' R'') (r U'' r'' U2 r U r'')"'
+                icon: assets/icons/f2l/basement-solid-r.svg
+                title:
+                  en: "Solid Basement (R)"
+                  ru: "Сплошной подвал (R)"
+                alg: "(R U' R') y  →  U2 (L' U' L) [U' L' U L]"
+                text:
+                  en: "Extract with **R U' R'**, rotate **y** → **white on top** *(p. 2, mirrored)*."
+                  ru: "Вытащить через **R U' R'**, перехват **y** → **белый сверху** *(стр. 2, зеркально)*."
+              - figure:
+                  id: sp-turntable
+                  spec: 'stage=f2l case="R2 U2 F R2 F'' U2 R'' U R''"'
+                icon: assets/icons/f2l/turntable.svg
+                title:
+                  en: "Turntable (Flipped Edge)"
+                  ru: "Поворотный круг (перевёрнутое ребро)"
+                alg: "(R U' R') y  →  U (L' U2 L) [U2 L' U L]"
+                text:
+                  en: "Extract with **R U' R'**, rotate **y** → **same colors on top** *(p. 2, mirrored)*."
+                  ru: "Вытащить через **R U' R'**, перехват **y** → **одинаковые цвета сверху** *(стр. 2, зеркально)*."
+                note:
+                  en: "Right-hand (BR) alt: (R U' R') U y' (R' U2 R) [U2 R' U R]"
+                  ru: "Правой рукой в BR: (R U' R') U y' (R' U2 R) [U2 R' U R]"
+
+      - type: tips
+        title:
+          en: "Bonus for Later — Rotationless Tricks (Optional / Algorithmic):"
+          ru: "На вырост — без перехвата (необязательно / алгоритмически):"
+        items:
+          en:
+            - "**Turntable (flipped edge in place):** **R2 U2 F R2 F' U2 R' U R'** (9 HTM, 0 rotations — temporarily moves back slots & cross, then restores them)."
+            - "**Solid Basement (F):** extract with **sledgehammer (R' F R F')** instead of **R U' R'** — it flips the edge directly into **Solid Railcar** *(p. 3)* with 0 rotations: **(R' F R F') (R U2' R') (U R U R') [U R U' R']**."
+          ru:
+            - "**Поворотный круг (ребро перевёрнуто на месте):** **R2 U2 F R2 F' U2 R' U R'** (9 HTM, 0 перехватов — временно сдвигает задние слоты и крест, затем возвращает их)."
+            - "**Сплошной подвал (F):** вытащите **кувалдой (R' F R F')** вместо **R U' R'** — она перевернёт ребро прямо в **«Сплошной вагон»** *(стр. 3)* без перехвата: **(R' F R F') (R U2' R') (U R U R') [U R U' R']**."
+
+      - type: legend
+        anchor: bottom
+        title:
+          en: "Move Notation"
+          ru: "Обозначения ходов"
+        strip: "R R' L L' U U' F F' y y'"
+        note:
+          en: "**y / y'** rotates the entire cube around the **U** axis (no layer turns): **y** turns the Front face left (FR → FL); **y'** turns it right."
+          ru: "**y / y'** — перехват (поворот всего кубика вокруг оси **U**): **y** уводит переднюю грань влево (FR → FL); **y'** — вправо."

@@ -34,6 +34,13 @@ puzzles:
           en: /en/pdf/3x3-2look-oll-pll.pdf
           ru: /ru/pdf/3x3-2look-oll-pll.pdf
       - title:
+          en: "Intuitive F2L"
+          ru: "Интуитивный F2L"
+        level: intermediate
+        pdf:
+          en: /en/pdf/3x3-intuitive-f2l.pdf
+          ru: /ru/pdf/3x3-intuitive-f2l.pdf
+      - title:
           en: "Cube Patterns"
           ru: "Узоры"
         level: extras
